@@ -1,0 +1,2885 @@
+# 黃仁勳 全訪談 · 完整導讀（Markdown）
+
+> 非官方站點，與 NVIDIA 及黃仁勳無隸屬關係。中文精讀由 AI 改寫，非官方翻譯；英文原話為逐字核對。影片與文稿版權歸原權利方所有，本站不託管媒體檔案。
+
+## 關於本站
+
+- 網址：https://jensen.leoskiex.com/
+- 範圍：黃仁勳 2003 年至今的公開影片與財報會。290 支公開影片＋27 場財報會，共 283 篇中文精讀。
+- 資料來源：影片清單與文稿來自 silicon-valley.tech/jensen 的影片檔案數據；原影片在 YouTube 或原始發布平台。
+- 維護者：Leoskie_L（https://x.com/Leoskie_L）
+- 引用方式：連回各影片頁網址，並以英文原話與時間戳為準。
+
+## 常見問題
+
+**這個網站是什麼？**  
+一個把黃仁勳歷年公開訪談、演講、記者會與財報會整理成中文精讀的非官方資料站，附逐字稿、已核對原話、主題、趨勢與原話搜尋。
+
+**收錄多少內容？**  
+290 支公開影片與 27 場財報會；其中 283 篇有中文精讀。另有 7 支影片因沒有字幕或逐字稿，只提供影片（標「尚無文稿」）。
+
+**內容可靠嗎？**  
+頁面上標 QUOTE 的英文原話已逐字核對；中譯與中文精讀是 AI 產出，未經人工校對。預言與承諾的兌現狀態全部尚未查證。
+
+**可以下載資料嗎？**  
+可以，見 https://jensen.leoskiex.com/download.html （JSON／CSV）。
+
+## 主要頁面
+
+- [首頁](https://jensen.leoskiex.com/)：黃仁勳 全訪談：2003 年至今 290 支公開影片與 27 場財報會逐字稿，283 篇中文精讀，附原話搜尋、主題、趨勢與預言追蹤。非官方站點。
+- [研究總覽／影片目錄](https://jensen.leoskiex.com/overview.html)：黃仁勳全訪談的研究總覽與影片目錄：依年份、頻道、主題瀏覽 290 支公開影片與 27 場財報會，並標出有中文精讀的場次。
+- [搜尋原話](https://jensen.leoskiex.com/search.html)：搜尋黃仁勳的英文原話與 AI 中譯初稿，共 5,078 句已核對原話，可跳到影片時間戳或財報會逐字稿段落。
+- [語錄](https://jensen.leoskiex.com/quotes.html)：黃仁勳原話語錄：5,078 句已核對的英文原話，可依主題、年份篩選，並生成語錄海報；每句附影片、日期與時間戳。
+- [黃仁勳全訪談分析](https://jensen.leoskiex.com/themes.html)：黃仁勳全訪談分析：從 290 支公開影片與 27 場財報會的原話，看他說法的一致性、預言與承諾、公開場合與財報會的口徑差，以及重複出現的核心信念。不下定論。
+- [話題趨勢](https://jensen.leoskiex.com/trends.html)：黃仁勳話題趨勢：把 5,078 句已核對原話按年份攤開，看 AI 工廠、中國、台積電、失敗、員工等話題何時升溫、何時降溫。
+- [檔案數據](https://jensen.leoskiex.com/stats.html)：用數字看黃仁勳：290 支公開影片＋27 場財報會、5,078 句已核對原話，依年份、頻道、證據等級與常用詞統計。
+- [預言與承諾追蹤](https://jensen.leoskiex.com/predictions.html)：黃仁勳預言與承諾追蹤：943 筆去重後的承諾、預測與聲稱，附說出時間與可驗證條件；全部尚未逐條查證（Not checked）。
+- [人物卡](https://jensen.leoskiex.com/cards.html)：黃仁勳人物卡：每張依「觀察 → 證據 → 反例 → 推論強度」整理，引用已核對原話，不做心理診斷。
+- [時間軸](https://jensen.leoskiex.com/timeline.html)：黃仁勳時間軸：依年份排列人物卡證據與承諾候選事件，連回各影片的原話。
+- [資料下載](https://jensen.leoskiex.com/download.html)：下載黃仁勳全訪談語料：原話、承諾／預測、決策、矛盾候選、人物卡的 JSON 與 CSV，與建站用的同一批資料。
+- [免責聲明](https://jensen.leoskiex.com/disclaimer.html)：免責聲明與內容說明：本站為非官方站點，與 NVIDIA 及黃仁勳無隸屬關係；中文精讀與中譯為 AI 改寫，影片與文稿版權歸原權利方。
+
+## 主題頁
+
+- [加速運算與 CUDA 平台](https://jensen.leoskiex.com/theme-accel.html)：155 句原話 · 94 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [AI 工廠與資料中心需求](https://jensen.leoskiex.com/theme-ai-factory.html)：262 句原話 · 125 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [自駕與汽車](https://jensen.leoskiex.com/theme-auto.html)：127 句原話 · 66 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [中國與出口管制](https://jensen.leoskiex.com/theme-china.html)：99 句原話 · 56 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [能源與電力](https://jensen.leoskiex.com/theme-energy.html)：108 句原話 · 60 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [遊戲、PC 與繪圖](https://jensen.leoskiex.com/theme-gaming.html)：196 句原話 · 85 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [政府、主權 AI 與政策](https://jensen.leoskiex.com/theme-gov.html)：103 句原話 · 58 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [醫療、生物與科學](https://jensen.leoskiex.com/theme-health.html)：74 句原話 · 49 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [AI 與工作、教育](https://jensen.leoskiex.com/theme-jobs.html)：270 句原話 · 125 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [產品世代與量產](https://jensen.leoskiex.com/theme-products.html)：280 句原話 · 110 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [量子運算](https://jensen.leoskiex.com/theme-quantum.html)：17 句原話 · 12 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [機器人與實體 AI](https://jensen.leoskiex.com/theme-robotics.html)：104 句原話 · 69 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [談競爭者](https://jensen.leoskiex.com/theme-sig-about-competitors.html)：335 句原話 · 129 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [談員工](https://jensen.leoskiex.com/theme-sig-about-employees.html)：337 句原話 · 135 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [談夥伴與客戶](https://jensen.leoskiex.com/theme-sig-about-partners-customers.html)：815 句原話 · 239 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [談失敗與錯誤](https://jensen.leoskiex.com/theme-sig-failure-or-mistake.html)：275 句原話 · 101 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [可能前後不一](https://jensen.leoskiex.com/theme-sig-inconsistency-candidate.html)：91 句原話 · 59 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [反覆出現的價值觀](https://jensen.leoskiex.com/theme-sig-recurring-value.html)：1,324 句原話 · 245 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [回應尖銳提問](https://jensen.leoskiex.com/theme-sig-response-to-sharp-question.html)：598 句原話 · 163 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [自我描述](https://jensen.leoskiex.com/theme-sig-self-description.html)：812 句原話 · 194 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [軟體、開源與模型](https://jensen.leoskiex.com/theme-software.html)：323 句原話 · 149 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [台積電、供應鏈與台灣](https://jensen.leoskiex.com/theme-supply.html)：69 句原話 · 41 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+- [創業、倒閉與生存](https://jensen.leoskiex.com/theme-survival.html)：69 句原話 · 42 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
+
+## 中文精讀（依頁面）
+
+### 黃仁勳參議院聽證會全程
+
+- 頁面：https://jensen.leoskiex.com/video-r5yzK63EIBc.html
+- 日期／來源：2026-12-03 · WSJ News
+- 原標題：Watch: Nvidia CEO Jensen Huang's Full Senate Hearing | WSJ
+- 原影片：https://www.youtube.com/watch?v=r5yzK63EIBc
+- 摘要：2026 年 12 月 3 日，黃仁勳出席美國參議院聽證會（WSJ 全程轉播）。議員詢問的重點包括對中國的出口管制、晶片是否經新加坡等地轉運或走私、NVIDIA 的營收揭露方式、與特定人士的關係、高層人事，以及 AI 對國家安全的影響。他也談到美國技術在全球競爭、對股東的責任。自動字幕沒有標示講者，以下依議題整理，議員的指控只作為提問內容呈現，不代表事實認定。
+- 段落：開場與議員陳述、黃仁勳的開場與營收揭露、出口管制與轉運、資料中心查核、人事與國家安全、AI 與加密、地緣政治、關係與公司治理的提問、美國技術與股東、出口管制的執行、程序事項
+
+### 什麼樣的人格特質，能讓你在 AI 時代成事？
+
+- 頁面：https://jensen.leoskiex.com/video-ncoMBc-oj_8.html
+- 日期／來源：2026-10-23 · Astana Hub
+- 原標題：NVIDIA CEO Jensen Huang: What Quality Will Help You Succeed in the Age of AI?
+- 原影片：https://www.youtube.com/watch?v=ncoMBc-oj_8
+- 摘要：2026 年 11 月，黃仁勳首次到訪哈薩克，在 Astana Hub 爐邊談話裡，把五層蛋糕套到這個國家自己的能源、資料與 AI 工廠計畫。他說一國的資料是自然資源，主權模型關乎國家安全；對現場年輕人的建議是，若從十八歲重新開始，他會立志成為世上最好的 AI 程式設計師。結束時主辦方為他披上哈薩克傳統的榮譽長袍 chapan。
+- 段落：首次到哈薩克的爐邊談話、祝賀成為AI國家與新工廠、資料與能源同屬國家資源、給年輕人的建議與臨別禮
+
+### Dreamforce 2026：與 Salesforce CEO Benioff 同台激辯 AI
+
+- 頁面：https://jensen.leoskiex.com/video--Qyd__IJIhg.html
+- 日期／來源：2026-10 · DRM News
+- 原標題：Nvidia's Jensen Huang Joins Marc Benioff as AI Debate Takes Center Stage at Dreamforce | AI1G
+- 原影片：https://www.youtube.com/watch?v=-Qyd__IJIhg
+- 摘要：這是一支十一分五十秒的【那家企業軟體公司年度大會上的走動式對談】（字幕七十一個 >> 換人標記、兩人邊走邊講、掌聲笑聲成段）。它最喫緊的不是他講了什麼，而是主持人不是新聞主播而是【那家企業軟體公司的執行長本人】，他講的「我們」指那家企業軟體公司、講的「你們」指他。
+- 段落：開場寒暄與主持人介紹、每家企業都會是AI公司、安全、採用與軟體終結論、互相推崇、數字與讀法
+
+### 完整記者會：他不接受 AI 末日敘事（38 分鐘）
+
+- 頁面：https://jensen.leoskiex.com/video-0LzDOmZQAmQ.html
+- 日期／來源：2026-10 · The Delegates Lounge
+- 原標題：Jensen Huang Rejects AI Doom (Full 38-minute Press Briefing)
+- 原影片：https://www.youtube.com/watch?v=0LzDOmZQAmQ
+- 摘要：這支記者會是三十八分鐘的壓力測試：他把主題演講那套論證（史上最大工業建設、五層蛋糕、智能工廠、記憶體比以往任何時候都必需）在記者追問下重講一次，但真正有檔案價值的四樣東西都是演講裡拿不到的。第一是他對外國意圖的推測——他認為那個政府有利益讓那幾家公司在沒有他們競爭下茁壯、他認為那屆美國政府與那位總統希望他們能全球競爭；這類句子必須永遠帶著他那個「我認為」，而且他自己在同一段說過他不知道會怎麼發展。
+- 段落：開場、工業建設與韓國合作、標準、對中張力與沙盒、股價、助理與為安全加速、折舊、能源與社區
+
+### GTC 柏林開發者大會主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-0VLIrjFdJY8.html
+- 日期／來源：2026-10 · News Central
+- 原標題：LIVE: Nvidia CEO Jensen Huang Keynote at GTC Developer Conference in Berlin | AI1F
+- 原影片：https://www.youtube.com/watch?v=0VLIrjFdJY8
+- 摘要：本檔是同一場柏林開發者大會舞臺對談的第二份獨立轉錄，與另一支片尾到 03:49 的同場檔記錄的是同一段對話（詞級重疊約 0.87），因此它的論點與那支相同：三種聲音是一位舞臺主持、那位賓士高層（字幕作 Ola）、以及穿那件皮外套的他（本檔主角）。本檔的價值不在新論點，而在兩處檔案學意義。
+- 段落：輪上機器人與降至零、德國上市與省回時間、為何選他們的歷史、字幕空白與校對價值
+
+### 「不需要新監管」：他在 Dreamforce 反對踩剎車
+
+- 頁面：https://jensen.leoskiex.com/video-45e9bed8e5Q.html
+- 日期／來源：2026-10 · DRM News
+- 原標題：“We Don’t Need New Regulations”: Jensen Huang Rejects Calls to Slow AI at Dreamforce | AI1G
+- 原影片：https://www.youtube.com/watch?v=45e9bed8e5Q
+- 摘要：在 Dreamforce 與貝尼奧夫的走動式對談裡，他說安全是工程問題、產品沒把握就不要推出，並明講「不需要新的法律、不需要新的監管」；同時把過去半年看成 AI 從實驗室走進「非常有用」的轉折，勸企業不要落後。
+- 段落：三層基礎設施、每個企業成為代理式企業、不需要新的法律與監管、勸人用起來與模型生態
+
+### 柏林「投資德國」峰會：與總理梅爾茨共同演說
+
+- 頁面：https://jensen.leoskiex.com/video-4e1bkPeMWX8.html
+- 日期／來源：2026-10 · News Central
+- 原標題：FULL: Friedrich Merz & Jensen Huang Address "Invest in Germany Summit" in Berlin | AI1Z
+- 原影片：https://www.youtube.com/watch?v=4e1bkPeMWX8
+- 摘要：2026 年 10 月柏林「投資德國」峰會，他與總理梅爾茨對談。他說每家公司將來都會有真實與數位兩座工廠；德國的資料是國家天然資源，不該出口文化與知識再進口智能。他認為電子永遠替代不了原子，德國應把機電專長與 AI 結合。他並稱過去一年在德投資近十億美元，本週還投了四家新公司。
+- 段落：峰會開場與投資玩笑、與德國車廠的淵源、德國在競賽裡的位置、安全監理與再訪期待
+
+### GTC 柏林開發者大會：AI 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-6dVPBvfhYsE.html
+- 日期／來源：2026-10 · DRM News
+- 原標題：LIVE: Nvidia CEO Jensen Huang Delivers Major AI Keynote at GTC Developer Conference in Berlin | AI1B
+- 原影片：https://www.youtube.com/watch?v=6dVPBvfhYsE
+- 摘要：這是一支三分四十九秒的柏林開發者大會舞臺對談完整版，與另一支兩分四十四秒、把主角剪到只剩第三人稱被談論的新聞剪輯出自同一場，但它珍貴在於能清楚分出三種聲音，並把幾句在那支剪輯裡歸屬模糊的話還原到合理的說話者。
+- 段落：入場玩笑與皮外套、車禍數字與技術承諾、德國上市與省回時間、為何選伴與對讀說明
+
+### Lex Fridman 長訪：在台灣聊 AI、半導體與人生
+
+- 頁面：https://jensen.leoskiex.com/video-FGCP2F_7rQk.html
+- 日期／來源：2026-10 · Lex Fridman
+- 原標題：Taiwan w/ Jensen Huang | Lex Fridman
+- 原影片：https://www.youtube.com/watch?v=FGCP2F_7rQk
+- 摘要：Lex Fridman 跟著黃仁勳在台灣逛夜市、吃早餐、參加供應鏈活動的旅行紀錄片，大部分是吃東西和人群互動，訪談內容穿插其中。重點有：善意不是零和遊戲，希望別人成功、自己反而更成功；平台公司要追求觸及、裝機量與飛輪，自我孤立有真實代價；台灣從 UMC、TSMC 到 PC 晶片組的產業起源；當年寫長信給張忠謀，對方某天傍晚親自回電；做晶片不是在選買什麼，而是在選跟誰合作。字幕約有一半缺漏，以下只整理能確認的內容。
+- 段落：在台灣吃喝與人群中的紀錄、對話散在吃飯之間、善意與平台飛輪、寫信給張忠謀的故事
+
+### Ezra Klein 訪談：他認為 AI 末日論走得太遠了
+
+- 頁面：https://jensen.leoskiex.com/video-HjurAWAr_nY.html
+- 日期／來源：2026-10 · The Ezra Klein Show and 2 more
+- 原標題：Jensen Huang Thinks A.I. Alarmism Has Gone Too Far | The Ezra Klein Show
+- 原影片：https://www.youtube.com/watch?v=HjurAWAr_nY
+- 摘要：Ezra Klein 長訪談，主軸是 AI 末日論與安全。黃仁勳的立場是：AI 會改變每一份工作，但只有「工作就等於任務」的職位會被取代。他也說，實驗室若真覺得失控，就不要出貨，把失控說成技術太強大是在推卸責任；安全與驗證本身就是能力。訪談也談到開放權重模型與 Hugging Face、遞迴自我改進其實就是電腦工程、AI 工廠可以像飛機一樣成為擔保資產、終究會有消化期、對中國晶片禁令的反對，以及資料中心必須先和當地社區溝通。
+- 段落：工作的目的與任務、企業需要開放權重、失控就不要出貨、工廠融資與政策
+
+### 馬斯克與黃仁勳談 AI 安全、超級智慧與美國 AI 未來（全場座談）
+
+- 頁面：https://jensen.leoskiex.com/video-KsW3rJLm0lU.html
+- 日期／來源：2026-10 · DRM News
+- 原標題：FULL PANEL: Elon Musk and Nvidia's Huang on AI Safety, Super Intelligence & America’s AI Future|AI1N
+- 原影片：https://www.youtube.com/watch?v=KsW3rJLm0lU
+- 摘要：馬斯克與黃仁勳同台的座談，主題是 AI 安全、超級智慧與美國的 AI 未來。內容涵蓋整個運算堆疊的重新發明、能源與美國製造、太空中的運算、AI 與超級智慧的安全（圍堵、監控、價值觀），以及兩人對 AI 實際用途的看法。自動字幕沒有標示講者，以下以話題整理，不逐句歸屬是誰說的。
+- 段落：運算堆疊的重新發明、能源、製造與太空運算、美國再工業化與就業、Starship 與軌道運算、AI 安全：圍堵與監控、AI 的實際用途、價值觀與安全宣言
+
+### CNN 專訪：庫珀追問 AI 發展速度是否太快
+
+- 頁面：https://jensen.leoskiex.com/video-OikCGINo-K8.html
+- 日期／來源：2026-10 · Forbes Breaking News
+- 原標題：FULL INTERVIEW: CNN's Anderson Cooper Presses NVIDIA CEO Jensen Huang Over Pace Of AI Development
+- 原影片：https://www.youtube.com/watch?v=OikCGINo-K8
+- 摘要：面對庫珀追問 AI 是否跑太快，他不否認安全最重要，但主張：產品不安全就不要推出，自我克制不必等法規；當務之急是加速研發隔離與監控技術。他說自己曾断言「2030 年前人類滅亡」的機率是零，並把代理失控看成工程問題，不是新物種。
+- 段落：為何你不害怕、代理要隔離監控、最硬的來往與存在性風險說法、沙盒事件與若無法隔離就該關、政府該管什麼、法規替不了技術
+
+### 微軟 Windows 發表會現場：納德拉與黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-RE_AsVyoOSQ.html
+- 日期／來源：2026-10 · Yahoo Finance
+- 原標題：Microsoft Windows Event with Satya Nadella and Jensen Huang | LIVE
+- 原影片：https://www.youtube.com/watch?v=RE_AsVyoOSQ
+- 摘要：2026 年 10 月微軟 Windows 發表會的 Yahoo Finance 直播。前半是微軟發表「混合智慧」：GitHub Copilot 與 Windows Copilot 可把工作分派給本機模型、Windows ML 接上 llama.cpp、代理沙盒 MXC，以及 Surface Laptop Ultra 等搭載 NVIDIA RTX Spark 的新機；約 32 分起黃仁勳與納德拉同台。黃仁勳說 NVIDIA 是「因為 Windows 而創立」，從 DirectX、可程式化著色器一路講到 CUDA 與深度學習；稱讚 MXC 對代理型 AI 的意義等同 DirectX 對應用程式，「沒有它就無從開始」；並介紹 RTX Spark：超過 4,000 個工程年、單一超級晶片 1 petaflops，同時原生跑 DirectX 與所有 CUDA 應用。
+- 段落：前半是主辦方的發表、因為那個系統才創立公司、把個人電腦整個重新發明、收尾談代理之間的信任
+
+### AI 不是新物種，它是一種軟體
+
+- 頁面：https://jensen.leoskiex.com/video-TxyayEjTiZQ.html
+- 日期／來源：2026-10 · CNN
+- 原標題：AI is not a new species, it's software: Nvidia CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=TxyayEjTiZQ
+- 摘要：這是一支十分三十七秒、字幕零換人標記的人工智慧安全訪談，主持人與他的話輪緊密交織，因此本檔最大的紀律是把主持人的話與他的話徹底切開。主持人不斷拋出質問與外部事件：那個未來十年人工智慧是否對人類是風險、那個人類會在二〇三〇年終結（她用你說了那個那個引述結構掛到他名下）、那個智能代理逃出沙盒攻擊那家聊天公司、那一千兩百個智能代理、那個模型託付平臺上的攻擊、那個薩班斯法案、她過去引述他與那位專欄作者的對話、她請他轉述那位對齊公司共同創辦人會衝出去建更多算力、以及那個誰來關掉那些實驗室與當前情勢是否需要監管的最後追問。
+- 段落：有用的代理、權限與沙盒、示警之問、自我節制與那個年份、沙盒事件、不該放慢而要做對、若不安全就該關、監管拉回技術
+
+### 與納德拉對談：混合式智慧與 PC 的未來
+
+- 頁面：https://jensen.leoskiex.com/video-lFyNu4eBrBE.html
+- 日期／來源：2026-10 · Windows
+- 原標題：Satya Nadella and Jensen Huang discuss Hybrid Intelligence and the future of PC
+- 原影片：https://www.youtube.com/watch?v=lFyNu4eBrBE
+- 摘要：2026 年 10 月與納德拉對談，慶祝把遊戲 PC、工作站與雲端超級電腦的能力統一到一顆約一 petaflop 的超級晶片、並放進新的 Windows 筆電。他說若沒有 Windows 就不會有 GeForce 與 CUDA；納德拉則說明為代理而做的作業系統原語 MXC。這場對話的構想，他們四年前就開始談。
+- 段落：因為那個系統才成立公司、代理時代的電腦與混合式智慧、用數千工程年重新發明個人電腦、信任、隔離與可觀測
+
+### 與馬斯克、Tom Brown 對談 AI 革命與下一步
+
+- 頁面：https://jensen.leoskiex.com/video-388P7IFSpwE.html
+- 日期／來源：2026-09-29 · Right Side Broadcasting Network
+- 原標題：FULL: Elon Musk, Jensen Huang, Tom Brown Discuss the AI Revolution & What's Next - 09/29/26
+- 原影片：https://www.youtube.com/watch?v=388P7IFSpwE
+- 摘要：他這場的核心論述是兩件事，而兩件都是他把一個行銷詞換成一個工程詞。第一件是把資料中心改名：他們過去叫資料中心是因為放資料，而現在蓋的是超級智能工廠——它是工廠因為你在產出經濟價值而不只是儲存；由此他把 AI 的公共正當性講成一個地方經濟問題（一年十到二十吉瓦、約一百萬個建設工作、五十年來第一次再工業化、白領也要藍領的經濟形狀、家鄉從失業變成超過剩、稅收可能翻倍、兩億五千萬美元的水回收廠），並留下一句少見的自我要求：他們必須在與社區合作上做得更好，把居民帶進這場工業革命的繁裡。
+- 段落：開場、徹底再造與擁能源的願景、大段是對方談電力、太空與社區、他談開放安全框架與兩項技術、對方談飛行、模型與價值之問
+
+### G20 圍爐對談：與美國商務部長盧特尼克同台
+
+- 頁面：https://jensen.leoskiex.com/video-VrgRI00UPxc.html
+- 日期／來源：2026-09-02 · CNBC Television
+- 原標題：Commerce Sec. Lutnick and Nvidia CEO Jensen Huang in a fireside chat at G20 meeting — 9/2/2026
+- 原影片：https://www.youtube.com/watch?v=VrgRI00UPxc
+- 摘要：2026 年 9 月 G20 期間，黃仁勳與美國商務部長 Howard Lutnick 的爐邊談話，CNBC 轉播版。他說這是史上最大的技術平台轉移，計算正在變成把能源轉成「有生產力的智能」的經濟基礎設施；又主張未來幾年將達到人們所稱的 AGI，而且「我們今天幾乎已經到了」，問題只在這句話意味深長，還是什麼都不意味。同場、從中段切入的版本見 《FULL INTERVIEW: Nvidia CEO Huang Says Worl》 。
+- 段落：開場與場地介紹、平台轉移與再工業化、均衡器與幾乎已到AGI
+
+### 他說聯發科晶片是新一代 Windows PC 的基礎
+
+- 頁面：https://jensen.leoskiex.com/video-7AOR_jUDOUY.html
+- 日期／來源：2026-09 · Bloomberg Podcasts
+- 原標題：Nvidia CEO Says Mediatek Chip is Foundation of New Windows PC
+- 原影片：https://www.youtube.com/watch?v=7AOR_jUDOUY
+- 摘要：2026 年 9 月與聯發科董事長蔡明介一同接受彭博訪問，宣布擴大合作，並由 NVIDIA 認購約 35 億美元的可轉換債券。他說聯發科的系統單晶片將接進 NVLink Fusion，成為微軟那一代「代理時代 PC」的基礎，也能插入資料中心的 AI 工廠。字幕非常破碎，數字與產品名須以正式宣布為準。同場另一支標題見 《Nvidia CEO Huang on the $3.5 Billion Deal 》 。
+- 段落：宣布擴大合作與第一階段成果、認購可轉債與融資疑問、通用加速器不是對立面、供應鏈彼此打開
+
+### 彭博 Talks：與聯發科 CEO 蔡明介談新合作
+
+- 頁面：https://jensen.leoskiex.com/video-9DdrGN9sGhA.html
+- 日期／來源：2026-09 · Bloomberg Podcasts
+- 原標題：Nvidia CEO Jensen Huang & MediaTek CEO Rick Tsai Talk New Partnership | Bloomberg Talks
+- 原影片：https://www.youtube.com/watch?v=9DdrGN9sGhA
+- 摘要：他的立場是：與聯發科的合作不是接納威脅，而是把既有現實變得更容易接進來。他先給出共生的利益結構（你們贏我們多賣、我們贏你們多賣），再用通用性論證為何 NVIDIA 不懼專用晶片，GPU 覆蓋從資料處理、預訓練、後訓練到代理式推論的整個生命週期與所有模型類別，因而最可替換、最耐久、最能創造租金。
+- 段落：宣佈做大、桌上電腦與多代合作、為何投資、信任與循環融資之問、通用對專用、出於客戶要求才合、記憶體補答、對方瓶頸與收尾
+
+### G20 訪談：他認為世界「幾乎」已經到達 AGI
+
+- 頁面：https://jensen.leoskiex.com/video-IDy2SxjMOFM.html
+- 日期／來源：2026-09 · DRM News
+- 原標題：FULL INTERVIEW: Nvidia CEO Huang Says World Is “Practically” Already at AGI During G20 Talk | AI1G
+- 原影片：https://www.youtube.com/watch?v=IDy2SxjMOFM
+- 摘要：同一場 2026 年 9 月 G20 期間、黃仁勳與美國商務部長 Howard Lutnick 的爐邊談話，DRM News 上傳版。本支從「把能源轉成有生產力的智能」中段開始，沒有 CNBC 版開頭的麥克風測試與場地介紹，但同樣收到代表團家庭照的收場，以及那句「我們今天幾乎已經到了 AGI」。完整開場見 《Commerce Sec. Lutnick and Nvidia CEO Jense》 。
+- 段落：從中段切入的同場剪輯、基礎設施與AGI
+
+### 完整談話：AI 是global經濟的規則改變者
+
+- 頁面：https://jensen.leoskiex.com/video-MiAl9CNZUuo.html
+- 日期／來源：2026-09 · DWS News
+- 原標題：FULL REMARKS: Nvidia CEO Jensen Huang Outlines AI Future As Global Economic Game Changer | AI14
+- 原影片：https://www.youtube.com/watch?v=MiAl9CNZUuo
+- 摘要：2026 年 9 月一場座談的剪輯，開頭已在談 AI 的五層堆疊。他說最糟的結果是一個國家因恐懼而沒有用上這項技術；即便接近通用人工智慧，公司仍得為它做「護套」、給它脈絡，工作的目的不會消失。他也把 GPU 說成可替換、耐久的架構，並給出每吉瓦與十年內百吉瓦這類當場數字。
+- 段落：五層蛋糕與代理護套、新技術一開始都像魔法、通用且可替換的架構、幾乎已到與規模化智能
+
+### All-In 訪談：末日論是騙局、超級智慧已經到來
+
+- 頁面：https://jensen.leoskiex.com/video-S7CrlFLAmEA.html
+- 日期／來源：2026-09 · All-In Podcast
+- 原標題：Jensen Huang: The Doomer Hoax, Superintelligence is Here, and The Future of AI (ft. President Trump)
+- 原影片：https://www.youtube.com/watch?v=S7CrlFLAmEA
+- 摘要：這一檔在他全部公開言論裡屬於最特殊的一類，因為它同時記錄了兩件事，而這兩件事必須嚴格分開讀。第一件是他對 AI 末日論最完整的一次正面攻擊。
+- 段落：安全不是假選擇、實驗室與根因、開源對閉源、夢想不同與歷史先、電話進來、對方長段講話非他的、開放進展、新雲與通用智能之問
+
+### 他為什麼決定「把OK絆撕掉」：一次談組織與決策
+
+- 頁面：https://jensen.leoskiex.com/video-WNmUYyqF2P0.html
+- 日期／來源：2026-09 · Fox Business
+- 原標題：Nvidia CEO reveals why he decided to ‘RIP THE BAND-AID OFF’
+- 原影片：https://www.youtube.com/watch?v=WNmUYyqF2P0
+- 摘要：福斯商業一台財報後的訪問。片名來自他說的「把 OK 絆撕掉」：記憶體漲價後，他們選擇重設毛利預期、吸收成本並重新定價。字幕嚴重錯亂，需求加速、明年約七成成長且仍受供應限制、以及他不贊同對 token 課稅，只能謹慎轉述。
+- 段落：場合與需求在加速、買的是工廠、一次重設毛利、一半來自超大規模業者、不贊同對產出課稅
+
+### 談收購 Hugging Face：開放模型對我們極其重要
+
+- 頁面：https://jensen.leoskiex.com/video-ZHXzNEFvO3A.html
+- 日期／來源：2026-09 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang on Hugging Face deal: Open models matter greatly to our company
+- 原影片：https://www.youtube.com/watch?v=ZHXzNEFvO3A
+- 摘要：這是一支十分十九秒的三方訪談（二〇二六年財經電視節目），圍繞他與那個開源社羣公司（字幕作 Hugging Face）的那筆交易。必須先講清本片的結構：場上有三個人，主持人、他、以及那筆交易賣方的主事者（那個開源社羣公司的執行長）。
+- 段落：開場與賣方主事者先講、兩條路、盡量用封閉、誰須自建、報家底、時機與價格值這個數、否認恐懼與對方談團隊加入
+
+### 彭博專訪：談 35 億美元投資聯發科
+
+- 頁面：https://jensen.leoskiex.com/video-jgJgKJpuJTM.html
+- 日期／來源：2026-09 · Bloomberg Television
+- 原標題：Nvidia CEO Huang on the $3.5 Billion Deal With MediaTek
+- 原影片：https://www.youtube.com/watch?v=jgJgKJpuJTM
+- 摘要：這與站內 《Nvidia CEO Says Mediatek Chip is Foundatio》 是同一場 2026 年 9 月彭博訪問、同一份字幕，只是標題改強調 35 億美元可轉換債券。主張與引文請以那一篇為準。字幕同樣破碎。
+- 段落：同一場訪問的另一上傳、聯發科合作與可轉債
+
+### Axios《Open Interest》專訪：NVIDIA 的 AI 未來
+
+- 頁面：https://jensen.leoskiex.com/video-T2q2Zv4ePII.html
+- 日期／來源：2026-08-31 · Bloomberg Television
+- 原標題：An Exclusive Interview with Jensen Huang on Nvidia’s AI Future | Open Interest 8/31/2026
+- 原影片：https://www.youtube.com/watch?v=T2q2Zv4ePII
+- 摘要：這是 Bloomberg《Open Interest》2026 年 8 月 31 日的整集節目（中文標題誤標為 Axios）。黃仁勳和聯發科執行長蔡力行的專訪約在 6 到 26 分，其餘是 Fed、油價、其他企業等財經新聞。專訪主題是 NVIDIA 投資聯發科、深化合作：聯發科以 NVLink Fusion 讓自家 XPU 直接接入 NVIDIA 的 AI 工廠，雙方也合作打造「為代理時代重新發明的 Windows PC」。被問到循環融資時，他說「這不是循環」，雙方各做各的生意。這集字幕是斷裂的大寫隱藏字幕，金額與比例都無法可靠辨識，本文不寫投資金額。
+- 段落：專訪夾在整集財經節目裡、投資聯發科與擴大合作、對方談上市時間與供應鏈、通用晶片是否受客製威脅
+
+### NVIDIA Q2 FY2027 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2026-08-31.html
+- 日期／來源：2026-08-31 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2026/08/31/nvidia-nvda-q2-2027-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 代理所需的運算量相對於人類使用，大概是 15 到 100 倍，視要解決的問題而定。
+  - 主權 AI、區域 AI、新興雲、AI 新創和企業，這部分約佔我們業務一半，每年成長 100%。
+  - 就像很久以前有人問我，我們是晶片公司，為什麼要跟記憶體供應商合作。今天大家明白了，我們把供應鏈工作做到這麼上游，其實相當天才。
+
+### 日本 AI 政策活動主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-0bUvNORSQRA.html
+- 日期／來源：2026-08 · ANI News
+- 原標題：WATCH LIVE: Nvidia CEO Jensen Huang delivers keynote speech at an event on AI policy event in Japan
+- 原影片：https://www.youtube.com/watch?v=0bUvNORSQRA
+- 摘要：2026 年 8 月日本實體 AI／Frontier Project 政策發表會上，黃仁勳的英文主題演講。ANI 這支直播把約四、五分鐘的講稿反覆重播。他說日本必須打造「日本 AI」，工業現場的知識是國家智能、也是國寶，不能外包；實體 AI 在做了十五年之後終於到來，並宣布與 NOETRA 合作建設他稱為全球首個面向實體 AI 的國家級基礎設施。同場日文典禮見 《Full Event: Nvidia CEO Jensen Huang Joins 》 ，另一支英文轉播見 《WATCH LIVE: Nvidia CEO Jensen Huang Delive》 。
+- 段落：講稿被反覆重播的直播、日本必須打造自己的AI、回顧先例與國家級建設
+
+### 南韓訪談：AI 黃金年代與對 Naver 的新投資
+
+- 頁面：https://jensen.leoskiex.com/video-N5UhBCbxdIA.html
+- 日期／來源：2026-08 · Bloomberg Podcasts
+- 原標題：Nvidia CEO Jensen Huang Talks AI Golden Age in South Korea, New Naver Investment (Full Interview)
+- 原影片：https://www.youtube.com/watch?v=N5UhBCbxdIA
+- 摘要：在南韓，他宣布與 SK、Naver 等擴大合作，並說高頻寬記憶體幾乎樣樣都缺；同時和納德拉聯名談開源模型：開源對安全、新創與主權都很必要，封閉並不自動等於安全。這份英文字幕在金額與部分句子上不太穩，數字請以正式公告為準。
+- 段落：場合與南韓擴大合作、未來還會有給電腦用的電腦、路徑可以有很多種、開源必要、封閉不自動等於安全
+
+### 日本政府政策活動：AI 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Ov1qHXbDltQ.html
+- 日期／來源：2026-08 · DRM News
+- 原標題：LIVE: Nvidia CEO Jensen Huang Delivers Major AI Keynote at Japan Government Policy Event | AI1B
+- 原影片：https://www.youtube.com/watch?v=Ov1qHXbDltQ
+- 摘要：2026 年 8 月日本實體 AI／Frontier Project 政策發表會的另一支剪輯，由 DRM News 上傳。前二十多分鐘幾乎都是日文致詞與儀式；黃仁勳的英語致詞只有數分鐘，字幕幾乎沒有空格。他稱實體 AI 已經到來，並說很榮幸與當地夥伴建造據他所知世界第一套服務實體 AI 的國家 AI 基礎設施。同場較完整的活動剪輯見 《Full Event: Nvidia CEO Jensen Huang Joins 》 。
+- 段落：同一場日本活動的另一剪輯、前半是日方致詞與儀式、實體AI已到且應在日本做、平台、模型與虛擬世界
+
+### 他認為 AI 將帶動一波晶片榮景
+
+- 頁面：https://jensen.leoskiex.com/video-Y_Y85u6ErO8.html
+- 日期／來源：2026-08 · Bloomberg Television
+- 原標題：Huang Sees AI Driving Chip Boom
+- 原影片：https://www.youtube.com/watch?v=Y_Y85u6ErO8
+- 摘要：這是一支九分二十二秒的人工智慧高峯會現場轉播訪談，字幕零換人標記，開頭由一位彭博轉播記者介紹她的同事那位記者（字幕作 Ed Ludlow）在現場訪問他，記者與他的話輪交織。歸屬的紀律是把記者的框架與他的論述切開。
+- 段落：只為人建計算機、規模大概要擴、供應受限與誰出資、中美之問與第一則貼文、為何要開放、用可得的只建必須
+
+### 日本經濟產業省實體 AI 政策活動（Firstpost 直播）：黃仁勳致詞「日本必須打造日本 AI」
+
+- 頁面：https://jensen.leoskiex.com/video-fe6vhJ_nGcA.html
+- 日期／來源：2026-08 · Firstpost
+- 原標題：Japan AI Event LIVE: Nvidia CEO Jensen Huang Speaks at AI Policy Event by Japan's Economy Ministry
+- 原影片：https://www.youtube.com/watch?v=fe6vhJ_nGcA
+- 摘要：Firstpost 轉播的 2026 年 8 月日本經濟產業省實體 AI 政策活動，約 38 分鐘，與站內 《Full Event: Nvidia CEO Jensen Huang Joins 》 、 《WATCH LIVE: Nvidia CEO Jensen Huang delive》 等是同一場。全片大多是日文的合影與舞台轉換廣播，黃仁勳的英文致詞只有約四、五分鐘，在 5:30、22:30、34:30 前後重播三次，字幕幾乎沒有空格。他說日本的工業專長就是國家智能、是國寶，日本不能外包國家智能；實體 AI 在十五年耕耘後終於到來；NVIDIA 將與 NOETRA 合作建設他稱為全球第一套面向實體 AI 的國家級 AI 基礎設施，並提供 Nemotron、Cosmos、Omniverse 與 Isaac 等全套平台。
+- 段落：日本必須打造日本AI、實體AI已到且應在日本製造、這不是日本第一次搶先、從大廠到町工廠
+
+### Axios 專訪：他認為 AI 末日論者判斷錯了
+
+- 頁面：https://jensen.leoskiex.com/video-fr1IQspixmM.html
+- 日期／來源：2026-08 · Axios
+- 原標題：Jensen Huang says the AI doomers have it wrong
+- 原影片：https://www.youtube.com/watch?v=fr1IQspixmM
+- 摘要：Axios《Behind the Curtain》Mike Allen 在德州 Fort Worth 的專訪（2026 年 8 月，約 70 分鐘）。他主張開放與封閉模型都需要，企業「不能外包自己的智慧」；AI 末日論和「一半美國工作會消失」都是無稽之談；中國不是一場有終點的賽跑；半導體產業十年內要大五到十倍，記憶體、封裝短缺不是景氣循環；勝負取決於社會用得多快，而不是誰發明。也談到 Claude Mythos 該不該開放、川普對晶片型號的記憶力、NVIDIA 要「盡量小」，以及不戴手錶、「現在是最重要的時刻」。字幕斷裂嚴重，以下只取能確認的論點。
+- 段落：場合與開放與封閉都需要、智慧不能外包與反駁末日論、不是有終點的賽跑、市場看錯了、勝利跟誰發明無關與個人面
+
+### 日本 AI 政策主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-lNokr-5fmLQ.html
+- 日期／來源：2026-08 · India Today Global
+- 原標題：WATCH LIVE: Nvidia CEO Jensen Huang Delivers AI Policy Keynote in Japan
+- 原影片：https://www.youtube.com/watch?v=lNokr-5fmLQ
+- 摘要：India Today Global 轉播的同一場 2026 年 8 月日本實體 AI 政策發表會英文主題演講。講稿與 ANI 的 《WATCH LIVE: Nvidia CEO Jensen Huang delive》 相同，同樣把約四、五分鐘的內容循環播放，結尾多了一段 GoDaddy 廣告。他主張日本必須擁有自己的國家智能，並與 NOETRA 合作建設面向實體 AI 的國家級基礎設施。同場日文典禮見 《Full Event: Nvidia CEO Jensen Huang Joins 》 。
+- 段落：日本演講的另一循環轉播、國家智能與實體AI建設
+
+### 日本實體 AI 峰會完整活動
+
+- 頁面：https://jensen.leoskiex.com/video-zBGIewmT2aQ.html
+- 日期／來源：2026-08 · DWS News
+- 原標題：Full Event: Nvidia CEO Jensen Huang Joins Japan's Landmark Physical AI Summit | DWS News | AI1F
+- 原影片：https://www.youtube.com/watch?v=zBGIewmT2aQ
+- 摘要：2026 年 8 月日本實體 AI 峰會的第三方完整活動剪輯。前十七分鐘幾乎都是首相、經產大臣致詞與合影；他的英語致詞只有數分鐘，且字幕幾乎沒有空格。他稱日本的產業專長就是國家智能、是國家的寶藏，日本不能把國家智能外包，並說將與當地夥伴建造據他所知世界第一套服務實體 AI 的國家 AI 基礎設施。
+- 段落：完整活動裡他只講數分鐘、前半是首相與大臣致詞、產業專長就是國家智能、從風扇改裝到國家級建設
+
+### 打造 NVIDIA 的心態
+
+- 頁面：https://jensen.leoskiex.com/video-I4B37S1dyQQ.html
+- 日期／來源：2026-07 · Y Combinator
+- 原標題：Jensen Huang: The Mindset That Built NVIDIA
+- 原影片：https://www.youtube.com/watch?v=I4B37S1dyQQ
+- 摘要：2026 年 Y Combinator Startup School 的對談。黃仁勳從 NVIDIA 創業時選錯技術、靠 Sega 的合約款撐過去講起，說明公司真正的核心是「加速某一類演算法」，不是做晶片。他談自己為什麼一直深入細節、怎麼看 agent 與開源 AI、AI 對就業的影響，最後給年輕人的建議是好奇心、學習能力與韌性。
+- 段落：創業時選錯的技術、重點是演算法，不是晶片、Sega 的合約、AlexNet 與通用函數近似器、深入細節與組織、系統思維與 agent、開源 AI 與安全、就業、機器人與自駕車、給年輕人的建議
+
+### 美聯社獨家專訪與 Coherent 德州謝爾曼廠動土：黃仁勳談 AI 時代的「新社會規範」與美國再工業化
+
+- 頁面：https://jensen.leoskiex.com/video-VU8vRGWMOy4.html
+- 日期／來源：2026-07 · Associated Press
+- 原標題：AP EXCLUSIVE: Nvidia CEO Jensen Huang says society needs 'new social norms' in age of AI
+- 原影片：https://www.youtube.com/watch?v=VU8vRGWMOy4
+- 摘要：2026 年 7 月美聯社（AP）在德州謝爾曼（Sherman）的獨家專訪與活動錄影，約 52 分鐘。前半是 AP 專訪：黃仁勳說用來生產雷射、把電訊號轉成光的新晶片廠是美國再工業化的一部分；美國在 AI 五層蛋糕的最底層（能源）被壓抑太久、最上層（應用）因為把 AI 講得太可怕而落後；社會要像汽車普及後發明人行道、斑馬線、安全帶那樣建立新的社會規範；出口管制若精準使用是強大工具，NVIDIA 被禁之前在中國有約 95% 市占。後半是光通訊廠 Coherent 擴廠動土，現場展示全球首座、量產規模最大的 6 吋磷化銦晶圓廠，黃仁勳說 AI 是「終極通用技術」，近年製造業回流已創造約 60 萬個工作。
+- 段落：場合與未來會更聰明更安全、五層評估與出口管制、入股、被取代的司機、後半活動、運算需求與十年後
+
+### 為什麼企業需要開放的代理系統
+
+- 頁面：https://jensen.leoskiex.com/video-Yy3JH6dDugc.html
+- 日期／來源：2026-07 · LangChain and 2 more
+- 原標題：Jensen Huang: Why companies need open agent systems
+- 原影片：https://www.youtube.com/watch?v=Yy3JH6dDugc
+- 摘要：2026 年 7 月與 LangChain 的對談。黃仁勳說過去半年生成式 AI 終於變得有用，關鍵是把大語言模型加上可迭代、可接地的「套具」，做成屬於企業自己的超級代理。現場宣布 Nemotron 3 Ultra、Deep Agents 與 OpenShell 執行環境的藍圖，強調專屬智能不能外包，但frontier 模型仍會大量使用。
+- 段落：場合與過去半年終於變得有用、為何投入開放、為模型感到驕傲、從最前線開始、將來建在套具上、現場宣布的藍圖與不該擬人化
+
+### 打造智慧時代的發電機：談 AI 基礎設施
+
+- 頁面：https://jensen.leoskiex.com/video-2UpQbeAZuqA.html
+- 日期／來源：2026-06 · Sequoia Capital
+- 原標題：NVIDIA's Jensen Huang on Building the Dynamo of the Intelligence Age
+- 原影片：https://www.youtube.com/watch?v=2UpQbeAZuqA
+- 摘要：這一檔是他把 AI 講成產業結構最完整的一次公開陳述，也是他最接近做宏觀說服的一次。三件事最值得留下來。
+- 段落：生成、理解、思考與電腦被重做、能有多大、工廠比喻與不可忽略、規模、各國差異與工作的觸發點、任務不同於目的與消除技術鴻溝
+
+### COMPUTEX 2026 主題演講後半段直播：RTX Spark 重新發明 PC、Cosmos 3 與 Isaac GR00T 參考人形機器人
+
+- 頁面：https://jensen.leoskiex.com/video-2W_bw9pILd0.html
+- 日期／來源：2026-06 · GBS
+- 原標題：🔴LIVE: Nvidia CEO Huang Delivers Keynote Speech at Computex Show | AC1W
+- 原影片：https://www.youtube.com/watch?v=2W_bw9pILd0
+- 摘要：GBS 頻道轉播的 2026 年台北 COMPUTEX NVIDIA 主題演講直播片段，約 43 分鐘，從演講中段 RTX Spark 發表處切入（與站內 《LIVE: Nvidia CEO Jensen Huang speaks at Co》 等完整轉播約七成內容重疊），片尾約 8 分鐘是會後歌曲與背景音樂。黃仁勳發表與聯發科合作的 N1X 晶片與 RTX Spark 筆電、桌機與 768GB 記憶體的 DGX Station for Windows，說十年後 PC 會像手機變成智慧型手機一樣徹底改變、家裡會有一台 AI 超級電腦；接著發表實體 AI 世界基礎模型 Cosmos 3、自駕模型 Alpamayo 2 與 Isaac GR00T 參考人形機器人，並說 Vera Rubin 已全面量產、是為代理而生的系統。
+- 段落：從中段開始重新發明電腦、與微軟一起推出新產品線、實體AI與資料難題、自駕模型與收尾
+
+### COMPUTEX 現場演講
+
+- 頁面：https://jensen.leoskiex.com/video-9CJ_MZOOj_E.html
+- 日期／來源：2026-06 · Reuters
+- 原標題：LIVE: Nvidia CEO Jensen Huang speaks at Computex
+- 原影片：https://www.youtube.com/watch?v=9CJ_MZOOj_E
+- 摘要：Reuters 轉播的 2026 年 COMPUTEX 台北主題演講。他說代理式 AI，也就是「有用的 AI」已經到來，駁斥「代理會讓軟體公司倒閉」的說法：代理數量不再受人口限制，會比人用更多工具。後面依序講 Vera Rubin 與 Vera CPU、企業代理工具組、Microsoft 合作的新一代 PC，最後發表 Isaac GR00T 參考人形機器人（全身 31 個自由度、雙手各 25 個，身高六呎、體重一百五十磅，他說「跟我一樣」）。
+- 段落：回家與有用的AI已到、拆解代理、系統與企業工具、參考機器人與模式會到處複製
+
+### 「說 AI 會減少工作？完全胡說」：談 AI 代理
+
+- 頁面：https://jensen.leoskiex.com/video-HWJSTGMGtQw.html
+- 日期／來源：2026-06 · CNBC-TV18
+- 原標題：'People talk about AI reducing jobs. Complete nonsense': NVIDIA CEO Jensen Huang On Agentic AI
+- 原影片：https://www.youtube.com/watch?v=HWJSTGMGtQw
+- 摘要：這是一支十一分鐘的那個圖形晶片公司在台灣的單人主題演講（零換人標記、全程第一人稱與我們；kind 雖被啓發式誤標訪談實為主題演講）。它最喫緊的不是歸屬反轉而是【他自己的無佐證宣稱與道聽】，本檔逐條把它們標成無佐證。
+- 段落：台灣生態系有多大與感謝、代理已到來與詞元需求、電腦樣式改變與套殼像作業系統、示範與反駁軟體公司會倒閉
+
+### 運算的未來：AI、基礎設施與下一步
+
+- 頁面：https://jensen.leoskiex.com/video-PY6TSu3U1Rg.html
+- 日期／來源：2026-06 · Dell Technologies
+- 原標題：Jensen Huang on The Future of Computing | AI, Infrastructure & What’s Next
+- 原影片：https://www.youtube.com/watch?v=PY6TSu3U1Rg
+- 摘要：在 Dell Tech World，他把現在稱作「有用的 AI」時代：代理系統會自己推理、呼叫工具、反覆改計畫，算力需求可到一百倍、一千倍，企業使用也開始起飛。他並展示同一套架構從桌上型到 GB300，說 NVLink 72 是把大型模型當「大腦」來跑的單域電腦。
+- 段落：有用的AI與算力大增、企業使用開始起飛、大腦與這個時代怎麼算帳、同一套架構從桌上到機櫃
+
+### 完整訪談：AI 革命、工作流失，以及是什麼在推著他走
+
+- 頁面：https://jensen.leoskiex.com/video-XVoyL8rzhWs.html
+- 日期／來源：2026-06 · CNA
+- 原標題：Nvidia’s Jensen Huang on the AI revolution, job losses and what drives him | Full interview
+- 原影片：https://www.youtube.com/watch?v=XVoyL8rzhWs
+- 摘要：2026 年 6 月黃仁勳在台灣接受新加坡 CNA 記者 Victoria 的完整專訪。他用「五層蛋糕」說明 AI 革命，強調應用層對社會的影響；反駁 AI 會讓人變懶、會搶走工作的說法：「你不會把工作輸給 AI，會輸給比你更會用 AI 的人」，並直斥把裁員歸咎於 AI 的 CEO「太偷懶」「只是想顯得聰明」。他談到臨時被川普叫上空軍一號赴中國、中國會是「所有人最大的對手」、NVIDIA 成長會帶動整個台灣供應鏈、與張忠謀的交情、台灣父母給他的執著與嚴格；接班人選他不預設，自己則「希望死在工作崗位上」。
+- 段落：五層蛋糕與應用層、不會輸給更會用的人、出訪與對中問題、從母親學到的執著
+
+### 《Only In America》：與萊斯對談移民之路、創業冒險與 AI 五層蛋糕
+
+- 頁面：https://jensen.leoskiex.com/video-ZEL0EAVtCTY.html
+- 日期／來源：2026-06 · Hoover Institution and NVIDIA
+- 原標題：Jensen Huang on Vision, Risk, and the GPU | Only In America
+- 原影片：https://www.youtube.com/watch?v=ZEL0EAVtCTY
+- 摘要：胡佛研究所節目《Only In America》（2026 年 6 月），前國務卿、胡佛研究所所長萊斯（Condoleezza Rice）在 NVIDIA 新總部與黃仁勳對談，約 40 分鐘，穿插歷年資料畫面。他從大樓整年逐時模擬的採光設計談起，回憶九歲與十歲的哥哥從泰國飛到美國、在肯塔基 Oneida 寄宿學校的日子、第一次吃麥當勞、靠「要不要看我的作業」追到 Lori、在 AMD 半工半讀八年才念完史丹佛。談 NVIDIA 創立時用「加速 CPU」與「電玩 3D 圖形當第一個應用」兩個構想解決雞生蛋問題、「我們是一路吃苦走到這裡」；勸年輕人可以同時感恩、不滿足又懷抱大志；把 AI 說成五層蛋糕，最重要的是應用層；最後說自己是只有在美國才可能發生的故事。
+- 段落：場合與大樓先在模擬裡蓋好、童年送到美國、大學與認識太太、創立的兩個想法與給年輕人建議、這一切是否只有在美國才可能
+
+### 抵達台灣：AI 算力「就等於營收」
+
+- 頁面：https://jensen.leoskiex.com/video-btlcKCMWSKA.html
+- 日期／來源：2026-06 · DRM News
+- 原標題：Nvidia CEO Jensen Huang Arrives in Taiwan, Says AI Compute “Equals Revenues” | AI1G
+- 原影片：https://www.youtube.com/watch?v=btlcKCMWSKA
+- 摘要：這是一支十一分鐘的機場抵達式媒體環繞採訪（二〇二五年，那個電腦展前一週他回到當地時在機場被記者圍住錄下），不是棚內訪談，有多名提問者，而字幕只有零星五個換人標記，多數提問句沒有標記，所以本檔採嚴格歸屬法依形勢判定，判定不了者一律標存疑。
+- 段落：寒暄、來得早與那趟旅程、市場、需求與已取得許可可出貨、新建、中央處理器與轉運調查、下一代網路、產能與對手投資
+
+### 中國賭注：他要投資人「不要期待任何事」
+
+- 頁面：https://jensen.leoskiex.com/video-gXUGGZU9bSM.html
+- 日期／來源：2026-06 · Fox Business
+- 原標題：CHINA GAMBLE: Jensen Huang tells investors to expect nothing
+- 原影片：https://www.youtube.com/watch?v=gXUGGZU9bSM
+- 摘要：財報後他對投資人說兩件事：代理式 AI 已能做有產值的工作，需求會遠大於供給好幾年；至於中國，美國已批准向部分客戶出口 H200，但中國政府尚未決定是否放行，因此財測裡「中國貢獻是零」，請投資人不要期待。
+- 段落：場合與已能做有產值的工作、兩件事同時發生與跑道有多長、擁有整套技術與毛利反映價值、已批准出口但對岸尚未決定
+
+### COMPUTEX：Marvell CEO 主題演講，黃仁勳同台
+
+- 頁面：https://jensen.leoskiex.com/video-l2u5ASwMJos.html
+- 日期／來源：2026-06 · VERTEX
+- 原標題：LIVE | Marvell CEO Matt Murphy Delivers Computex Keynote Joined by Nvidia CEO Jensen Huang | VERTEX
+- 原影片：https://www.youtube.com/watch?v=l2u5ASwMJos
+- 摘要：2026 年 6 月 COMPUTEX 第一天，Marvell 執行長 Matt Murphy 的主題演講（VERTEX 直播，約 67 分鐘，前 9 分鐘是等待畫面）。黃仁勳約在 26 分到 35 分上台對談約九分鐘：他說「有用的 AI 已經到來」，代理（agent）是一種拆解、分散式的運算模式，所以連接性變得關鍵；Hopper 為訓練、Grace Blackwell 為推論、Vera Rubin 為代理而生；NVLink Fusion 讓客戶的自研晶片和 NVIDIA 系統融合；銅線能用就用、光學該用就用，未來 5 到 10 年兩者都會用到大量。背景是 NVIDIA 剛對 Marvell 投資 20 億美元。
+- 段落：場合與對方先談搬資料的公司、有用的已到來與規模、協調系統、投資玩笑與從銅轉向光學、離開後對方依距離逐層介紹
+
+### NVIDIA Q1 FY2027 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2026-05-20.html
+- 日期／來源：2026-05-20 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2026/05/20/nvidia-nvda-q1-2027-earnings-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 首先，Colette 是想說我們把季度股利從 0.01 美元提高到 0.25 美元。我想多出的那 0.05 美元對大股東意義重大。
+  - 首先，我們的成長應該快過超大規模雲端業者的資本支出。
+  - 今年是一兆美元，我完全預期會從這裡繼續成長。
+
+### NVIDIA 的護城河守得住嗎？
+
+- 頁面：https://jensen.leoskiex.com/video-Hrbq66XqtCo.html
+- 日期／來源：2026-05 · Dwarkesh Patel
+- 原標題：Jensen Huang – Will Nvidia’s moat persist?
+- 原影片：https://www.youtube.com/watch?v=Hrbq66XqtCo
+- 摘要：Dwarkesh Patel 的長訪談，主題是 NVIDIA 的護城河。黃仁勳說 NVIDIA 的工作是「把電子轉成 token」，這個轉換過程很難被商品化。他說 TPU 是張量處理器，NVIDIA 做的是範圍廣得多的加速運算，並歡迎 TPU、Trainium 上 MLPerf 比一比。他也說明自己為何不賣給出價最高的人，而要做「可以信賴」的供應商。訪談後半是和 Dwarkesh 針鋒相對的中國晶片辯論：他認為把中國逼成獨立生態系，會傷害美國技術堆疊與國家安全。這集字幕殘缺，隔行遺失，本文只整理語意清楚的段落。
+- 段落：把電子轉成輸出、難被商品化、供應鏈跟得上嗎、競爭範圍更廣、投資生態系與中國辯論、可能加入其他加速器
+
+### 卡內基美隆大學畢業典禮主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-icTOYAQ0YP4.html
+- 日期／來源：2026-05 · Jen And David
+- 原標題：Jensen Huang of Nvidia keynote speaker Carnegie Mellon CMU graduation.
+- 原影片：https://www.youtube.com/watch?v=icTOYAQ0YP4
+- 摘要：這是 2026 年卡內基美隆大學畢業典禮的另一支剪輯，比站內 《2026 CMU Commencement Keynote Speaker: Jen》 多了約三分鐘的校長介紹，片尾有一句聽眾的評語。演講本文與那一支相同，主張與引文請以那一篇為準。
+- 段落：同一場畢業演講的另一剪輯、開頭是校長介紹、片尾評語不是他說的
+
+### SCSP《給總統的備忘錄》：黃仁勳談生成式運算、再工業化、對中出口管制與「別嚇跑工程師」
+
+- 頁面：https://jensen.leoskiex.com/video-pMjWLDvnApg.html
+- 日期／來源：2026-05 · Special Competitive Studies Project
+- 原標題：Jensen Huang on Generative Computing, Re-industrialization, & Physical AI
+- 原影片：https://www.youtube.com/watch?v=pMjWLDvnApg
+- 摘要：美國智庫「特別競爭研究計畫」（SCSP）執行長 Ylli Bajraktari 在華府辦公室的第二次訪談（2026 年 5 月），約 43 分鐘。黃仁勳說運算從「檢索式」變成「生成式」；用 AI 五層蛋糕（能源、晶片、基礎設施、模型、應用）回答華府各種問題，最擔心的是應用層落後；說代理的突破來自 harness，Codex 與 Claude Code 讓大部分軟體工作自動化，但 NVIDIA 的軟體工程師反而越請越多；Robotaxi 的科學問題已解決；對中晶片管制讓 NVIDIA 在中國市占「掉了一個零」、基本已經適得其反；開源反而提升資安；並痛批「AI 有兩成機率滅絕人類」之類說法是 CEO 的上帝情結。
+- 段落：場合與檢索式變成生成式、華府該怎麼理解與再工業化、代理突破、科學問題已解決、瘋狂出口、開源、別嚇跑工程師
+
+### 與議員 Ro Khanna 對談：美國的 AI 領導地位
+
+- 頁面：https://jensen.leoskiex.com/video-tofBqR5N1RI.html
+- 日期／來源：2026-05 · Stanford Graduate School of Business
+- 原標題：U.S. Leadership in AI with Jensen Huang, Founder and CEO of NVIDIA, and Congressman Ro Khanna
+- 原影片：https://www.youtube.com/watch?v=tofBqR5N1RI
+- 摘要：2026 年 5 月史丹佛商學院的座談，主持人是前國家安全顧問 H.R. McMaster，與談者包括眾議員 Ro Khanna 與黃仁勳，主題是美國如何維持 AI 領導地位。黃仁勳說資料中心已從存檔變成生產 token 的「工廠」，最大的風險是美國因恐懼而把自己「管」出局；科技業和金融業一樣，是不需要補貼與保護就能領先世界的國寶產業。談工作，他以放射科醫師人數不減反增，反駁「寫完十億行程式碼就沒事做」的想法；談中國與供應鏈，他提醒「對方手上也有彈珠」，世界相互依存、沒有絕對；結尾說 NVIDIA 要找的應屆畢業生是「AI 的專家級使用者」。
+- 段落：場合與資料中心變成工廠、科技是美國的國寶、分配問題與應針對應用來管、給學生：找的是專家級使用者
+
+### 站在 NVIDIA 背後的男人（2026 年 4 月）
+
+- 頁面：https://jensen.leoskiex.com/video-Y334D183ofE.html
+- 日期／來源：2026-04 · How I Built This and Guy Raz
+- 原標題：Jensen Huang: The Man Behind NVIDIA (April 2026)
+- 原影片：https://www.youtube.com/watch?v=Y334D183ofE
+- 摘要：How I Built This 的 Guy Raz 長訪（2026 年 4 月重新發布）。這是一集從頭講到尾的人生故事：小時候被送到肯塔基鄉下寄宿學校、在數學社與電腦社遇見 Lori、在 LSI Logic 學晶片設計、帶著約三萬美元存款辭職創業、NV1 走錯路、DirectX 出現後的生死關頭、RIVA 128 只能一次投片，再到 CUDA 多年賠錢、AlexNet，最後談 AI 恐懼與台灣。他說建立公司「一直都是個人的事」；他最大的擔憂是美國把大家嚇得不敢用 AI。
+- 段落：先知道有多難還會不會再做、寄宿學校到進入半導體、創業走了奇怪的路、他擔心的是把人嚇得不敢用
+
+### Lex Fridman #494：四兆美元的公司與 AI 革命
+
+- 頁面：https://jensen.leoskiex.com/video-vif8NQcjVf0.html
+- 日期／來源：2026-04 · Lex Fridman
+- 原標題：Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494
+- 原影片：https://www.youtube.com/watch?v=vif8NQcjVf0
+- 摘要：2026 年上 Lex Fridman Podcast（第 494 集）的兩個半小時長談。內容包括極致協同設計、當年把 CUDA 放進 GeForce 這個近乎攸關存亡的決定、他所說的四條擴展定律（包含「代理擴展」），以及 OpenClaw 等於重新發明了電腦。他也談 AI 工廠的供應鏈與電網彈性、中國這個「建造者國家」、CUDA 裝機量這道護城河、承受壓力的方式，以及 AI 對工作的影響。這支字幕斷裂嚴重，本文只寫可確認的大意。
+- 段落：場合與極致協同設計、放進每顆遊戲卡、以及四條擴展、供應鏈能源與中國競爭、經濟壓力與遊戲、工作、未來
+
+### AI Conference 2026：他對 AI 未來的完整願景
+
+- 頁面：https://jensen.leoskiex.com/video-0ETDLBleymw.html
+- 日期／來源：2026-03 · DWS News
+- 原標題：FULL KEYNOTE SPEECH: CEO Huang Unveils Nvidia’s Vision for the Future of AI at AI Conference | AI1E
+- 原影片：https://www.youtube.com/watch?v=0ETDLBleymw
+- 摘要：DWS News 剪輯的 GTC 2026 主題演講完整版。他從 CUDA 裝機量飛輪講到「推論是終極的難題」。他引用 SemiAnalysis 說 Blackwell 的每瓦效能被他低報，實際約 50 倍，並說架構錯了，晶片免費也不划算。Vera Rubin 換算成營收約為 Blackwell 的 5 倍，高價值的寫程式負載可再搭 Groq。他也說 OpenClaw 讓「每家 SaaS 都會變成代理即服務公司」，企業 IT 將從兩兆美元變成數兆美元產業。
+- 段落：三個平台與飛輪、推論需求的轉折、新一代系統與硬體、代理即服務的示範
+
+### AI 大會主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-kLPQiwTkTLg.html
+- 日期／來源：2026-03 · Reuters
+- 原標題：LIVE: Nvidia CEO delivers keynote speech at AI conference
+- 原影片：https://www.youtube.com/watch?v=kLPQiwTkTLg
+- 摘要：2026 年 GTC 主題演講的 Reuters 直播：前半小時是暖場音樂，演講約從 33 分開始。他說兩年內運算需求可能增加了上百萬倍。CEO 從此都要用「每瓦 token 吞吐量」來看自己的 AI 工廠。Grace Blackwell 在最賺錢的服務層級把吞吐量拉高約 35 倍。後面還有 Vera Rubin、NVLink 72 搭配 Groq 做低延遲解碼、下一代 Rosa CPU 與 Kyber，以及企業級代理和開放模型。
+- 段落：場合與飛輪正在加速、資料處理與需求、工廠經濟學與硬體路線圖、代理與開放模型
+
+### NVIDIA Q4 FY2026 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2026-02-25.html
+- 日期／來源：2026-02-25 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2026/02/25/nvidia-nvda-q4-2026-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們持續與 OpenAI 推進合作協議，相信已經很接近了。
+  - 本季我們宣布與 Anthropic 合作，並投資他們公司 100 億美元。
+  - 在 Claude Cowork 和 OpenAI 帶動下，運算需求暴增，代理式 AI 的 ChatGPT 時刻已經到來。
+
+### Cisco AI 峰會：與 Chuck Robbins 談 AI 工廠、「讓千花齊放」與企業該怎麼開始
+
+- 頁面：https://jensen.leoskiex.com/video-1zURUZtPAE0.html
+- 日期／來源：2026-02 · Cisco
+- 原標題：The AI Factory: Infrastructure for Intelligence | Jensen Huang, CEO, NVIDIA
+- 原影片：https://www.youtube.com/watch?v=1zURUZtPAE0
+- 摘要：2026 年 2 月 Cisco AI Summit 晚間場，黃仁勳與 Cisco 執行長 Chuck Robbins 的對談，約 43 分鐘；他剛結束兩週亞洲行程、前一晚還在休士頓，台上邊喝紅酒邊開玩笑。他說運算從「明確程式設計」轉向「隱含程式設計」，運算、網路、儲存、安全每一根柱子都要重做，Cisco 會把 NVIDIA 的 AI 網路整合進 Nexus 控制平面。他勸企業別先算 ROI，而是「讓千花齊放」、先說 yes 再問 why，同時把重兵放在公司最核心的工作；用「假設速度無限、質量為零」來思考問題；說 AI 會用工具而不是取代工具，所以軟體公司股價被打壓不合邏輯；建議企業自己蓋一台電腦、把問題留在地端，因為「我最有價值的智慧財產是我的問題」；最後說應該是「AI 在迴圈裡」，不是「人在迴圈裡」。
+- 段落：場合與工廠、隱含程式設計、別先問報酬與豐盛的思維、五層蛋糕與實體AI反駁、該租雲還是自建、有些放地端
+
+### 達梭系統 3DEXPERIENCE World：與 Pascal Daloz 對談虛擬分身、世界模型與 AI 夥伴
+
+- 頁面：https://jensen.leoskiex.com/video-3e6dR82pmdU.html
+- 日期／來源：2026-02 · NVIDIA
+- 原標題：CEO Fireside Chat With Jensen Huang and Pascal Daloz at Dassault Systèmes 3DEXPERIENCE World
+- 原影片：https://www.youtube.com/watch?v=3e6dR82pmdU
+- 摘要：2026 年 2 月達梭系統（Dassault Systèmes）3DEXPERIENCE World 大會上，黃仁勳與達梭執行長 Pascal Daloz 的台上對談，約 37 分鐘。兩家公司宣布四分之一世紀以來最大的合作：達梭的 CATIA、SOLIDWORKS、SIMULIA 等平台將整合 CUDA-X、實體 AI、代理型 AI 與 Omniverse。黃仁勳談 AI 成為基礎設施、設計會百分之百在數位世界完成、PhysicsNeMo 讓模擬快一萬倍、一座 1GW AI 工廠約 500 億美元而 NVIDIA 自己就是用達梭工具設計 AI 工廠的第一個客戶，並說 AI 夥伴不會讓設計師變少，反而讓工具的使用者暴增。
+- 段落：場合與合作起點、堆疊在重做與生命的世界模型、無法算無限、工廠先在虛擬裡運、會否取代工程師與如何保護知識
+
+### NVIDIA 創辦人暨 CEO 黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-8FOdAc_i_tM.html
+- 日期／來源：2026-02 · A Bit Personal with Jodi Shelton
+- 原標題：Jensen Huang: Founder and CEO of NVIDIA
+- 原影片：https://www.youtube.com/watch?v=8FOdAc_i_tM
+- 摘要：Jodi Shelton（GSA 創辦人）的新播客 A Bit Personal 首集來賓，2026 年 2 月上傳。主題偏個人：如何從第一原理建立信念並定期檢查、CEO 每天都要重新證明自己是最適合的人、近 60 位直屬主管、用人從不急、團隊出錯時不找戰犯、Lori 與孩子、小時候在肯塔基學校每天打掃廁所，以及他對「聰明」的新定義：能推斷沒說出口的事。字幕約有一半缺漏，這篇只寫能確認的內容。
+- 段落：播客開場與第一原理、直屬主管與用人、家人、年齡與童年、未來會更忙而不是更閒
+
+### 世界經濟論壇現場演講
+
+- 頁面：https://jensen.leoskiex.com/video-CxysykYyRG8.html
+- 日期／來源：2026-02 · Yahoo Finance
+- 原標題：Nvidia CEO Jensen Huang speaks at the World Economic Forum
+- 原影片：https://www.youtube.com/watch?v=CxysykYyRG8
+- 摘要：2026 年 1 月達沃斯世界經濟論壇上，貝萊德執行長 Larry Fink 主持的對談，Yahoo Finance 轉播版。黃仁勳把 AI 說成五層蛋糕，用放射科說明工作的目的與任務不同，並以舊世代 GPU 租用現貨價仍在上漲，回應泡沫之說。同場較長、含一次重播的版本見 《LIVE: Conversation with NVIDIA CEO Jensen 》 。
+- 段落：達沃斯對談的轉播版、開場報酬率與賣股遺憾、工作目的與放射科近例
+
+### AI 將徹底改變我們計算一切的方式
+
+- 頁面：https://jensen.leoskiex.com/video-P9dX_ek_6yY.html
+- 日期／來源：2026-02 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang: AI is going to fundamentally change how we compute everything
+- 原影片：https://www.youtube.com/watch?v=P9dX_ek_6yY
+- 摘要：這是一支八分三十四秒的雙人問答訪談（財經電視節目），主持人提問、他作答。
+- 段落：主持人開場與需求高到天上、可持續與落到具體公司的案例、大段是主持人的獨白與提問、不像道路、歷史啟發但不會重演
+
+### 世界經濟論壇（達沃斯）對談
+
+- 頁面：https://jensen.leoskiex.com/video-ZQezPbUx0M8.html
+- 日期／來源：2026-02 · ANI News
+- 原標題：LIVE: Conversation with NVIDIA CEO Jensen Huang at World Economic forum | Davos | AI
+- 原影片：https://www.youtube.com/watch?v=ZQezPbUx0M8
+- 摘要：2026 年 1 月達沃斯世界經濟論壇，BlackRock 執行長 Larry Fink 主持的對談（ANI 直播版，約 31 分鐘起整場重播一次）。他把 AI 拆成「五層蛋糕」：能源、晶片與運算、雲端、模型、應用，主張這是人類史上最大的基礎建設，會在每一層創造工作；用放射科說明「工作的目的」與「工作的任務」不同；以 GPU 租用現貨價連舊兩代都在漲當作「泡沫測試」；勸歐洲把強大的製造業和 AI 結合，跳過軟體時代直接進入實體 AI；最後呼籲退休基金參與這波建設。
+- 段落：場合與對方拿報酬率當見面禮、為什麼這次不同與去年三件事、建設在創造工作、談開發中國家、簡單的泡沫測試是看租用市場
+
+### 與貝萊德 Fink 對談：AI 的未來與全球經濟
+
+- 頁面：https://jensen.leoskiex.com/video-eqpkLUUDvNg.html
+- 日期／來源：2026-02 · DRM News
+- 原標題：FULL DISCUSSION: Nvidia CEO Huang on Future of AI & Global Economy With BlackRock’s Fink | AC1G
+- 原影片：https://www.youtube.com/watch?v=eqpkLUUDvNg
+- 摘要：2026 年達沃斯世界經濟論壇上，黃仁勳與貝萊德 Larry Fink 談 AI 與全球經濟的同一場對談，由 DRM News 上傳。內容與 Yahoo Finance 的 《Nvidia CEO Jensen Huang speaks at the Worl》 、較長的 《LIVE: Conversation with NVIDIA CEO Jensen 》 是同一場，開場同樣從 Congress Hall 的「早安」與 IPO 報酬率講起。
+- 段落：達沃斯同場的另一轉寫、完整論證請對讀他篇
+
+### 完整談話：AI 成長下，台灣的關鍵角色
+
+- 頁面：https://jensen.leoskiex.com/video-fvcZ2bx-btM.html
+- 日期／來源：2026-02 · DRM News
+- 原標題：FULL REMARKS: Nvidia CEO Jensen Huang Hails Taiwan’s Role as AI Growth Drives New Chips | AI1G
+- 原影片：https://www.youtube.com/watch?v=fvcZ2bx-btM
+- 摘要：這是一支六分五十九秒的臺灣農曆新年派對媒體圍訪，字幕有換人標記但多落在句中，至少三種聲音：迎接他的主人（說你今天很應景、那個這裡很臺灣）、追問新合約與那個 N1 傳聞的記者、以及問那個美國內容倡議與量子運算角色的記者。歸屬的紀律是先把問與答切開：那個你今天很應景屬主人，那個有無新合約、那個 N1 是不是真的、那個美國內容倡議要不要國會續約屬記者；其餘才是他。
+- 段落：入場寒暄、新年致詞與感謝、有無新合約、行程、傳聞未確認、數量在擴張、以為只建圖形卡、倡議之問、量子與號召研究機構
+
+### 達沃斯 2026：與黃仁勳對談（1 月 21 日）
+
+- 頁面：https://jensen.leoskiex.com/video-Yvz3zby3UDg.html
+- 日期／來源：2026-01-21 · Astro AWANI
+- 原標題：[LIVE] #WEF2026: Conversation with Jensen Huang, President and CEO of NVIDIA | 21th Jan 2026
+- 原影片：https://www.youtube.com/watch?v=Yvz3zby3UDg
+- 摘要：Astro AWANI 直播的 2026 年達沃斯世界經濟論壇同一場對談，片頭多了約一分多鐘音樂，結尾在 Fink 說「我們沒時間了」之後，黃仁勳仍把這波建設說成人類史上最大的基礎設施擴張，請人加入進來。與站內 《LIVE: Conversation with NVIDIA CEO Jensen 》 、 《Nvidia CEO Jensen Huang speaks at the Worl》 是同一場。
+- 段落：片頭多音樂的同場轉播、核對收尾請對讀完整版
+
+### 彭博《Asia Trade》：Rubin AI 晶片如期推進
+
+- 頁面：https://jensen.leoskiex.com/video-t8r6tSz6WoM.html
+- 日期／來源：2026-01-06 · Bloomberg Television
+- 原標題：Nvidia's Jensen Huang Says Rubin AI Chips On Track | Bloomberg: The Asia Trade 01/06/2026
+- 原影片：https://www.youtube.com/watch?v=t8r6tSz6WoM
+- 摘要：Bloomberg《The Asia Trade》2026 年 1 月 6 日的整集節目，在 CES 2026 黃仁勳主題演講結束後播出。黃仁勳本人只出現在一段 Vera CPU 的演講原音，其餘多半是委內瑞拉局勢、亞洲股市等新聞。NVIDIA 相關段落由 Annabelle Droulers 與 Ed Ludlow 解讀：Vera Rubin 已全面量產，同為 1 GW 時吞吐量約是 Blackwell 的 10 倍、token 成本約十分之一，NVIDIA 在每代系統中掌握的內容也越來越多。會後他向分析師證實已向美國政府送出 H200 出口中國的許可申請，並說中國需求強勁。
+- 段落：他只出現在節目的一段原音、介紹新處理器的原音、主播分析已宣布量產、主播對行情與管制的提醒
+
+### CES 現場：與黃仁勳連線
+
+- 頁面：https://jensen.leoskiex.com/video-0NBILspM4c4.html
+- 日期／來源：2026-01 · NVIDIA
+- 原標題：NVIDIA Live at CES with CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=0NBILspM4c4
+- 摘要：NVIDIA 官方頻道版的 CES 2026 主題演講，和 《LIVE: NVIDIA CEO Jensen Huang Speaks at Co》 、 《FULL CES 2026 EVENT: NVIDIA CEO Reveals Ph》 是同一場（站內標 2025 有誤）。這篇從另一個角度讀：他把 2025 年定為開放模型與代理普及的一年，說「代理系統就是介面」，企業軟體不再是填格子的 Excel 或命令列；接著用 Alpamayo 與 Mercedes-Benz 說明 NVIDIA 第一次自己做完整的自駕堆疊；再談 Synopsys、Cadence、Siemens，說要回頭幫助當初讓 NVIDIA 誕生的晶片設計產業；最後宣布 Vera Rubin 全面量產，用電晶體只多 1.6 倍卻換來大得多的推論效能，說明為什麼必須極致協同設計。
+- 段落：軟體與開放模型被重塑、自駕堆疊與機器人、回頭幫設計工具革新、宣布新架構量產
+
+### 次世代機器人：由 Omniverse 與 AI 物理驅動
+
+- 頁面：https://jensen.leoskiex.com/video-2iElDEW13tU.html
+- 日期／來源：2026-01 · DWS News
+- 原標題：JENSEN HUANG REVEALS: NVIDIA CEO Unveils Next-Gen Robotics Powered by Omniverse and AI Physics |AI14
+- 原影片：https://www.youtube.com/watch?v=2iElDEW13tU
+- 摘要：這是 2026 年 CES 主題演講的一段第三方剪輯，與站內 《Jensen Huang Reveals Cosmos Physical AI an》 同一場、不同段落。他談與賓士合作的開源 Alpamayo 自駕堆疊，預計當年分季上路；接著用台上的小機器人說明 Isaac 與 Omniverse 的訓練，並宣布把 CUDA-X、實體 AI 更深地整合進 Cadence、新思與西門子。片尾展示已進入量產的 Vera Rubin，畫面在解說中截斷。
+- 段落：CES演講的中段剪輯、自駕與五層蛋糕、小機器人與模擬訓練、開放模型與新架構命名
+
+### CES（拉斯維加斯）現場演講
+
+- 頁面：https://jensen.leoskiex.com/video-2nhcecncRPw.html
+- 日期／來源：2026-01 · Reuters
+- 原標題：LIVE: Nvidia's Jensen Huang speaks at CES in Las Vegas
+- 原影片：https://www.youtube.com/watch?v=2nhcecncRPw
+- 摘要：Reuters 轉播的 CES 2026 NVIDIA 主題演講，前約 17 分鐘是等待畫面。他說過去十年的運算正被現代化成新的運算方式，每年有數千億美元創投資金流入，一百兆美元產業的研發預算正轉向 AI。他點名 Cursor 是他最喜歡的代理模型之一，說它改變了 NVIDIA 寫程式的方式，並強調 NVIDIA 已是完全開放的前沿模型建造者。最後發表全面量產、由六種晶片組成的 Vera Rubin 平台、解決 KV 快取流量的新儲存層，以及全匯流排加密的機密運算。
+- 段落：CES轉播與等待畫面、錢從哪裡來、自建超算與開放模型、實體AI與新架構
+
+### 消費電子展現場演講
+
+- 頁面：https://jensen.leoskiex.com/video-BccGxNPJWxw.html
+- 日期／來源：2026-01 · DRM News
+- 原標題：LIVE: NVIDIA CEO Jensen Huang Speaks at Computer Electronics Show | AI1N
+- 原影片：https://www.youtube.com/watch?v=BccGxNPJWxw
+- 摘要：DRM News 轉播的 CES 2026 主題演講，2026 年 1 月在拉斯維加斯。他說電腦產業每十到十五年會重置一次平台，AI 正在同時重塑整個運算堆疊。開放模型方面有 Nemotron 3、Cosmos、GR00T 與自駕推理模型 Alpamayo；Alpamayo 搭載在 Mercedes-Benz CLA 上，是 NVIDIA「第一個全堆疊自駕車」，預計第一季在美國上路。重頭戲是已全面量產的 Vera Rubin：一口氣重新設計六顆晶片，打破公司「每代只改一兩顆」的規矩。Rubin GPU 浮點效能約是 Blackwell 的 5 倍，整櫃電晶體多 1.7 倍、推論峰值約 5 倍；另有 BlueField-4 上下文記憶體儲存與矽光子 Spectrum-X。
+- 段落：平台重置與開放模型、實體AI與自駕、一次性重設計多顆晶片、推論的記憶體瓶頸
+
+### CES 主題演講：AI 代理、開放模型與實體 AI 的崛起
+
+- 頁面：https://jensen.leoskiex.com/video-a7nqkc8zgR8.html
+- 日期／來源：2026-01 · DRM News
+- 原標題：Jensen Huang Delivers Keynote at CES, Reveals the Rise of Agentic AI, Open Models, Physical AI |AI1N
+- 原影片：https://www.youtube.com/watch?v=a7nqkc8zgR8
+- 摘要：這是 2026 年 CES 主題演講開頭約十五分鐘的剪輯。他說這一次是兩場平台轉移同時發生：應用建在 AI 之上，軟體則改為訓練、在 GPU 上即時生成。隨後他回顧推理模型、代理系統、實體 AI，以及以 DeepSeek R1 為代表的開放模型浪潮，並把他們自己的開放模型與工具庫一一點名。演講在講到多模型協作時被剪斷。
+- 段落：場合與兩場轉移同時發生、錢從哪裡來與擴展定律時間線、代理系統與開放模型真正起飛、自己營運超算與幻覺怎麼解
+
+### 我們在機器人上已經想了很久
+
+- 頁面：https://jensen.leoskiex.com/video-mP-TyDeVoUU.html
+- 日期／來源：2026-01 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang: We've been thinking about robotics for a long time
+- 原影片：https://www.youtube.com/watch?v=mP-TyDeVoUU
+- 摘要：這是一支七分鐘的電視片段，但他那段最完整的原創論證正好被收進來，而它的結構必須原樣保留：電腦不知道也不在乎它產生的是哪一種詞元（語言、影片、方向盤啟動、手指關節抓取），因為電腦最終只是一堆數字；因此今天能把「每一個人穿外套伸手拿起一杯水喝下去」這段場景輸入一個生成式影片模型並生成出來，那麼為一個人形機器人拿起杯子而生的模型在本質上沒有不同——他看到生成式影片工作得那麼好的那一刻就知道使能技術就在轉角，雖然他同時承認剩下的仍是大量研究與大量技術。這是他的直覺類比，不是任何人形機器人技術已成熟的證據。第二個檔案價值是他那組「三個數字」：訓練那代黑色架構到新架構是四倍、詞元成本降到十分之一、智能工廠的詞元吞吐量增到十倍，而電晶體只用一點七倍，理由是共同設計（同時在中央處理器、圖形處理器、網路、向內與向外擴展交換器、資料處理引擎上創新，六顆全新晶片每一顆都革命性）。這三個倍數全部是他當場口述的公司自述，無基準測試、無工作負載定義、無第三方驗證，本檔一律標注為他的宣稱，絕對不得當成性能或成本數據。第三是他的智能工廠框架：不要把那些電腦想成超級電腦而要想成智能工廠，它們生產詞元，而使用它只有三件事——訓練下一個前沿模型、以最符合成本效益的方式產生詞元、提高整體吞吐量；以及他那句「在智能工廠的世界裡更快等於更便宜」。這個框架裡有兩個必須點名的論證跳躍：他把吞吐量增加直接等同客戶營收增加，又把速度直接等同成本，兩者都依賴未言明的假設（電力、利用率、折舊），必須標明是他的商業論證而非成立的事實。第四，他把開放論證成變現整個那一層與整個那個堆疊的必要條件，也就是開放是他的商業模式，不是開放原始碼理念；同時他宣稱他們是世界上唯一與每一家人工智慧公司、每一個模型、科學每一個領域合作的公司，那個雙重排他與那份他當場點名的公司名單都是他的宣稱，不構成那些公司各自的聲明。最後，歸屬必須極度小心：這支片子的字幕只有七個換人標記，遠少於實際話輪，開頭是主播、接著是那位拉斯維加斯現場記者的長段轉述（分析師追問中國需求與整體需求、她轉述他當時回應兩者都還不錯，她問了那個授權交易的理由、他們談了約半小時），那些全部屬記者所說且本檔沒有他的對應原話，不得引用成他的引文，也不可據以推論他對中國市場的完整立場；他那句「你和我們都知道那個人」裡那位人士與那家生成影片公司（字幕作 Runway）是由記者附和確認的，屬她說；而記者描述她身後螢幕上那張顯示三代價值差異的圖表、那個快速財經節目上問價格的人、以及那家吸塵器公司走得不順，也都是記者所說，本檔一概不查證。他沒有回答價格，只回答了價值，這個選擇本身要保留。
+- 段落：開場與記者轉述、還不是他的話、唯一與每家合作、方式必須開放、時機是一切、電腦不在乎哪種輸、歸結三事：訓練、成本與吞吐量
+
+### GTC 2026：Microduck 小機器人成為全場焦點
+
+- 頁面：https://jensen.leoskiex.com/video--hsU_0qhaBI.html
+- 日期／來源：2026 · G$LIDE
+- 原標題：Jensen Huang's Tiny Microduck Robots Steal the Spotlight at NVIDIA GTC 2026
+- 原影片：https://www.youtube.com/watch?v=-hsU_0qhaBI
+- 摘要：這支八分鐘的影片不是訪談，而是一支單一旁白的技術解說片，這一點決定了怎麼讀它。我方逐行掃過全片兩百四十七行字幕，沒有任何一句是第一人稱：他本人只在旁白口中以第三人稱出現（旁白說他接上四臺小機器人、帶出兩腳小機器人、在主題演講上展示），因此本片無法提供任何可直接歸在他名下的主張，全部內容一律標為旁白者的說明與評註。
+- 段落：這是旁白解說、臺上發生了什麼、訓練出的策略與電腦裡大量重置、真實地面最難、檔案不能證明備、真正展示的是一套可重複的流程
+
+### 與戴爾 CEO 談 AI 代理、記憶體需求與中國
+
+- 頁面：https://jensen.leoskiex.com/video--vdcz0cbNAw.html
+- 日期／來源：2026 · Bloomberg Podcasts
+- 原標題：Nvidia CEO Jensen Huang & Dell CEO Michael Dell on Agentic AI, Memory Demand and China |...
+- 原影片：https://www.youtube.com/watch?v=-vdcz0cbNAw
+- 摘要：他在這場訪談裡的立場可以收斂成一句：智慧必須在它被需要的地方產生，所以運算會跟著脈絡分散到工廠、醫院、車裡與每個人的桌上，而不是集中在一處。由此他推出三件事。
+- 段落：從雲走到邊緣、能做工作與套具、記憶體是瓶頸與數位工作者機會、中國之行、沒直接談那款與台灣、電腦何時到來、合作之問與廣告
+
+### 發表 NVIDIA RTX Spark｜GTC 台北 2026
+
+- 頁面：https://jensen.leoskiex.com/video-11Y3B33oCLE.html
+- 日期／來源：2026 · NVIDIA
+- 原標題：Announcing NVIDIA RTX Spark | GTC Taipei 2026 Keynote by CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=11Y3B33oCLE
+- 摘要：2026 年 GTC 台北主題演講中，他宣布與微軟、聯發科一起重造 PC。新產品線以 RTX Spark 筆電為起點，晶片是與聯發科合作的 N1X，跑完整的 CUDA 與 Windows，並加上代理執行環境。同一條線還有桌機，以及可放在書桌旁、記憶體達 768 GB 的 Windows 版 DGX Station。
+- 段落：關係從這裡開始、要重造電腦、本機原生執行的代理與合作晶片、本機設計房子的示範、一整條產品線、詞的意義會變
+
+### CES 2026：NVIDIA 的小機器人搶走所有鏡頭
+
+- 頁面：https://jensen.leoskiex.com/video-2tLqIhFL0Pw.html
+- 日期／來源：2026 · DPCcars
+- 原標題：NVIDIA’s Little Robots Steal the Show With Jensen Huang at CES 2026
+- 原影片：https://www.youtube.com/watch?v=2tLqIhFL0Pw
+- 摘要：這是一支七分十八秒的消費電子展舞臺展示，主體是他一個人對那些小機器人說話的主講（用你們、你們會出生在這些平臺這種口吻），第二聲音只在問那個機器人會不會處理重力、會不會跳那幾句出現（屬舞臺互動玩話）。與某支同會場不同機位的檔不同，本檔是他本人的主講，歸屬靠第一人稱復數與對機器人講的第二人稱。
+- 段落：小機器人登場與夥伴、物理AI與晶片設計、宣布與工業軟體整合、在電腦裡設計與製造
+
+### GTC 2026：發表 Vera Rubin 平台與開放模型
+
+- 頁面：https://jensen.leoskiex.com/video-3Dx5RKPxnJQ.html
+- 日期／來源：2026 · IT Voice
+- 原標題：NVIDIA GTC 2026 🚀 Jensen Huang Unveils Vera Rubin AI Platform, Open-Source AI Models !
+- 原影片：https://www.youtube.com/watch?v=3Dx5RKPxnJQ
+- 摘要：這是一支十一分四十九秒的那個圖形晶片公司的那個開發者大會主題演講（與那個台灣電腦展同期、字幕十二個 >> 換人標記、kind 為主題演講）。它最喫緊的不是人稱反轉而是【三種不是他本人的聲音】：同臺發表人的旁白、示範影片的旁白、以及示範影片裡那臺車的合成語音。
+- 段落：開場、代理已到來與代理的結構、宣佈那個平台、轉型與機架、工具包、開放模型與同臺旁白、更多宣布、示範旁白與收尾
+
+### GTC 2026 三月（聖荷西）現場主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-5zllPdP4nc8.html
+- 日期／來源：2026 · Santia-REX
+- 原標題：LIVE from San Jose, CA: NVIDIA CEO Jensen Huang at GTC March, 2026
+- 原影片：https://www.youtube.com/watch?v=5zllPdP4nc8
+- 摘要：標題寫成 2026 年 3 月聖荷西 GTC 現場，但逐字稿是一段帶音樂的宣傳旁白，用第三人稱介紹「我們正在見證新工業革命的架構」，結尾還把開頭再播一次。片中沒有黃仁勳第一人稱發言，不能當成他的演講來讀。
+- 段落：這不是他的演講、修辭不能算他說的
+
+### 2026 年度慈善晚宴：與 Juju Chang 對談
+
+- 頁面：https://jensen.leoskiex.com/video-9Wy5tgJR-TU.html
+- 日期／來源：2026 · The Korea Society
+- 原標題：Fireside Chat with Jensen Huang & Juju Chang - 2026 Annual Gala
+- 原影片：https://www.youtube.com/watch?v=9Wy5tgJR-TU
+- 摘要：2026 年韓國協會年度晚宴上，黃仁勳與 Juju Chang 的爐邊談話。他把運算的重做追溯到 1964 年 IBM System/360 以來的第一次，並用五層蛋糕來想 AI 基礎設施。談到安全時，他說 AI 不過是軟體，並不比寵物石頭更有生命，關鍵是對齊、隔離與監看。他最擔心的是美國被嚇到，連自己發明的技術都不敢擁抱。
+- 段落：場合與平台轉移、五層蛋糕、能消費也能輸出、身上有韌性、安全：對齊與沙箱、孩子該怎麼準備、負責任的樂觀
+
+### COMPUTEX 2026 主題演講：AI 路線圖與全球科技影響
+
+- 頁面：https://jensen.leoskiex.com/video-ARi53YXbzjI.html
+- 日期／來源：2026 · ET Now World
+- 原標題：Nvidia Computex 2026 Keynote | Jensen Huang Reveals AI Roadmap & Global Tech Impact | Taiwan
+- 原影片：https://www.youtube.com/watch?v=ARi53YXbzjI
+- 摘要：COMPUTEX 2026 台北主題演講（ET Now World 轉播）。他帶著父母回台，宣布「代理 AI 已經到來、有用的 AI 已經到來」。主軸有三個：代理是分散式系統，思考時用整櫃 GPU，用工具時用 CPU，所以 NVIDIA 推出給代理用的 Vera CPU，把它定位為全新市場；Vera Rubin 進入量產，組裝一櫃從兩小時縮到五分鐘，NVIDIA 已是全球最大網路公司、也是最大 CPU 廠之一；個人端則是與 Windows 合作的 RTX Spark 筆電與家用代理電腦。他也反駁 AI 會減少工程師與消滅軟體公司的說法，說「完全是胡說」。
+- 段落：帶父母回家的開場、軟體產出與工作不會消失、代理架構與新處理器、個人電腦與新筆電
+
+### CadenceLIVE 2026：與 Anirudh Devgan 談「為 AI 而設計」
+
+- 頁面：https://jensen.leoskiex.com/video-Ec6kkQH0Fzo.html
+- 日期／來源：2026 · Cadence Design Systems
+- 原標題：Jensen Huang & Anirudh Devgan on Design for AI and AI for Design at CadenceLIVE 2026 – Fireside Chat
+- 原影片：https://www.youtube.com/watch?v=Ec6kkQH0Fzo
+- 摘要：2026 年 CadenceLIVE 上，黃仁勳與 Cadence 執行長 Anirudh Devgan 的爐邊談話。字幕很碎，但主線仍清楚：生成式 AI 之後進入能呼叫工具的代理式 AI，晶片設計可同時放上成千上萬個代理去做佈局與驗證；後半把物理模擬與「詞進去、動作出來」連到實體 AI。這場與 2024 年同一組合的 《Anirudh Devgan and Jensen Huang - CadenceL》 是不同年份的另一場，不是同場剪輯。
+- 段落：開場與爐邊談話場合、從生成式走到代理式AI、真物理與具身AI
+
+### CES 2026：宣布多項突破性 AI 計畫
+
+- 頁面：https://jensen.leoskiex.com/video-EkVxlYLH5sw.html
+- 日期／來源：2026 · DRM News
+- 原標題：NVIDIA's CEO Jensen Huang Announces Groundbreaking AI Projects at CES 2026 | AI1N
+- 原影片：https://www.youtube.com/watch?v=EkVxlYLH5sw
+- 摘要：DRM News 上傳的 CES 2026 主題演講剪輯。開場就是「哈囉，拉斯維加斯，新年快樂」，他說這次要在一場裡塞進約十五場主題演講的分量，並指出運算正同時經歷兩場平台轉移。本支沒有走到完整版後段的產品線，結尾是一段「一鏡到底、不用手」的駕車示範。與站內 《Jensen Huang Delivers Keynote at CES, Reve》 、 《Jensen Huang Reveals Cosmos Physical AI an》 、 《JENSEN HUANG REVEALS: NVIDIA CEO Unveils N》 是同一場的不同剪輯。
+- 段落：CES開場與同場剪輯、兩場同時的平台轉移
+
+### 卡內基美隆大學 2026 畢業典禮演講
+
+- 頁面：https://jensen.leoskiex.com/video-FZh_0uRgrg4.html
+- 日期／來源：2026 · Carnegie Mellon University
+- 原標題：2026 CMU Commencement Keynote Speaker: Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=FZh_0uRgrg4
+- 摘要：2026 年卡內基美隆大學畢業典禮演講。他從移民家庭、首家 Denny's 洗碗，說到向世嘉坦白技術做不成、卻仍請對方付款的難堪。他告訴畢業生：AI 不太可能取代你，但比你更會用 AI 的人可能會；要安全地推進，也要讓每個人都用得上，然後跑起來，不要走。
+- 段落：場合與移民家庭、美國夢、大學遇見妻子、時機再剛好不過、徹底重寫運算與眼前的不確定、人人可寫、任務不同於目的
+
+### COMPUTEX 2026（台灣）主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-JRfBJWggYx8.html
+- 日期／來源：2026 · NDTV
+- 原標題：NVIDIA CEO Jensen Huang Delivers Keynote At Computex 2026 In Taiwan
+- 原影片：https://www.youtube.com/watch?v=JRfBJWggYx8
+- 摘要：2026 年台北 COMPUTEX／GTC Taiwan 主題演講的一段 NDTV 轉播，從感謝台灣供應鏈講起，在介紹 AI 雲生態系時被截斷。黃仁勳宣布「有用的 AI、代理式 AI 已經到來」，用 GitHub 提交次數說明軟體產出暴增，並說「AI 會減少工作完全是胡說」。同場完整版見官方回放 《NVIDIA GTC Taipei 2026 Keynote | Full Repl》 等互連頁。
+- 段落：台北主題演講的轉播片段、感謝台灣供應鏈、產出需求與代理到來、從運算生態到AI工廠
+
+### COMPUTEX 2026 NVIDIA 主題演講：極限共同設計與 AI 工廠
+
+- 頁面：https://jensen.leoskiex.com/video-LvbUFwNtyPI.html
+- 日期／來源：2026 · NVIDIA
+- 原標題：COMPUTEX 2026 | NVIDIA Keynote | Extreme Co-Design: Building the AI Factory
+- 原影片：https://www.youtube.com/watch?v=LvbUFwNtyPI
+- 摘要：2026 年台北國際電腦展上，NVIDIA 官方上傳的「Extreme Co-Design: Building the AI Factory」片段。標題雖掛在主題演講之下，但這段逐字稿從頭到尾是網路事業資深副總裁 Kevin Deierling 在講，黃仁勳並未出場。完整主題演講見更長的 《Nvidia Computex 2026 Keynote | Jensen Huan》 ，本頁只說明這是同場活動裡的一段夥伴演講。
+- 段落：這不是他的主題演講、應改讀同場完整演講、副總在講改寫運算與產出
+
+### 他在 CES 2026 公布 NVIDIA 最新技術
+
+- 頁面：https://jensen.leoskiex.com/video-M8fL0RUmbP0.html
+- 日期／來源：2026 · Yahoo Finance
+- 原標題：Jensen Huang reveals Nvidia's latest innovations at CES 2026
+- 原影片：https://www.youtube.com/watch?v=M8fL0RUmbP0
+- 摘要：Yahoo Finance 轉播的 CES 2026 主題演講，前約 18 分鐘是等待畫面。他說電腦產業每十到十五年重設一次，這次是兩場平台轉移同時發生。2025 年的大事是擴展定律延續、推理模型，以及 DeepSeek R1 帶起的開放模型浪潮，NVIDIA 推出混合 Transformer 與 SSM 的 Nemotron 3。Vera Rubin 部分，他以「一個月內用 100 兆 token 訓練 10 兆參數模型」做模擬比較，說 Rubin 只需要 Blackwell 約四分之一的系統。
+- 段落：轉播場合與雙平台轉移、擴展定律與開放模型、實體AI與上下文記憶、世代比較的模擬推估
+
+### Dreamforce 2026 完整對談：與 Salesforce CEO Benioff
+
+- 頁面：https://jensen.leoskiex.com/video-N2Zekittusw.html
+- 日期／來源：2026 · DWS News and DRM News
+- 原標題：FULL TALK: NVIDIA CEO Jensen Huang & Salesforce CEO Marc Benioff at Dreamforce 2026 | AI1E
+- 原影片：https://www.youtube.com/watch?v=N2Zekittusw
+- 摘要：這是 2026 年 Dreamforce 上他與 Salesforce 執行長 Marc Benioff 邊走邊談的較完整剪輯。他重申安全是工程問題、不必再立新法，並用開放模型、代理套件與 Open Shell，把每家企業變成代理型公司。片末換人談資料與企業脈絡，那已不是他的發言。
+- 段落：三層基礎設施、每家企業成為代理型企業、安全是工程問題不必新法、勸人不要落後與模型生態
+
+### CES 2026 完整活動：實體 AI 與自動機器人改變產業
+
+- 頁面：https://jensen.leoskiex.com/video-UrMnOp2N9Kw.html
+- 日期／來源：2026 · DWS News
+- 原標題：FULL CES 2026 EVENT: NVIDIA CEO Reveals Physical AI and Autonomous Robots Changing Industries | AI14
+- 原影片：https://www.youtube.com/watch?v=UrMnOp2N9Kw
+- 摘要：DWS News 轉播的 CES 2026 主題演講，與 DRM News 轉播的同場演講內容相同，字幕品質較好。他說十五場主題演講份量的內容要塞進這一場。本篇聚焦兩件事。一是「AI 五層蛋糕全面重做」，意味著過去十年約十兆美元的運算基礎設施要現代化；他也說 DGX Cloud 是自用，不是要進軍雲端生意。二是 Vera Rubin 的工程細節：以發現暗物質證據的天文學家命名，整櫃約 220 兆顆電晶體，採用 NVFP4 格式，能用 45°C 熱水冷卻、不需冷水機，NVLink 頻寬約是全球網路的兩倍多，token 成本約降為十分之一。
+- 段落：五層蛋糕要全面重做、自建超算做開放模型、實體AI的三台電腦、每年都要推進與語意儲存
+
+### COMPUTEX 2026（台北）完整活動：AI PC 革命
+
+- 頁面：https://jensen.leoskiex.com/video-VXIKmdtkBCw.html
+- 日期／來源：2026 · DRM News
+- 原標題：FULL EVENT: Nvidia’s Jensen Huang Unveils AI PC Revolution at COMPUTEX 2026 in Taipei | AI1B
+- 原影片：https://www.youtube.com/watch?v=VXIKmdtkBCw
+- 摘要：DRM News 上傳的 COMPUTEX 2026 台北主題演講完整版，從他上台說「回家真好」開始，重點放在 AI PC。RTX Spark 採用與聯發科合作的 N1X 晶片：Blackwell RTX GPU 有 6,144 個 CUDA 核心、約 1 PFLOPS 的 AI 算力，配 20 核 Grace CPU、128 GB 統一記憶體，用台積電 3 奈米製造。他稱這是 PC 四十年來最大的時刻，並推出桌機、筆電、工作站三種全新 Windows 機器，其中 Windows 版 DGX Station 有 768 GB 記憶體，能跑兆級參數模型。他也直言「AI 減少工作是胡說八道」。
+- 段落：回家開場與產出已經到來、個人電腦的歷史與這一代、本機代理的示範、實體AI與人形機器人
+
+### CES 2026 現場：與黃仁勳連線
+
+- 頁面：https://jensen.leoskiex.com/video-W8WjR6o1u9I.html
+- 日期／來源：2026 · LA Times Studios
+- 原標題：NVIDIA Live with CEO Jensen Huang from CES 2026
+- 原影片：https://www.youtube.com/watch?v=W8WjR6o1u9I
+- 摘要：CES 2026 的 NVIDIA Live 完整直播：前一個多小時是產業座談與等待畫面，黃仁勳的主題演講約從 1:47 開始。他說 NVIDIA 已成為開放模型的前沿建造者，介紹會推理的自駕模型 Alpamayo 與機器人模擬，最後發表全面量產的 Vera Rubin 平台：功耗約為 Grace Blackwell 兩倍，但用 45°C 溫水冷卻、全程機密運算；據他說每個 token 的成本約可再降到十分之一。
+- 段落：暖場之後的開場、已成為開放模型的建造者、讓AI學會物理世界、新架構、冷卻與機密運算
+
+### Dreamforce 2026：與 Dario Amodei、西門子 CEO 辯論 AI 未來
+
+- 頁面：https://jensen.leoskiex.com/video-YmSzE5hpWiQ.html
+- 日期／來源：2026 · DRM News
+- 原標題：Jensen Huang, Dario Amodei and Siemens CEO Busch Debate AI’s Future at Dreamforce 2026 | AI1G
+- 原影片：https://www.youtube.com/watch?v=YmSzE5hpWiQ
+- 摘要：DRM News 轉播的 Dreamforce 2026 Salesforce 主題演講片段（約 63 分鐘），標題說是「辯論」，其實是 Marc Benioff 輪流訪問 Anthropic 的 Dario Amodei、西門子 CEO Roland Busch 與黃仁勳，中間穿插產品示範。黃仁勳約在 31 到 44 分鐘出場，就是站內 《“We Don’t Need New Regulations”: Jensen Hu》 、 《FULL TALK: NVIDIA CEO Jensen Huang & Sales》 那段「邊走邊談」的同一場。這篇補上整場脈絡，並聚焦他的幾個數字與論點：NVIDIA 從 GPU 公司變成全堆疊 AI 基礎設施公司，在六個前沿領域推出開放模型；過去一年 token 用量暴增約 25 倍，開放模型占比從約 30% 升到約 70%；「軟體終結論」與「AI 毀掉工作」都是無稽之談。
+- 段落：場合與開場是另一人的段落、三層基建與為企業做的三件事、安全是工程問題不必新法、兩個反駁與身高玩笑
+
+### AI Conference 2026 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Z_5PKPgUQmg.html
+- 日期／來源：2026 · DWS News
+- 原標題：LIVE: Nvidia CEO Jensen Huang Keynote at AI Conference 2026 | AI1E
+- 原影片：https://www.youtube.com/watch?v=Z_5PKPgUQmg
+- 摘要：黃仁勳在 AI Conference 2026 的主題演講。開場前約半小時是音樂，之後他從 NVIDIA 如何開創新市場、CUDA 與加速運算的歷史講起，談到資料處理、各產業夥伴、AI 工廠的系統設計（NVLink、Vera Rubin）、開放原始碼與 agent 安全。日期原站只標到 2026 年。
+- 段落：開場、開創新市場與開發者、從圖形到非結構化資料、領域專用加速與產業夥伴、深度學習與 AI 的拐點、系統與 Vera Rubin、垂直整合、水平開放、開源與 agent 安全
+
+### Dreamforce 2026：Anthropic、Salesforce 與 NVIDIA 三方會面
+
+- 頁面：https://jensen.leoskiex.com/video-ZdzbBFf7i28.html
+- 日期／來源：2026 · DWS News and DRM News
+- 原標題：FULL EVENT: Anthropic CEO Dario, Salesforce CEO Benioff & Nvidia CEOs Meet at Dreamforce 2026 | AC1E
+- 原影片：https://www.youtube.com/watch?v=ZdzbBFf7i28
+- 摘要：這是 Dreamforce 2026 Salesforce 主題演講的完整轉播。黃仁勳在約 1:10 至 1:23 與 Benioff 邊走邊談，其餘大部分是 Salesforce 的產品發表與客戶案例，Anthropic 的 Dario Amodei 在約 39 分出場。黃仁勳說 NVIDIA 已從 GPU 公司變成全堆疊 AI 基礎設施公司，介紹 Nemotron、Cosmos、Alpamayo、BioNeMo、GR00T 等開放模型，以及代理框架與安全執行環境。談到安全，他說「沒把握就不要發布」，不需要新法規，創新速度與安全是假二選一。他也說「軟體終結論」與「AI 摧毀工作」都是胡說，並提到過去一年開放模型的 token 占比從約 30% 升到約 70%。
+- 段落：他只出現在大會的一段、三段式工業革命比喻、安全是工程問題、勸人不要被拋在後面
+
+### NVIDIA GTC 2026：自駕車與機器人的未來
+
+- 頁面：https://jensen.leoskiex.com/video-bvg4zdOeFMk.html
+- 日期／來源：2026 · DPCcars
+- 原標題：Jensen Huang Reveals the Future of Self Driving Cars and Robots at NVIDIA GTC 2026
+- 原影片：https://www.youtube.com/watch?v=bvg4zdOeFMk
+- 摘要：這是一支十一分鐘的那個圖形晶片公司的那個開發者大會那個機器人與自駕車主題演講（近乎單人、字幕僅一個 >> 換人標記、kind 為主題演講）。它最喫緊的不是歸屬反轉而是【三種不是他本人的聲音】：示範影片的旁白、示範影片裡那臺車的合成語音、以及一首主題大會的歌曲歌詞。
+- 段落：實體代理、自駕已到來與夥伴、多段示範旁白不是他的宣稱、即席與大會歌曲也不是他的話、寒暄收尾
+
+### CES 2026：發表 Cosmos 實體 AI 與 Alpamo 推理自駕車
+
+- 頁面：https://jensen.leoskiex.com/video-c_yhyGhdhgE.html
+- 日期／來源：2026 · DRM News
+- 原標題：Jensen Huang Reveals Cosmos Physical AI and Alpamo Reasoning Autonomous Vehicle at CES 2026 | AI1N
+- 原影片：https://www.youtube.com/watch?v=c_yhyGhdhgE
+- 摘要：這是 2026 年 CES 主題演講後半段，與開頭的 《Jensen Huang Delivers Keynote at CES, Reve》 同一場。他先說企業平台的介面正在變成代理系統，接著發表 Cosmos 這個開放的世界基礎模型，並宣布 Alpamayo：據他說是全球第一個會思考、會推理的自駕車 AI，今天開源，應用層則是與賓士五年合作的成果。
+- 段落：同一場後半、介面變成代理系統、核心問題與需要三台電腦、訓練資料從哪來與合成資料、會思考的自駕、把整層堆疊做熟
+
+### 米爾肯全球會議 2026：與 Becky Quick 談 AI 變得有用、Mythos 與開源防禦、放射科與財富稅
+
+- 頁面：https://jensen.leoskiex.com/video-dUFis1dte14.html
+- 日期／來源：2026 · Milken Institute
+- 原標題：Leading in the Age of AI: A Conversation with NVIDIA CEO Jensen Huang | Global Conference 2026
+- 原影片：https://www.youtube.com/watch?v=dUFis1dte14
+- 摘要：2026 年米爾肯研究所全球會議，CNBC 主播 Becky Quick 訪問黃仁勳，約 46 分鐘（NVIDIA 正值財報靜默期）。他說過去幾個月 AI 才真正變得有用，Claude Code 是第一個能做生產性工作的代理系統，代理所需運算是生成式 AI 的千倍、使用者再多百倍，連四五年前賣的 GPU 都在漲價；AI 是美國再工業化的最好機會。他說 OpenAI 與 Anthropic 等 AI 原生公司毛利已轉正；稱自己是「務實派」，最擔心的是把美國人嚇到不敢用 AI；用「你們都需要 AI，但沒人需要核彈」說明 AI 不是武器；面對 Mythos 這類模型，答案是開源模型組成的「白血球大軍」；反駁 Hinton 的滅絕機率說法，並以放射科為例區分工作的「目的」與「任務」。也談到不介意加州財富稅、希望 Anthropic 與五角大廈和解，以及「你的野心永遠不夠高，要乘以一百」。
+- 段落：場合與冰球從哪來、瓶頸一直在變與投資原則、務實派與開源防禦、放射科與財富稅
+
+### CES 2026 現場演講
+
+- 頁面：https://jensen.leoskiex.com/video-e624tWBQRD0.html
+- 日期／來源：2026 · Associated Press
+- 原標題：LIVE: NVIDIA CEO Jensen Huang speaks at CES 2026
+- 原影片：https://www.youtube.com/watch?v=e624tWBQRD0
+- 摘要：美聯社直播的 CES 2026 主題演講，和 《LIVE: NVIDIA CEO Jensen Huang Speaks at Co》 、 《FULL CES 2026 EVENT: NVIDIA CEO Reveals Ph》 、 《NVIDIA Live at CES with CEO Jensen Huang》 、 《FULL SPEECH: NVIDIA's CEO Jensen Huang Unv》 是同一場，但從演講約 10 分鐘處才開始，結尾多了一段 NG 花絮。這篇聚焦他最後那張「只有蓋超級電腦的人才會愛」的效能圖：訓練速度就是上市時間、技術領先與定價能力，用 Rubin 訓練 10 兆參數模型只需 Blackwell 約 1/4 的系統；一座 GW 級工廠約 500 億美元、受電力限制，所以每瓦吞吐量直接等於營收；另外 45°C 溫水冷卻可省下約 6% 的全球資料中心用電。
+- 段落：從中段開始的同一場、只有蓋超算的人才會愛的圖、功耗與情境記憶、片尾花絮
+
+### Dreamforce 2026：與 Marc Benioff 對談
+
+- 頁面：https://jensen.leoskiex.com/video-eJmR8nPYO5A.html
+- 日期／來源：2026 · Salesforce
+- 原標題：Jensen Huang x Marc Benioff at Dreamforce 2026
+- 原影片：https://www.youtube.com/watch?v=eJmR8nPYO5A
+- 摘要：這是一支九分五十四秒的火邊對談（二〇二六年那家公司的 Dreamforce 大會），對方是該公司的執行長，兩人邊走邊談。本片的說話者判定難度是全批次最高的一類：字幕的換人標記幾乎失效，實測一句話被拆成五個標記、也實測對方的附和詞被整批標成換人，因此所有歸屬只能靠第一人稱與第二人稱的形勢線索逐句判定。
+- 段落：走路開場、對方稱讚與三段框架、全端工廠與三件事讓企業變代理、安全是頭等、部署與摧毀工作無、對方把話題轉問同行
+
+### CES 2026 完整演講：大型次世代 AI 計畫
+
+- 頁面：https://jensen.leoskiex.com/video-hAId5ByLOxM.html
+- 日期／來源：2026 · DRM News and DWS News
+- 原標題：FULL SPEECH: NVIDIA's CEO Jensen Huang Unveils Massive Next-Gen AI Projects at CES 2026 | AI1N
+- 原影片：https://www.youtube.com/watch?v=hAId5ByLOxM
+- 摘要：DRM/DWS News 轉載的 CES 2026 完整主題演講，和 《LIVE: NVIDIA CEO Jensen Huang Speaks at Co》 、 《FULL CES 2026 EVENT: NVIDIA CEO Reveals Ph》 、 《NVIDIA Live at CES with CEO Jensen Huang》 是同一場。這篇聚焦前段他回答「錢從哪裡來」：過去十年約 10 兆美元的運算基礎正在現代化，每年數千億美元創投資金投入，百兆美元產業中佔幾個百分點的研發預算從傳統方法轉向 AI。接著是 NVIDIA 的開放模型版圖：生物（OpenFold 3、Evo 2）、物理與氣候（Earth-2）等，而且這些模型都名列排行榜前段。中間投影片系統當機，他笑說大概是外面有人中了頭獎，然後即興講下去。
+- 段落：CES同一場的另一轉載、錢從哪裡來、投影片沒跟上的現場應變、開放模型與實體AI
+
+### 世界經濟論壇 2026：與黃仁勳對談
+
+- 頁面：https://jensen.leoskiex.com/video-hoDYYCyxMuE.html
+- 日期／來源：2026 · World Economic Forum
+- 原標題：Conversation with Jensen Huang, President and CEO of NVIDIA | WEF Annual Meeting 2026
+- 原影片：https://www.youtube.com/watch?v=hoDYYCyxMuE
+- 摘要：世界經濟論壇官方上傳的 2026 年達沃斯年會對談，由貝萊德執行長 Larry Fink 在 Congress Hall 主持。內容與站內 《LIVE: Conversation with NVIDIA CEO Jensen 》 、 《Nvidia CEO Jensen Huang speaks at the Worl》 是同一場，只是本支片頭多了介紹，結尾致詞之後似乎又接到一次「早安」的重播開頭。五層蛋糕、S-Class 與 GPU 租用現貨價，請與那兩篇對讀。
+- 段落：論壇官方版的同場對談、核對開場收尾請對讀
+
+### AI Conference 2026：主題演講重點
+
+- 頁面：https://jensen.leoskiex.com/video-isOIFzR0qpI.html
+- 日期／來源：2026 · DWS News and DRM News
+- 原標題：WATCH: Nvidia CEO Jensen Huang Keynote Remarks at AI Conference 2026 | AI1E
+- 原影片：https://www.youtube.com/watch?v=isOIFzR0qpI
+- 摘要：2026 年聖荷西 GTC 主題演講開頭約半小時的第三方剪輯，上傳標題寫成「AI Conference 2026」，音訊一開場卻是「歡迎來到 GTC」。黃仁勳說 NVIDIA 現在有三個平台：CUDA-X、系統，以及新的 AI 工廠，並回顧 CUDA 二十週年與 DLSS 5。本支在「人類史上最大的建設」中途結束，完整官方版見 《NVIDIA GTC Keynote 2026》 。
+- 段落：GTC開頭的第三方剪輯、致謝贊助與議程規模、示範與各領域議程
+
+### COMPUTEX 2026（台灣）主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-j59Lm-hgBe8.html
+- 日期／來源：2026 · DRM News
+- 原標題：LIVE: Nvidia CEO Jensen Huang Delivers Powerful Computex 2026 Keynote in Taiwan | AI1Z
+- 原影片：https://www.youtube.com/watch?v=j59Lm-hgBe8
+- 摘要：2026 年 COMPUTEX 期間在台北的「GTC Taiwan」主題演講，他把父母帶上台介紹。他說「有用的 AI」已經來了：代理就是模型加上 harness、工具和技能，CUDA-X 函式庫都會附上給 AI 讀的技能說明。他說 Vera Rubin 是公司史上最有野心的工程，供應鏈規模是 Grace Blackwell 的兩倍，一櫃的組裝從兩小時縮到五分鐘。Vera CPU 定位為「代理時代的 CPU」，另外和 Microsoft 推出 RTX Spark 等全新 Windows PC，並發表 Cosmos 3 與 Alpamayo 2。
+- 段落：場合與有用的AI已經到來、最有野心的工程與中央處理器、企業代理要四樣東西與重造電腦、實體AI與開放模型
+
+### NVIDIA GTC 2026 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-jw_o0xr8MWU.html
+- 日期／來源：2026 · NVIDIA
+- 原標題：NVIDIA GTC Keynote 2026
+- 原影片：https://www.youtube.com/watch?v=jw_o0xr8MWU
+- 摘要：NVIDIA 官方頻道的 GTC 2026 主題演講。他先發表結合 3D 圖學與生成式 AI 的神經渲染 DLSS 5，接著講結構化資料加速和 AI 工廠經濟學，介紹 Groq 3 LPX 機櫃、可串 144 顆 GPU 的 Kyber、Feynman 和太空用的 Vera Rubin Space-1。他說每家公司都需要一套 OpenClaw 策略，就像當年需要 HTTP、Kubernetes 策略，並宣布 BYD、Toyota、GM 等加入 Robotaxi Ready 平台，還有與 Uber 的合作。
+- 段落：三個平台與飛輪、資料處理與工廠經濟學、每家公司都需要代理策略、實體AI與自駕時刻
+
+### Microsoft Build 2026：與納德拉談「不受計量的智慧」
+
+- 頁面：https://jensen.leoskiex.com/video-rASAk00B3JU.html
+- 日期／來源：2026 · Microsoft
+- 原標題：Jensen Huang & Satya Nadella on unmetered intelligence | Microsoft Build 2026
+- 原影片：https://www.youtube.com/watch?v=rASAk00B3JU
+- 摘要：這是一支十分五十五秒的雙人對談訪談（二〇二五年那個開發者大會現場，由該軟體公司官方頻道上傳）。它容易被誤當成新聞訪談，但主持人其實是【另一家軟體公司的執行長】，開場他說謝謝對方來到這個大會、說他知道對你來說台北很晚、說他真的很感謝你熬夜，接著說他一直在看社羣與人們自他上週末主題演講以來在談的事、說那個不受計量的智慧這個概念現在又火了。
+- 段落：三年做成新電腦、機器變成助理、對方談自家、他講世代與整櫃成、下一代為代理世界與新品處理器、一直在準備、把工具加速與致謝
+
+### GTC 柏林 2026 完整主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-t2LLh6HUG2Y.html
+- 日期／來源：2026 · Yahoo Finance
+- 原標題：Nvidia GTC Berlin 2026: Jensen Huang Full Keynote
+- 原影片：https://www.youtube.com/watch?v=t2LLh6HUG2Y
+- 摘要：Yahoo Finance 轉播的 GTC 柏林 2026 主題演講，和 NVIDIA 官方版 《NVIDIA GTC Berlin 2026 Keynote With CEO Je》 是同一場，但字幕較清楚，可以補上官方版缺漏的數字。這篇聚焦歐洲與 AI 工廠的經濟學：NVIDIA 過去一年在歐洲投資近 100 億美元；一座 GW 級資料中心約 500 億美元，每年約可創造 400 億美元營收，延遲三個月就是約 100 億美元營收；所以 DSX 要把組裝移到供應鏈端，讓上線從數月縮到數天。他也把代理描述成由四種電腦組成的系統，中途被台下抗議者打斷，回了一句「都是重要的議題」。
+- 段落：同一場與在歐洲的投資、工廠經濟學與延誤代價、代理是多台電腦組成的系統、台上插曲與全球觀看
+
+### GTC 柏林 2026 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-v-NGxyPjcrE.html
+- 日期／來源：2026 · NVIDIA
+- 原標題：NVIDIA GTC Berlin 2026 Keynote With CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=v-NGxyPjcrE
+- 摘要：GTC 柏林 2026 主題演講。他說 AI 是製造業，不只是軟體：過去十年 NVIDIA 讓 AI 效能提升約一百萬倍，摩爾定律同期只有約一百倍；Vera Rubin 已全面量產，兩年內效能又比 Blackwell 高約 30 倍。這場的核心是代理：他把代理拆成模型、執行框架（harness）、沙箱、知識、工具五個元素，並用 OpenShell 安全沙箱與跑在 BlueField-4 上的 Sentry 處理代理安全。其他發表有 CPO Spectrum-X、DSX Pod AI 工廠、以 Nemotron 後訓練的企業案例、Siemens 工業代理、robotaxi，以及與 Microsoft 合作四年、採用 N1X 晶片的 RTX Spark Windows PC，還有 Hugging Face 小機器人上台。
+- 段落：AI是製造業、新架構量產與光學互連、把代理拆成五個元素、自駕與機器人飛輪
+
+### GTC 台北 2026 主題演講（完整回放）
+
+- 頁面：https://jensen.leoskiex.com/video-wSp6AiNIrsY.html
+- 日期／來源：2026 · NVIDIA
+- 原標題：NVIDIA GTC Taipei 2026 Keynote | Full Replay
+- 原影片：https://www.youtube.com/watch?v=wSp6AiNIrsY
+- 摘要：NVIDIA 官方的 GTC 台北 2026 主題演講完整回放（COMPUTEX 期間）。他以 GitHub 數據為例：2025 年 commit 約 5 億次，2026 年頭幾個月又成長近三倍。全球約三千萬名開發者領約三兆美元薪資，產出等於近九兆美元。他示範用一句話生成台北 101 動畫 GIF、為遺失的遙控器電池蓋生成可 3D 列印的 CAD 檔，說「向 AI 說明需求」就是新的運算模式。之後是 Vera Rubin、Vera CPU、Microsoft 合作的新 PC 與 Isaac GR00T 參考機器人。
+- 段落：回家開場與產出已到、拆解代理應用與示範、函式庫影片、基礎設施、處理器與機器人
+
+### 摩根士丹利 TMT 會議 2026：「算力等於營收」、OpenClaw 與 AI 工廠怎麼付錢
+
+- 頁面：https://jensen.leoskiex.com/video-xv7UVAfyebk.html
+- 日期／來源：2026 · Morgan Stanley
+- 原標題：Morgan Stanley TMT Conference 2026 | Jensen Huang on AI, Compute, Tokens and the New Global Economy
+- 原影片：https://www.youtube.com/watch?v=xv7UVAfyebk
+- 摘要：2026 年摩根士丹利 TMT 會議的台上對談，約 43 分鐘。主持人是 27 年前帶 NVIDIA 上市的摩根士丹利主管（IPO 時 NVIDIA 年營收才 3,000 萬美元，如今單季淨利 460 億美元）。黃仁勳說 NVIDIA 從第一天就是全端公司；兩年內 AI 經歷生成、推理、代理三個轉折，OpenClaw 三週下載量超越 Linux、是「史上最重要的軟體發表」；資料中心是生產 token 的工廠，算力等於營收、也等於 GDP，每瓦 token 數直接決定客戶營收；他喜歡供給受限，因為客戶只能選最好的；並宣布對 OpenAI 的投資定為 300 億美元而非 1,000 億，說未來所有軟體公司都會變成 token 消費者，這就是錢的來源。
+- 段落：場合與從第一天就是全端公司、兩年內三個轉折、算力等於營收、怎麼付錢、限制與實體AI
+
+### 彭博《Surveillance》：談樂觀的財測
+
+- 頁面：https://jensen.leoskiex.com/video--_fzD5zUwiY.html
+- 日期／來源：2025-12 · Bloomberg Podcasts
+- 原標題：Bloomberg Tech Special: Nvidia CEO Jensen Huang on Upbeat Forecast | Bloomberg Surveillance
+- 原影片：https://www.youtube.com/watch?v=-_fzD5zUwiY
+- 摘要：這是 2025 年 12 月他在華府接受彭博訪問的《Surveillance》剪輯，訪談內容與站內 《Bloomberg Tech Special: Nvidia CEO Jensen 》 同一場。片頭片尾是平安、富國銀行、豐田與 PayPal 的廣告，與訪問無關。主張請以那一支較乾淨的訪談為準。
+- 段落：華府彭博訪問的節目版、片頭片尾是廣告、供應與財測的拆法
+
+### 黃仁勳口述歷史
+
+- 頁面：https://jensen.leoskiex.com/video-0c8i4T9BSqY.html
+- 日期／來源：2025-12 · Computer History Museum
+- 原標題：Oral History of Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=0c8i4T9BSqY
+- 摘要：電腦歷史博物館（CHM）的口述歷史，錄於 2024 年 8 月 9 日、2025 年 12 月公開。從 1963 年生於台北、泰國童年、被送到肯塔基寄宿學校講起，經過 Denny's 打工、在奧勒岡州立大學電機系遇見太太 Lori、在 AMD 與 LSI Logic 學到晶片與系統合一；再談 NVIDIA 創業初期押錯技術路線、向 Sega 坦白求助、買下差點報廢的模擬器而救回公司；後段談 CUDA 的「通用但不失加速效率」、AI 的三層改變與安全研究，以及沒有年度計畫的管理方式和給創業者的建議：保持一點無知與不敬。
+- 段落：訪談始末與童年、大學、婚姻與半導體、創業與第一次瀕死、模擬、AI與管理建議
+
+### 彭博科技：談樂觀的財測（Bloomberg Tech）
+
+- 頁面：https://jensen.leoskiex.com/video-2i4PPodn2L8.html
+- 日期／來源：2025-12 · Bloomberg Podcasts
+- 原標題：Bloomberg Tech Special: Nvidia CEO Jensen Huang on Upbeat Forecast | Bloomberg Tech
+- 原影片：https://www.youtube.com/watch?v=2i4PPodn2L8
+- 摘要：2025 年 12 月在華府接受彭博訪問。他說雲端上的 GPU 已賣完，但 Blackwell 還有貨可出，Vera Rubin 預計明年第三季、沿用同一套機櫃架構。中國市場的財測仍當零；一吉瓦資料中心裡他們的貢獻，他澄清是以十億美元計，不是百分比。
+- 段落：場合與雲上賣完但後面還有貨、爬坡進展與對中國財測是零、出口聲明與能源是否更緊、付得起嗎、折舊與那不是百分比
+
+### Joe Rogan Experience #2422
+
+- 頁面：https://jensen.leoskiex.com/video-3hptKYix4X8.html
+- 日期／來源：2025-12 · PowerfulJRE
+- 原標題：Joe Rogan Experience #2422 - Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=3hptKYix4X8
+- 摘要：2025 年 12 月上 Joe Rogan 的長訪談。前半談川普推動製造業回流、美國正處在一場科技競賽，以及他對 AI 安全、意識、工作與「富足」的看法。後半從 NV1 押錯技術、說服 Sega 把剩下的 500 萬美元合約款改成投資、只押電子遊戲、在沒有實體晶片的情況下靠模擬器打造出救命的晶片，講到 CUDA 一度把股價打垮。他說推動自己的是對失敗的恐懼，最後談九歲赴美、在肯塔基寄宿學校的移民經歷。
+- 段落：製造回流與科技競賽、意識不同於智能、能耗、GPU與創業史、童年與寄宿學校
+
+### 美沙投資論壇：川普、馬斯克與黃仁勳同台
+
+- 頁面：https://jensen.leoskiex.com/video-8KA2XUXNrac.html
+- 日期／來源：2025-12 · Yahoo Finance
+- 原標題：President Trump, Tesla's Elon Musk, & Nvidia's Jensen Huang speak at the US-Saudi Investment Forum
+- 原影片：https://www.youtube.com/watch?v=8KA2XUXNrac
+- 摘要：2025 年 11 月 19 日華府美沙投資論壇（Yahoo Finance 轉播，站內標 2025-12）。前約 22 分鐘是黃仁勳、馬斯克與沙烏地通訊部長的同台座談：他說 AI 是基礎設施，運算從「檢索式」變成「生成式」，所以需要 AI 工廠；談工作時他用放射科醫師為例，說 AI 普及後放射科醫師反而增加；宣布與沙國 Humain 合作，xAI 將在當地建 500 MW 資料中心；被問到 AI 泡沫，他用三層轉變回答。之後約一小時是川普的演說，與黃仁勳無關。
+- 段落：論壇場合與AI工廠、工作會變但不會更閒、合作宣布與資料中心、被問會不會有泡沫
+
+### 美沙商業論壇現場：川普、馬斯克與黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-CXF97dfC7a0.html
+- 日期／來源：2025-12 · DRM News
+- 原標題：LIVE: Trump, Elon Musk, and Jensen Huang Speak at US-Saudi Business Forum | AC1G
+- 原影片：https://www.youtube.com/watch?v=CXF97dfC7a0
+- 摘要：2025 年 11 月在華府舉行的美沙投資論壇直播，片頭直接切進黃仁勳、馬斯克和沙烏地通訊與資訊科技部長 Abdullah Alswaha 的對談後段，約 20 分結束。馬斯克預測十到二十年後「工作會變成可選的」，黃仁勳則認為有了 AI 大家反而會更忙。他也宣布沙烏地新創 Humain 將為 xAI 建 500 MW 資料中心、與 AWS 從 100 MW 起步。後段一個多小時是川普的演講，他兩度點名黃仁勳。
+- 段落：切進後段：工作會否可選、化學獎與當地AI公司、文明不能視為理所當然、其後是總統演講
+
+### 中國如何在機器人與 AI 上超前全世界
+
+- 頁面：https://jensen.leoskiex.com/video-K4_pm7X58P8.html
+- 日期／來源：2025-12 · DRM News
+- 原標題：NVIDIA CEO Jensen Huang Reveals How China is Outpacing the World in Robotics and AI | AI1G
+- 原影片：https://www.youtube.com/watch?v=K4_pm7X58P8
+- 摘要：這是一支十一分鐘的那個財經媒體訪談（多方、廿七個 >> 換人標記，提問方會引用他人，開場還從中途切入屬來源中斷）。它最喫緊的地方是【他自己的無佐證自我宣稱】與【提問者主動替他撇清的段落】兩類，本檔逐句把它們與他的真實論述分開。
+- 段落：中途切入與三優先框架、對方轉述、能源與規格口述、從影片到機器人與再工業化需求、跨國比較與對工作的影響
+
+### 美沙投資論壇：與馬斯克談 AI、工作的未來與太空
+
+- 頁面：https://jensen.leoskiex.com/video-Yars9xmXn28.html
+- 日期／來源：2025-12 · Digivation Network TV
+- 原標題：Elon Musk and Jensen Huang Talk AI, Future of Work and Space at US Saudi Investment Forum
+- 原影片：https://www.youtube.com/watch?v=Yars9xmXn28
+- 摘要：他這場對談的立場，最清楚的不是他同意馬斯克什麼，而是他不同意的方式。當馬斯克給出工作將變成可選、貨幣會失去意義這類終局宣言，他沒有反駁也沒有附和，而是換了一個問法：先說不同 horizon 會看到不同結果，然後給一個可查證的近期實證——放射科已經被 AI 轉換，而預言放射科醫師最先消失恰好相反，現在反而聘更多，因為醫師的目標從來是診斷而不是看圖；接著說自己和馬斯克都會因為 AI 更忙，理由不是工作需要他們，而是他們腦中未做的事太多。
+- 段落：開場與對方談人形機器人、從檢索到生成、他不同意終局說、對方宣布專案與太空、加速計算轉折、資料處理與推薦
+
+### 「我們同時被中國和美國封鎖，這是史上第一次」
+
+- 頁面：https://jensen.leoskiex.com/video-aAQzOTwJUNQ.html
+- 日期／來源：2025-12 · DRM News
+- 原標題：NVIDIA CEO Jensen Huang: ‘We’re Banned in China and the US—First in History!’ | AC1G
+- 原影片：https://www.youtube.com/watch?v=aAQzOTwJUNQ
+- 摘要：這是一支十一分鐘的那個財經媒體訪談（多方、十九個 >> 換人標記、提問方主動承擔大量地緣政治敘述、開場還從中途切入屬來源中斷）。它最喫緊的是那段【他自己當場加了自我保留】的「被兩邊禁止」修辭，加上他對某位國家領導人的推崇，與提問方承擔的那一大堆地緣政治敘述，本檔逐句把這三者與他的真實論述分開。
+- 段落：中途切入與三層框架、對方敘述、模型層與開源應用、電力類比與被兩邊禁止的說法、不該讓市場、對方的地緣敘述
+
+### 彭博亞洲晨間：與黃仁勳對談樂觀財測
+
+- 頁面：https://jensen.leoskiex.com/video-fs3DhRznM6U.html
+- 日期／來源：2025-12 · Bloomberg Podcasts
+- 原標題：Nvidia's Upbeat Forecast, A Conversation with CEO Jensen Huang | Bloomberg Daybreak: Asia Edition
+- 原影片：https://www.youtube.com/watch?v=fs3DhRznM6U
+- 摘要：這支二十四分鐘出頭的節目其實由兩個完全不同的段落黏成，讀之前必須先知道這條分界。前半（到 15:33）纔是他本人接受訪問，後半（15:41 之後）是另一檔財經節目：主播播報利率政治、請進一位資產管理公司的組合管理主管談債券與股票部位、接著是收尾口播、片尾重播與贊助廣告。
+- 段落：場合、售罄原話與爬坡怎麼走、中國財測、出口聲明與能源、成長、付得起嗎、折舊與釐清、後半是另一檔、並非他的訪問
+
+### 華府 CSIS 對談（Yahoo Finance 版）：中國的成本優勢、走私說法、大小寫的國家安全
+
+- 頁面：https://jensen.leoskiex.com/video-hypIdkS_aSU.html
+- 日期／來源：2025-12 · Yahoo Finance
+- 原標題：Nvidia CEO Jensen Huang holds fireside chat on AI
+- 原影片：https://www.youtube.com/watch?v=hypIdkS_aSU
+- 摘要：Yahoo Finance 上傳的 2025 年 12 月黃仁勳華府 CSIS 對談，約 50 分鐘（含結尾數分鐘片尾音樂），與另一支 CSIS 官方上傳是同一場，但從「AI 五層蛋糕」之後切入、少了開場介紹。這篇側重官方版精讀較少展開的段落：中國能源較便宜又補貼五成，算下來美國成本是對方的 4 到 8 倍；中國半導體每年翻倍、西方每年只成長兩三成，「追上不用多久」；中國會建好完整技術堆疊再出口；所謂 GPU 走私，「要塞滿一個足球場才夠跑 AI 資料中心」；小寫與大寫的國家安全；NVIDIA 百分之百的工程師都有 AI 助理、卻比以前更忙；以及「這是我絕不想錯過的十年」。
+- 段落：另一轉播、從能源與成本切入、不能讓市場、再工業化與國安、走私說法與工作焦慮、移民之路與是否樂觀
+
+### CSIS 對談：黃仁勳談 AI 五層蛋糕、與中國的競賽、能源與美國再工業化
+
+- 頁面：https://jensen.leoskiex.com/video-jpZ0dPsnIWw.html
+- 日期／來源：2025-12 · Center for Strategic & International Studies
+- 原標題：NVIDIA’s Jensen Huang on Securing American Leadership on AI
+- 原影片：https://www.youtube.com/watch?v=jpZ0dPsnIWw
+- 摘要：2025 年 12 月黃仁勳在華府智庫戰略與國際研究中心（CSIS）與所長 John Hamre 的對談，約 52 分鐘。他把 AI 簡化成「五層蛋糕」：能源、晶片、基礎設施、模型、應用，逐層評比美中：中國的能源是美國的兩倍、蓋東西速度極快；美國晶片領先好幾代但不能自滿；中國在開源模型遙遙領先，而開源是新創、大學與各產業的命脈；最後是誰最先、最廣地應用 AI 誰就贏。他說 NVIDIA 是史上第一家「被兩邊都禁止進中國」的公司，強調科技領導力就是國家安全、能源與再工業化是前提，並以放射科醫師人數不減反增說明 AI 改變的是工作中的任務。
+- 段落：場合與平台是讓別人在上面蓋、逐層評比與被兩邊都禁、沒能源就長不出新產業與瓶頸、人文焦慮與放射科的例子
+
+### 與馬斯克談 AI 會怎麼改變工作與生活（美沙論壇）
+
+- 頁面：https://jensen.leoskiex.com/video-mssPDPWKDD0.html
+- 日期／來源：2025-12 · DRM News
+- 原標題：Jensen Huang, Elon Musk Reveal How AI Will Transform Work-Life at US-Saudi Investment Forum | AI1G
+- 原影片：https://www.youtube.com/watch?v=mssPDPWKDD0
+- 摘要：這是 2025 年 12 月美沙論壇上與馬斯克同席的另一支剪輯，接在站內 《WATCH: Elon Musk and Nvidia's Jensen Huang》 同一場對話的中後段。前面關於「工作將變成自選」、五百兆瓦與太空運算，請與那一篇對讀。這支多出來的是他被問「有沒有 AI 泡沫」時的回答：先看摩爾定律已盡、推薦系統與資料處理轉向加速運算，再看代理式 AI，剩餘需要支撐的部分比表面上少，而且都有理由。
+- 段落：美沙論壇中後段剪輯、主張與前一支相同、被問有沒有AI泡沫
+
+### 「銷售完全破表」：獨家專訪
+
+- 頁面：https://jensen.leoskiex.com/video-qqYwvEmg8fQ.html
+- 日期／來源：2025-12 · Bloomberg Podcasts
+- 原標題：'Off The Charts' Sales | Nvidia CEO Jensen Huang Exclusive Interview (Full Exclusive Interview)
+- 原影片：https://www.youtube.com/watch?v=qqYwvEmg8fQ
+- 摘要：這是一支十一分二十五秒的華盛頓特區獨家財經訪談，字幕零換人標記，那位記者（被他稱為那個 Ed）與他的話輪交織。歸屬靠內容形勢與第一人稱：凡帶公司立場與第一人稱復數的才是他，凡拋出數字框架、引用外部來源的都是她。
+- 段落：賣完之問與供應鏈準備好了、新一代之路與機架架構、對中國的財測說法與配額之問、電力瓶頸、融資紀律與需求為真
+
+### 與馬斯克宣布 xAI 在沙烏地的超大型資料中心
+
+- 頁面：https://jensen.leoskiex.com/video-uuummv7TGlQ.html
+- 日期／來源：2025-12 · CNBC-TV18
+- 原標題：WATCH: Elon Musk and Nvidia's Jensen Huang Announce Massive xAI Data Center in Saudi Arabia | N18G
+- 原影片：https://www.youtube.com/watch?v=uuummv7TGlQ
+- 摘要：2025 年 12 月在沙烏地一場有馬斯克同席的訪問。他把從煉油廠走到 AI 工廠的故事，收成「過去是檢索式運算，現在是即時生成，所以世界各地都需要 AI 工廠」。就業問題上，他不跟馬斯克的「工作將變成自選」拉到同一水平，只用放射科醫生不減反增當近例。500 兆瓦資料中心是馬斯克與 Humain 宣布的，他只談合作與 Omniverse、量子模擬。
+- 段落：場合與從煉油廠走到工廠的故事、對方談工作將變成自選、宣布來自對方、扶起的新創、最後兩題幾乎都是對方在講太空
+
+### NVIDIA Q3 FY2026 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2025-11-19.html
+- 日期／來源：2025-11-19 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2025/11/19/nvidia-nvda-q3-2026-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 外界很多人在談 AI 泡沫。從我們的角度，我們看到的完全不同。
+  - 如你所知，我們在供應鏈規劃上做得非常好。
+  - 架構的效率沒辦法用蠻力解決。這件事沒有蠻力可言。
+
+### GTC 華盛頓：主題演講（2025-10-28）
+
+- 頁面：https://jensen.leoskiex.com/video-xDjbj_sLy_s.html
+- 日期／來源：2025-10-28 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang gives a keynote address at the GTC conference in Washington — 10/28/25
+- 原影片：https://www.youtube.com/watch?v=xDjbj_sLy_s
+- 摘要：CNBC Television 轉播的 GTC 華盛頓特區主題演講（2025 年 10 月 28 日）。內容與同場的 Yahoo Finance、DWS News 轉播相同，但從黃仁勳上台開始，沒有開場影片。本篇聚焦他最清楚的一句話：「AI 不是工具，AI 是工作。」他舉 Perplexity、NVIDIA 全體工程師都在用的 Cursor 和 robotaxi 裡的 AI 司機為例，說明為什麼 AI 能進入 IT 工具從未觸及的那部分經濟，為什麼需要不斷處理新情境的 AI 工廠，以及 NVLink 72 為何在 MoE 模型上大幅領先。其他內容包括為長期記憶設計的 BlueField-4、1 GW 約等於 8,000 櫃的 AI 工廠、與 CrowdStrike 合作 AI 資安、Disney 的 Newton 模擬器。
+- 段落：AI不是工具而是工作者、每次情境都不同所以需要工廠、整片互連展示板、資安代理與企業夥伴
+
+### 倫敦科技週 2025：與英國首相同台
+
+- 頁面：https://jensen.leoskiex.com/video-7TXaADD3ElI.html
+- 日期／來源：2025-06-09 · CharismaticAI
+- 原標題：Kier Starmer, Jensen Huang, Poppy Gustafsson at London Tech Week 9th June 2025
+- 原影片：https://www.youtube.com/watch?v=7TXaADD3ElI
+- 摘要：2025 年倫敦科技週，他與英國首相施凱爾、投資大臣古斯塔夫松同席。他稱 AI 是偉大的均等器，新的程式語言就叫「人話」；並說英國處於「金鳳花」位置：人才與創投都極厚，卻缺少自己的 AI 基礎設施。過去十年 AI 進步了約一百萬倍，要跟上只有登上那艘太空船。
+- 段落：場合與前一天的創業者、首相談速度與技能、金鳳花位置與產業科技化、與每一家、每一地合作的視角
+
+### GTC 2025 三月主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-_waPvOwL9Z8.html
+- 日期／來源：2025-03 · NVIDIA
+- 原標題：GTC March 2025 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=_waPvOwL9Z8
+- 摘要：NVIDIA 官方版的 GTC 2025 三月主題演講。他說去年幾乎全世界都低估了擴展定律：推理與代理讓 token 輕易多出百倍，他預期資料中心建置規模會衝向一兆美元。演講也宣布與 Cisco、T-Mobile 合作 AI-RAN，GM 選擇 NVIDIA，並介紹 Halos 安全體系。他用一兆瓦工廠的 token 營收教大家算 AI 工廠的帳，介紹 Dynamo 和 Blackwell 到 Vera Rubin 的路線圖，最後發表人形機器人基礎模型 GR00T N1，由機器人 Blue 陪他收尾。
+- 段落：場合與神經渲染、資料中心建置會衝向一兆、無線網路與車廠選擇、機櫃級跨越與人形雙系統
+
+### 現代 AI 的思想者：他與 Hinton、LeCun 的願景
+
+- 頁面：https://jensen.leoskiex.com/video-0zXSrsKlm5A.html
+- 日期／來源：2025 · FT Live
+- 原標題：The Minds of Modern AI: Jensen Huang, Geoffrey Hinton, Yann LeCun & the AI Vision of the Future
+- 原影片：https://www.youtube.com/watch?v=0zXSrsKlm5A
+- 摘要：2025 年英國女王工程獎得主圍桌座談，黃仁勳與 Geoffrey Hinton、Yann LeCun、李飛飛、Andrew Ng 等人同席。他只談自己那一段清楚的時刻：作為能用更高層表示來做晶片設計的第一代工程師，後來在深度學習裡看見非常相似的結構，並說模型有效那一下是火花，其餘是工程上的外推。其餘得主的觀點不歸在他名下。
+- 段落：女王工程獎的圍桌座談、用晶片設計理解深度學習、不要把同桌人的話當他的
+
+### CES 2025 主題演講前半段（News18 轉播）：RTX 50 系列、三條擴展定律與代理 AI
+
+- 頁面：https://jensen.leoskiex.com/video-2UC69Kea9ys.html
+- 日期／來源：2025 · CNN-News18
+- 原標題：LIVE Jensen Huang Delivers Keynote Speech | NVIDIA CEO Live | NVIDIA CEO At CES 2025 | News18 | N18G
+- 原影片：https://www.youtube.com/watch?v=2UC69Kea9ys
+- 摘要：印度 CNN-News18 轉播的 2025 年 1 月拉斯維加斯 CES NVIDIA 主題演講，約 50 分鐘，從黃仁勳上台講到發表 Cosmos 為止，約是整場演講的前半段；與 CES 官方完整版 《CES 2025 Keynote with NVIDIA Founder and C》 約八成五內容重疊。內容包括：從 NV1、可程式化 GPU、CUDA、AlexNet 到 Transformer 的歷程，AI 從感知、生成、代理走向實體 AI；RTX 50 系列與「算 200 萬像素、AI 預測其餘 3,300 萬」的神經渲染，RTX 5070 以 549 美元做到 4090 等級效能；預訓練、後訓練、測試時三條擴展定律推動 Blackwell 需求；企業 IT 部門會成為「AI 代理的人資部門」；讓 Windows WSL2 成為一級 AI 平台；最後開始介紹世界基礎模型 Cosmos。
+- 段落：開場與運算史回顧、顯示卡與神經渲染、三條擴展定律、代理與實體世界
+
+### 他希望自己被怎麼記住
+
+- 頁面：https://jensen.leoskiex.com/video-7ARBJQn6QkM.html
+- 日期／來源：2025 · Cleo Abram
+- 原標題：How NVIDIA's Jensen Huang Wants to be Remembered
+- 原影片：https://www.youtube.com/watch?v=7ARBJQn6QkM
+- 摘要：科普 YouTuber Cleo Abram《Huge Conversations》的長訪（2025 年 1 月 CES 之後，約 63 分鐘）。字幕殘缺得很厲害，大約只剩一半的句子，以下只取能確認的論點：從電玩出發，大市場養得起研發，形成技術與市場的飛輪；2012 年 Krizhevsky 與 Hinton 用 GTX 580 訓練 AlexNet；「你不蓋，他們就不能來」；他每天都相信 NVIDIA；AI 能從任何模態的資料學習，用 PDF 或搜尋結果當「事實依據」減少幻覺；Omniverse 加 Cosmos 讓「所有會動的東西都會變成機器人」；DLSS 只算一部分像素、其餘由 AI 補；給學生的第一個建議是學會用 AI；最後談他希望 NVIDIA 被怎麼記住。
+- 段落：場合與從電玩講起的飛輪、那個巨變時刻與怎麼堅持下去、會動的都變機器人與回饋圖學、學會用、以及希望被怎麼記住
+
+### GTC 巴黎 2025（VivaTech）：人工智慧
+
+- 頁面：https://jensen.leoskiex.com/video-7e6-rLEWs_s.html
+- 日期／來源：2025 · Techusiness
+- 原標題：GTC Paris 2025 Keynote (Vivatech) | Nvidia CEO Jensen Huang on Artificial Intelligence
+- 原影片：https://www.youtube.com/watch?v=7e6-rLEWs_s
+- 摘要：2025 年 VivaTech 上 GTC 巴黎主題演講的一段第三方剪輯，開頭已在談 AI、結尾停在全新 RTX Pro 伺服器。他回顧從感知、生成走到代理式與實體機器人，並把 GB200 機櫃形容成兩噸重的「新 GeForce」、一台會思考的虛擬大 GPU。NVLink 背板據他說有約 130 TB/s，比全球網際網路尖峰流量還大。
+- 段落：從感知、生成走到代理、先在數位裡建造一切、從缺貨的節點到製造過程、不是每座機房都能液冷
+
+### 「會持續跟川普政府對話」
+
+- 頁面：https://jensen.leoskiex.com/video-7uYtbUQDMJQ.html
+- 日期／來源：2025 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang: We are going to keep dialogue going with the Trump administration
+- 原影片：https://www.youtube.com/watch?v=7uYtbUQDMJQ
+- 摘要：在 Mad Money 上，他說中國市佔已從約九成五降到五成，這個市場一年約五百億美元，更關鍵的是全球一半的 AI 研究者在那裡；同時強調推理式 AI 讓算力需求跳上百倍、千倍，而下一代 Ultra 與 Blackwell 同架構，可以「滑進去接著跑」。
+- 段落：場合與市佔下降的數字、會持續跟政府對話、推論起飛與已是基礎設施公司、反駁白領血洗、轉代是否順利
+
+### VivaTech 2025（巴黎）演講
+
+- 頁面：https://jensen.leoskiex.com/video-85wA4XJ6164.html
+- 日期／來源：2025 · Haber Lütfen
+- 原標題：Nvidia CEO Jensen Huang Speaks at VivaTech 2025 in Paris
+- 原影片：https://www.youtube.com/watch?v=85wA4XJ6164
+- 摘要：這是一支在巴黎大型科技展上的現場展示與演講剪接：他走上臺直接講一臺企業級機器能跑什麼，接著把話題拉到人工智慧為什麼需要不同的系統，再點名晶圓廠與其製造前演算、一氣唸出自家的框架與解算器並宣佈開源了一個應用函式庫，後半則講新機櫃的規模、開放模型登上排行榜、以及對歐洲聽眾講資料主權。他的論述有兩條主線。
+- 段落：這台機器幾乎什麼都跑、製造前演算與開源庫、會推理的機器與跨代效能、開放模型與資料主權
+
+### 「AI 是人類史上最大的商業機會」
+
+- 頁面：https://jensen.leoskiex.com/video-91itrckfGO4.html
+- 日期／來源：2025 · CNBC Television
+- 原標題：Nvidia CEO Huang: AI is the largest business opportunity in history
+- 原影片：https://www.youtube.com/watch?v=91itrckfGO4
+- 摘要：這支七分半的訪談裡，他做的其實是規模論證：先說全球的計算資本支出在本十年末會走到每年一兆美元、其中絕大多數用於人工智慧，再說他們在那個一兆裡的佔比相當大，最後落到他們有很多基礎設施要建。面對記者問毛利與良率，他的處理方式是轉換問題：他說如果公司不成長毛利當然纔是焦點，但他們成長太快，而今年他們重新發明瞭電腦的結構；他還用一臺電腦六十萬個零組件、三千磅、「像二十臺車」這樣的具體數字把「他們在量產」這件抽象事講成看得見的工程量。
+- 段落：場合與規模判斷、毛利之問被他轉成成長與供應鏈、沒理由不能、三年路線圖是高標、作息、會面與回到那家餐廳
+
+### 完整主題演講：打造 AI 與全球運算的未來
+
+- 頁面：https://jensen.leoskiex.com/video-9AhsOqf7Cfg.html
+- 日期／來源：2025 · DWS News
+- 原標題：FULL KEYNOTE: Nvidia CEO Jensen Huang on Building the Future of AI & Global Computing | AI14
+- 原影片：https://www.youtube.com/watch?v=9AhsOqf7Cfg
+- 摘要：DWS News 轉播的 GTC 華盛頓特區主題演講（2025 年 10 月）。內容與 Yahoo Finance 轉播的同場演講相同，本篇改從「良性循環與極致協同設計」的角度整理：CUDA 花了三十年、AI 花了十五年，都進入了良性循環；要讓循環轉下去就得把成本壓低，而摩爾定律只剩百分比級的進步，所以要靠同時設計 CPU、GPU、網路與交換器的極致協同設計，換取每代約十倍的提升。演講也包括 Nokia 6G、NVQLink 量子互連、與能源部合作的七台超級電腦、約五千億美元的 Blackwell 與 Rubin 訂單能見度、Vera Rubin、Uber robotaxi 與 Disney 的 Blue。
+- 段落：同一場華府演講的另一轉播、CUDA與AI的良性循環、極致協同設計、生意能見度與後續藍圖
+
+### CES 2025：創辦人暨 CEO 黃仁勳主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-AnncPnkBh_Q.html
+- 日期／來源：2025 · CNBC-TV18
+- 原標題：Consumer Electronics Show 2025 LIVE | NVIDIA Founder And CEO Jensen Huang CES Keynote | N18G
+- 原影片：https://www.youtube.com/watch?v=AnncPnkBh_Q
+- 摘要：CES 2025 主題演講（這支直播把同一場約九十分鐘的演講循環播放，後段為重播）。他從 NV1、CUDA 到 AlexNet 回顧三十多年，發表 RTX 50 系列（5070 以 549 美元做到 4090 效能），提出預訓練、後訓練、測試時三條擴展定律，並推出 Cosmos 世界基礎模型、AI 代理藍圖、Thor 車用電腦與桌上型 AI 超級電腦 Project DIGITS。
+- 段落：場合與公司史節點、遊戲與三條擴展定律、搬上台的系統、代理與帶到電腦、實體、自駕與桌上超算
+
+### GTC 巴黎（VivaTech 2025）主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Fr5QvxE9Y8E.html
+- 日期／來源：2025 · César
+- 原標題：NVIDIA CEO Jensen Huang Live GTC Paris Keynote at VivaTech 2025
+- 原影片：https://www.youtube.com/watch?v=Fr5QvxE9Y8E
+- 摘要：這是一支八分五十六秒的主題演講（科技展場合的開發者演講），他獨自站在臺上談人形機器人與實體人工智慧。
+- 段落：從代理接到人形與三層堆疊、即興、示範與和機器人互動、工業革命已開始、思考機與歐洲、收場互動與收束
+
+### GTC 2025：他親Self 解釋 Hopper 架構
+
+- 頁面：https://jensen.leoskiex.com/video-Ft0idYO_7A4.html
+- 日期／來源：2025 · Techusiness
+- 原標題：Nvidia GTC25 Keynote: Jensen Huang, Nvidia’s CEO, explains Hopper
+- 原影片：https://www.youtube.com/watch?v=Ft0idYO_7A4
+- 摘要：這是一支十二分四秒的大會主題演講，字幕零個換人標記、他一人主講，主題是如何衡量一個資料中心的價值。他開場解釋那張工廠圖的兩個軸，把軸講反後當場說「請原諒」自我更正，這句話原樣保留，因為它證明這整段屬即興口述而非唸稿。
+- 段落：兩軸講反後更正與入場稅玩笑、電力限制營收與最優工作點、無法白送與營收頭號殺手的玩笑、這樣一座工廠長什麼樣子
+
+### Computerphile：談 GPU
+
+- 頁面：https://jensen.leoskiex.com/video-G6R7UOFx1bw.html
+- 日期／來源：2025 · Computerphile
+- 原標題：Jensen Huang on GPUs - Computerphile
+- 原影片：https://www.youtube.com/watch?v=G6R7UOFx1bw
+- 摘要：這是一支二十二分四十七秒的雙人問答節目：一位提問者出題，他以第一人稱作答，字幕零換人標記，因此本片最大的工作不是摘要而是把每一句話交還給對的人。內容從測試問題開始（第一臺電腦、快捷鍵、縮排還是空白、喜歡與不喜歡的程式語言、第一個電玩遊戲、茶還是咖啡），中段變成一段紮實的技術自述：怎麼讀論文、怎麼用那個對話模型讀論文，圖形晶片為什麼要分化又為什麼在收斂，兩代分岔，加速運算帶來的跨堆疊設計自由，往上擴展與往外擴展的差別，那個高速互連技術如何把一大羣晶片變成一部巨大晶片，一路到那個智慧化無線電存取網路與靠聲音重新驅動臉部的頻寬構想。
+- 段落：測試題、第一臺電腦與用模型讀、共通是平行平臺、相容與兩次岔、怎麼規劃、從預封裝走到智慧、出乎意料的用途、無線電與視訊
+
+### 米爾肯全球會議 2025：與黃仁勳對談
+
+- 頁面：https://jensen.leoskiex.com/video-HT8-KPAjpiA.html
+- 日期／來源：2025 · Milken Institute
+- 原標題：A Conversation with Nvidia CEO Jensen Huang | Global Conference 2025
+- 原影片：https://www.youtube.com/watch?v=HT8-KPAjpiA
+- 摘要：2025 年米爾肯研究所全球會議上，黃仁勳與 Michael Milken 對談。他連續用「是」回答這是下一場工業革命、也是下一場製造革命，並把 AI 工廠說成繼能源、資訊之後的智能基礎設施。談工作時他說，你不會把飯碗輸給 AI，而會輸給會用 AI 的人；同時主張生成式 AI 是縮小技術鴻溝的最大機會。
+- 段落：是工業革命也是製造革命、從能源產出智能的工廠、不會輸給會用的人、產業只服務一小片、要找什麼人
+
+### ServiceNow Knowledge 2025：與 Bill McDermott 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Iy0KaTmoz14.html
+- 日期／來源：2025 · NVIDIA
+- 原標題：Jensen Huang and Bill McDermott at the ServiceNow Knowledge25 Keynote
+- 原影片：https://www.youtube.com/watch?v=Iy0KaTmoz14
+- 摘要：2025 年 ServiceNow Knowledge 主題演講。他稱 ServiceNow 注定成為企業 AI 代理的作業系統，並與對方共同宣布推理模型 Apriel Nemotron。他把數位勞動者要做的事分成理解多模態內容、用資料飛輪持續改進，以及讓代理像員工一樣團隊合作，再由控制塔來調度。
+- 段落：場合與對方先談代理式、注定成為企業代理系統與三層、怎麼認識、含糊環境裡的價值、要真正用上得從平台開始
+
+### CES 2025 主題演講：創辦人暨 CEO 黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-K4qQtPpSn-k.html
+- 日期／來源：2025 · CES
+- 原標題：CES 2025 Keynote with NVIDIA Founder and CEO, Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=K4qQtPpSn-k
+- 摘要：CES 官方頻道上傳的 CES 2025 主題演講。前約二十分鐘是暖場、CES 官方影片和 CTA 執行長 Gary Shapiro 的開場，黃仁勳約從 27 分開始。他用「輸入、轉譯、輸出各是什麼模態」三個問題拆解所有 AI 應用。內容依序是 RTX 50、三條擴展定律、AI 代理、Cosmos、自駕與 Isaac GR00T，壓軸是桌上型 AI 超級電腦 Project DIGITS：他說名字還沒定案、歡迎提議，兩台串接就是「double digits」。
+- 段落：暖場之後的開場、用三種模態理解應用、顯示卡、擴展定律與系統、機器人與壓軸個人超算
+
+### 談財報、中國、川普與遊戲
+
+- 頁面：https://jensen.leoskiex.com/video-KB-TfLWlCOg.html
+- 日期／來源：2025 · Yahoo Finance
+- 原標題：Nvidia CEO Jensen Huang talks earnings, China, Trump, and gaming
+- 原影片：https://www.youtube.com/watch?v=KB-TfLWlCOg
+- 摘要：雅虎財經在 2025 年第二季財報後的訪問。他說不含中國已是創紀錄一季、下一季指引也是；中國約五百億美元、年增約五成的市場若能進去是額外加分。網路已拆成向上、向外、跨廠三層，乙太網產品線年化約一百億美元。被問會不會像英特爾那樣讓政府入股，他說沒有，也還沒談過。
+- 段落：不含中國已是創紀錄的一季、對每家都重要、還要過什麼關卡、很宅的網路業務、會否讓政府入股、最後回到遊戲
+
+### CES 2025：機器人發表
+
+- 頁面：https://jensen.leoskiex.com/video-LETO_-keVFg.html
+- 日期／來源：2025 · DPCcars
+- 原標題：NVIDIA CEO Jensen Huang Robots Presentation at CES 2025
+- 原影片：https://www.youtube.com/watch?v=LETO_-keVFg
+- 摘要：這是一支八分四十八秒的主題演講（消費電子展場合），他獨自站在臺上談人形機器人與實體人工智慧。
+- 段落：轉折點就在眼前與三種機器人、示範旁白與訓練工作流、機器人時代已到、還有一件與命、第一代判斷、拉回當下與桌上那
+
+### CES 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-MC7L_EWylb0.html
+- 日期／來源：2025 · IGN
+- 原標題：NVIDIA CEO Keynote Livestream | CES 2025
+- 原影片：https://www.youtube.com/watch?v=MC7L_EWylb0
+- 摘要：IGN 轉播的 CES 2025 NVIDIA 主題演講全程。前約一小時是等待畫面，Gary Shapiro 開場後，黃仁勳約從 1:16 開始講。內容是 RTX 50 系列、三條擴展定律、已全面量產的 Blackwell、企業 AI 代理、Cosmos 世界基礎模型、車用與機器人，以及桌上型 AI 超級電腦 Project DIGITS。他預測自駕會是第一個數兆美元級的機器人產業，NVIDIA 車用業務今年年化約五十億美元。
+- 段落：場合與從第一顆晶片講起、遊戲與三條擴展定律、企業代理與世界模型、車用與桌上個人超算
+
+### 消費端 AI 的採用速度快得驚人
+
+- 頁面：https://jensen.leoskiex.com/video-MN1m7CtdUCY.html
+- 日期／來源：2025 · Fox Business
+- 原標題：Nvidia CEO: Consumer AI adoption is incredibly fast
+- 原影片：https://www.youtube.com/watch?v=MN1m7CtdUCY
+- 摘要：這是一支十一分鐘的雙人電視訪談（二〇二五年，那個季度財報之後），女主播 LIZ 訪他。字幕有零星六個換人標記但多數句子仍要靠形勢判定，且全片字幕全大寫、多處聽錯、部分句子破碎，所以本檔採嚴格歸屬法並把破碎處一律標可能聽錯。
+- 段落：主播開場、每個人都在搶著採用、對方模型之問與需求變強、離開白宮的感覺與審查下的落差、推理被引述與新形態的應用面
+
+### GTC 巴黎 2025：自動駕駛與機器人
+
+- 頁面：https://jensen.leoskiex.com/video-NMKNrPi4Jm4.html
+- 日期／來源：2025 · Techusiness
+- 原標題：GTC Paris 2025 Keynote (Vivatech) | Nvidia CEO Jensen Hwang on Autonomous Driving and Robotics
+- 原影片：https://www.youtube.com/watch?v=NMKNrPi4Jm4
+- 摘要：2025 年 GTC 巴黎（VivaTech）主題演講的自動駕駛與機器人格。他說會移動的東西都會成為機器人，並以安全為核心介紹 Drive 與 Halo。人形機器人至今難以普及，是因為太難編程；他們用 Thor、機器人作業系統，以及在服從物理定律的 Omniverse 裡訓練來解決這件事。現場請出一個在虛擬世界學會走路的機器人。
+- 段落：場合與三個地方造超算、安全體系與巨大的乘數、為什麼還沒發生：太難編程、資料極難取得與下一波已開始
+
+### 「我說過我 30 歲會當上 CEO」：他跟太太搭訕的那句話
+
+- 頁面：https://jensen.leoskiex.com/video-NuTZNgrLBJk.html
+- 日期／來源：2025 · Mint
+- 原標題：NVIDIA's Jensen Huang On How He Wooed His Wife Saying He'll Be CEO By 30, Leaves Students In Splits
+- 原影片：https://www.youtube.com/watch?v=NuTZNgrLBJk
+- 摘要：香港科技大學頒授黃仁勳榮譽博士時的校園爐邊對談（Mint 轉載），主持人是港科大校董會主席沈向洋，台下多是學生。他談 AI 讓電腦從「手寫軟體」變成從資料學習、能在各種模態之間轉換；說預訓練不夠，像大學畢業後還要後訓練與推理；NVIDIA 十年把運算成本降低百萬倍是公司最大貢獻；大學的結構性問題是研究經費各自為政，應建全校共用的 AI 超級電腦。領導方面，他說自己「超級累」、CEO 必須不斷自我重塑、「沒有人獨自失敗」；最讓學生笑翻的是他怎麼追到太太：「要不要看我的作業？」最後點名大灣區同時擁有機電整合與 AI，是發展汽車、無人機與人形機器人的獨特地區。
+- 段落：場合與從資料學習、預訓練不夠與模擬生物學、當執行長超級累、給學生：使用模型與機器人
+
+### ServiceNow Knowledge 2025：Bill McDermott、黃仁勳與 Acquired
+
+- 頁面：https://jensen.leoskiex.com/video-ODc2tv2sP5M.html
+- 日期／來源：2025 · Techusiness
+- 原標題：ServiceNow Knowledge 2025 keynote | Bill McDermott Jensen Huang and Acquired Podcast
+- 原影片：https://www.youtube.com/watch?v=ODc2tv2sP5M
+- 摘要：這與站內 《Jensen Huang and Bill McDermott at the Ser》 是同一場 2025 年 ServiceNow Knowledge 主題演講的較長剪輯。本支在對談前多了約兩分半鐘，由麥克德莫特介紹免費的 ServiceNow University 與 2027 年三百萬名 AI 學習者的目標；對談本身與官方版同一場，詳細轉述請看那一篇。
+- 段落：同一場大會的較長剪輯、開頭是主辦人談學習、對談與官方版同一場、閉幕不是他的主張
+
+### GTC 2025：量子與 AI 超級電腦的突破
+
+- 頁面：https://jensen.leoskiex.com/video-PJ65NEUi5iw.html
+- 日期／來源：2025 · DRM News
+- 原標題：J.Huang Reveals Nvidia’s Quantum And AI Supercomputing Breakthroughs | GTC 2025 | DRM News | AI1F
+- 原影片：https://www.youtube.com/watch?v=PJ65NEUi5iw
+- 摘要：在 GTC 2025，他宣布把量子處理器與 GPU 超級電腦直連，做錯誤更正、校正與混合模擬，並說能源部將與他們合作建造七台新的科學用 AI 超級電腦。隨後他把 AI 重新說成：不只是聊天機器人，而是一整層被改寫的運算堆疊，幾乎任何有結構的東西都可以變成 token。
+- 段落：場合與從費曼的想像說起、必須直連超算、架構可擴充、將合作建造新的科學超算、遠不止聊天、這層堆疊從能源起
+
+### GTC 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-RT2oQs0XUtY.html
+- 日期／來源：2025 · Yahoo Finance
+- 原標題：Nvidia CEO Jensen Huang delivers keynote speech at 2025 GTC
+- 原影片：https://www.youtube.com/watch?v=RT2oQs0XUtY
+- 摘要：Yahoo Finance 轉播的 GTC 2025 主題演講，前後有主播的盤勢評論。他說代理式 AI 與推理讓 token 用量輕易多出百倍。他教觀眾用「每秒 token × 反應速度」的柏拉圖曲線看 AI 工廠，並推出 AI 工廠作業系統 Dynamo。Blackwell NVL72 在相同功率下比 Hopper 強約 25 倍（他自嘲是「營收毀滅長」）。最後公布 Vera Rubin 路線圖、矽光子交換器、GM 合作，以及人形機器人基礎模型 GR00T N1。
+- 段落：場合與從感知走到代理式、各領域都需要專屬函式庫、資料中心與用功率算工廠收入、路線圖與企業要新電腦與儲存
+
+### 倫敦科技週 2025：與英國首相施凱爾同台談 AI 人才與基礎設施（Bloomberg The Pulse）
+
+- 頁面：https://jensen.leoskiex.com/video-SsNS3Xm9ig4.html
+- 日期／來源：2025 · Bloomberg Television
+- 原標題：Nvidia's Jensen Huang Talks Up UK's AI Talent at London Tech Week | Bloomberg The Pulse 06/09
+- 原影片：https://www.youtube.com/watch?v=SsNS3Xm9ig4
+- 摘要：2025 年 6 月 9 日 Bloomberg 電視節目 The Pulse 的整集錄影，約 55 分鐘，黃仁勳的部分只在中段約 23 到 46 分鐘：他在倫敦科技週與英國首相施凱爾（Keir Starmer）同台。前面是市場評論與施凱爾的開幕演說（宣布再投入約 10 億英鎊擴充算力、與企業合作培訓 750 萬名勞工的 AI 技能），後面是美中貿易談判與航運分析。黃仁勳說 AI 是「偉大的平衡器」、新的程式語言叫「人類」；英國在全球 AI 創投排第三、人才與研究極豐富，「只缺一樣東西」——自己的 AI 基礎設施，並當場說「我會在這裡投資」。本支是電視即時字幕，句子嚴重破碎，只整理能確認的論點。
+- 段落：整集節目：前段是市場與演說、同台對談與平衡器、英國的機會與對方談夥伴關係、變化的速度與他離開後的節目
+
+### GTC 華盛頓 2025 主題演講後的媒體快問快答：DOE 超級電腦、中國市占歸零、AI 泡沫與藍領工作
+
+- 頁面：https://jensen.leoskiex.com/video-T-IpJdbLU54.html
+- 日期／來源：2025 · DWS News
+- 原標題：Live: Nvidia CEO Jensen Huang addresses the media after his landmark keynote | DWS News | AI14
+- 原影片：https://www.youtube.com/watch?v=T-IpJdbLU54
+- 摘要：DWS News 直播的 2025 年 10 月 NVIDIA GTC 華盛頓特區主題演講後、黃仁勳在走道接受記者連珠炮提問的現場，約 47 分鐘；前約 15 分鐘只是記者等候閒聊，正式問答約從 15:00 到 41:50。他談為美國能源部打造七台超級電腦（最大一台 10 萬顆 GPU）、九個月內把製造搬回美國並把第一片亞利桑那 AI 晶片晶圓交給川普；說 NVIDIA 在中國市占從 95% 掉到零、已把中國從預測中拿掉，也沒申請 Blackwell 對中許可，因為「中國不想要我們在那裡」；認為 AI 不是泡沫，因為 AI 已經能賺錢；並說美國需要大量電工、水電與營建技工，「不是所有事都得是打字」。
+- 段落：會後問答與能源部超算、在美國建立製造、目前完全被擋在中國之外、能源與是不是泡沫
+
+### VivaTech 巴黎 2025：與馬克宏、Mistral AI 談歐洲 AI 主權
+
+- 頁面：https://jensen.leoskiex.com/video-T4TI5rZ2dnc.html
+- 日期／來源：2025 · Automation with Wilt | Software & AI
+- 原標題：Jensen Huang, Macron, & Mistral AI: Building Europe's AI Sovereignty - Vivatech Paris 25
+- 原影片：https://www.youtube.com/watch?v=T4TI5rZ2dnc
+- 摘要：2025 年巴黎 VivaTech，他與馬克宏、Mistral AI 的亞瑟·門同席。他說歐洲應建造自己的 AI，因為一個國家的智能編碼了人民的知識、歷史、文化與價值，不能承受把智能全部外包。他還當眾說，NVIDIA 1994 年的第一顆 GPU 是在法國 SGS-Thomson 的克羅勒廠做的。
+- 段落：場合與主權不能交鑰匙、不能把國家智能外包、總統請來企業支持、第一顆晶片其實在法國做
+
+### COMPUTEX 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-TLzna9__DnI.html
+- 日期／來源：2025 · NVIDIA
+- 原標題：NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2025
+- 原影片：https://www.youtube.com/watch?v=TLzna9__DnI
+- 摘要：COMPUTEX 2025 主題演講，2025 年 5 月在台北，他的父母也在台下。他說 NVIDIA 不再只是科技公司，而是基礎設施公司，所以要提前多年公布路線圖。這場的口號是「買越多，賺越多」，因為 AI 工廠就是工廠。發表內容有：RTX 5060、第三季推出的 GB300、讓客戶以自家 CPU 或 ASIC 接入 NVLink 的 NVLink Fusion、與鴻海、台積電、台灣政府合作的台灣 AI 超級電腦、DGX Spark 與 DGX Station、RTX Pro 企業伺服器、AI 資料平台，以及 Isaac GR00T 人形機器人。他說人形機器人可能是「唯一會成功的機器人」，最後宣布台灣新總部 Constellation 選在北投士林。
+- 段落：從顯示卡到基礎設施公司、遊戲筆電與函式庫、縱向擴展與半客製化互連、機器人與合成軌跡
+
+### APEC 場邊受訪
+
+- 頁面：https://jensen.leoskiex.com/video-TNQyOuXkRPw.html
+- 日期／來源：2025 · Reuters
+- 原標題：LIVE: Nvidia CEO Jensen Huang speaks on the sidelines of APEC | REUTERS
+- 原影片：https://www.youtube.com/watch?v=TNQyOuXkRPw
+- 摘要：路透社直播的 APEC 南韓場邊記者會（2025 年 10 月底至 11 月初，約 62 分鐘，前 21 分鐘是等待與收音測試）。他說 AI 已經從「有趣」變成「有用」，推理與代理模型讓企業開始真正採用；宣布南韓明年要再部署約 26 萬顆 GPU（三星、SK、現代、Naver 與韓國政府），現有約 6 萬顆，並說李在明總統的夢想是讓韓國成為僅次於美國的 AI 中心；中國市場今年約 500 億美元、本世紀末可能達數千億美元，賣進中國對美中都好，但中國公司「強大且有權強大」；與三星、SK 合作 30 年總能找到方法；也談到韓國三十年來的歡迎、電競，以及希望台灣總部留在台北。
+- 段落：場邊問答與對中問題、從有趣變成有用、韓國成為中心與供應鏈、給韓國人的話與回台灣
+
+### VivaTech 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-UmqDYWlPA8c.html
+- 日期／來源：2025 · Associated Press
+- 原標題：LIVE: Nvidia CEO Jensen Huang delivers keynote speech at VivaTech 2025
+- 原影片：https://www.youtube.com/watch?v=UmqDYWlPA8c
+- 摘要：美聯社轉播的 VivaTech 2025 主題演講，也是 NVIDIA 第一場 GTC Paris，2025 年 6 月舉行。他說量子運算正接近轉折點，介紹 Grace Blackwell 這顆「一顆巨大的虛擬 GPU」與 RTX Pro 企業伺服器，並把資料中心重新定義為能創造營收的 AI 工廠。他說歐洲已經覺醒：加上二十座新 AI 工廠與數座 GW 級超級工廠，兩年內歐洲的 AI 算力會增加十倍。其他內容包括 Schneider、Siemens 與 Mistral 等歐洲夥伴、Nemotron 開放模型與 Perplexity 的合作、代理式 AI、DRIVE 與 Halos 車用安全，以及人形機器人上台互動。
+- 段落：場合、函式庫與量子、設計成一顆巨大的虛擬GPU、歐洲是這場的核心、各國自己的AI與實體安全
+
+### Supermicro COMPUTEX 2025 主題演講：梁見後發表 DLC-2 液冷與資料中心積木方案，黃仁勳上台談推理與 AI 工廠
+
+- 頁面：https://jensen.leoskiex.com/video-VOdVO7qMzZs.html
+- 日期／來源：2025 · Supermicro
+- 原標題：Supermicro CEO Keynote 2025 | Charles Liang and NVIDIA CEO Jensen Huang | During COMPUTEX 2025
+- 原影片：https://www.youtube.com/watch?v=VOdVO7qMzZs
+- 摘要：2025 年 5 月 COMPUTEX 期間 Supermicro 執行長梁見後（Charles Liang）的主題演講，約 55 分鐘。前 26 分鐘是梁見後發表第二代直接液冷 DLC-2（號稱省電省水最多 40%、可用 45°C 常溫水、噪音約 50 dB）和「資料中心積木方案」DCBBS；約 27 到 50 分鐘黃仁勳上台。他說一次生成的語言模型只是把知識壓縮起來，智慧在於思考與推理，而推理的運算量極高；資料中心存資料不賺錢，AI 工廠產出詞元才賺錢；並推銷 ConnectX-8 超級網卡與能做語意查詢的 AI 儲存。兩人一路互相開玩笑催貨。
+- 段落：場合與對方先發表液冷與積木、推理說明與代理型為什麼重要、為什麼叫工廠與別忘了網卡、對方數落工程支援慢了
+
+### 與 Mistral CEO Arthur Mensch 對談：為什麼每個國家都需要自己的 AI 策略
+
+- 頁面：https://jensen.leoskiex.com/video-Ww9SkW0Em58.html
+- 日期／來源：2025 · a16z
+- 原標題：Jensen Huang & Arthur Mensch: Why Every Nation Needs Its Own AI Strategy
+- 原影片：https://www.youtube.com/watch?v=Ww9SkW0Em58
+- 摘要：a16z Podcast 的三方對談（2025 年），黃仁勳與法國 Mistral AI 執行長 Arthur Mensch，由 a16z 合夥人、主導 Mistral A 輪的 Anjney Midha 主持，約 61 分鐘。（站內原中文標題誤寫成 Groq，此處已更正。）主題是主權 AI：他說一國的數位智慧是電信、醫療、教育、公路、電力之後的新基礎設施，不該未經考慮就外包；全球通用模型像麥當勞，各地仍需要在地小館；建置很難，但這是「史上最重要的技術」；Mensch 說 AI 是承載文化的技術，開放權重是主權與可靠性的前提。後段談客戶同時是競爭者（「我們把他們當成也會跟我們競爭的合作者」）、組織要像生物各有不同的形狀，以及物理 AI 對製造型國家的意義。
+- 段落：場合與對方先定調通用技術、數位智慧屬於你與對方談蒸餾、開放是主權前提、組織不該一樣、各國產業不同、實體近在眼前
+
+### 與 Cisco CEO、Jim Cramer 三方對談
+
+- 頁面：https://jensen.leoskiex.com/video-X0QyREoybbY.html
+- 日期／來源：2025 · CNBC Television
+- 原標題：Cisco CEO Chuck Robbins and Nvidia CEO Jensen Huang sit down with Jim Cramer
+- 原影片：https://www.youtube.com/watch?v=X0QyREoybbY
+- 摘要：這是一支十分四十七秒的三方訪談（二〇二四年那個開發者大會期間），主題是該圖形晶片公司與那家網路設備公司的新合作。本片最大的方法論難點是字幕完全沒有換人標記，而現場有三個人，主持人、他、以及那家網路設備公司的執行長（字幕作 Chuck，照字幕標可能聽錯），所以本檔採嚴格歸屬法分三方判定：只有含第一人稱並自述自身公司、自身經歷、自身判斷的句子才歸他；對方執行長用我們講他那家公司的事一律歸對方；提問、附和、稱讚、主持人的自我介紹與產業評論一律歸主持人。
+- 段落：場合與他談兩件革命性的合作、對方與主持人的推論與提問、正在贏、關稅是阻礙與兩種答法、企業需幫助、共同行動與節目口
+
+### COMPUTEX 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Y82vpJqblY8.html
+- 日期／來源：2025 · Associated Press
+- 原標題：LIVE: Nvidia CEO Jensen Huang gives keynote speech at COMPUTEX 2025
+- 原影片：https://www.youtube.com/watch?v=Y82vpJqblY8
+- 摘要：美聯社轉播的 COMPUTEX 2025 主題演講，內容與 NVIDIA 官方上傳的同場演講相同，只是剪掉了開場音樂。本篇以兩條主線整理：一是「GeForce 把 AI 帶給世界，AI 回頭改變了 GeForce」，他再用同一句話對台灣供應鏈說「是你們把 AI 帶給世界，AI 會回來改變你們」；二是 NVLink Fusion 背後的生意哲學。他說「你全部跟我們買，最讓我開心；只買一點，我也很開心」，並點名世芯、Astera Labs、Marvell、聯發科、富士通、高通、Cadence、Synopsys 加入 NVLink Fusion 生態系。結尾宣布台灣總部 Constellation 落腳北投士林。
+- 段落：回饋迴圈、一個領域一個領域去加速、半客製化背後的生意哲學、數位孿生與宣布新總部選址
+
+### 發表 GeForce RTX 50 系列｜CES 2025 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-YBJEiWDPyGs.html
+- 日期／來源：2025 · NVIDIA GeForce
+- 原標題：Announcing GeForce RTX 50 Series | CES 2025 Keynote from CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=YBJEiWDPyGs
+- 摘要：這是一支十一分五十一秒的【那個那個消費級產品線的那個那個大會主題演講】（字幕零個換人標記、他一人主講），宣佈那個那個那個那個那個那個那個那個那個那個那個那個那個那個家族。它最容易被誤讀的地方不是他講了什麼，而是他把大量當場口播的規格與定價、宣傳片旁白、示範影片與臺上玩笑全部混在同一個連續的演講裡，本檔把這四類分開標註，絕不把旁白與玩笑掛他名下。
+- 段落：宣傳片與示範、還不是他的論述、即時圖形、機制與宣佈那個家族、規格、自研技術與外觀散熱、定價比較與神經渲染的收尾
+
+### 劍橋辯論學會 2025 Hawking Fellow
+
+- 頁面：https://jensen.leoskiex.com/video-YNshj2oOr3E.html
+- 日期／來源：2025 · Cambridge Union
+- 原標題：Jensen Huang & @NVIDIA | 2025 Hawking Fellow | Cambridge Union
+- 原影片：https://www.youtube.com/watch?v=YNshj2oOr3E
+- 摘要：黃仁勳獲頒劍橋辯論學會（Cambridge Union）2025 年 Hawking Fellowship 的領獎演說與對談。他先唸一篇在劍橋現場寫的講稿，說 AI 讓整個科技堆疊重來，「我們全都是新手了」；接著回答學生的提問：當初為什麼是他當 CEO（「因為其他兩位不想當」）、CEO 的本質是犧牲與取捨、新產品類別要跨越「成本遠高於價值」的峽谷需要百分之百的勇氣、NVIDIA 的使命是「渴望別人成功」、反對每年淘汰末段 5%、AI 讓放射科醫師更多而非更少；最後勸英國不要因科幻電影式的恐慌而過早監管。
+- 段落：領獎與整個堆疊都在重來、為何是他當、與改變主意的權利、先做數位孿生、再用於生物學、給創業者與對評比的看法
+
+### 談 AI、馬斯克與川普
+
+- 頁面：https://jensen.leoskiex.com/video-c-XAL2oYelI.html
+- 日期／來源：2025 · Bloomberg Television
+- 原標題：Nvidia CEO Jensen Huang on AI, Musk and Trump
+- 原影片：https://www.youtube.com/watch?v=c-XAL2oYelI
+- 摘要：在這場彭博專訪裡，他把 Blackwell 說成一支打中的產品，並強調中國仍是不可低估的市場；同時稱許川普的再工業化構想，也把人形機器人看成下一個可能以兆美元計的產業。這份英文字幕辨識品質很差，細節請以影片為準。
+- 段落：場合與一支打中的產品、中國市場與再工業化、移民與留學生、人形機器人可能是下一個大產業
+
+### 與諾基亞 CEO 談合作與 AI 布局
+
+- 頁面：https://jensen.leoskiex.com/video-egdwwfTyfyU.html
+- 日期／來源：2025 · Bloomberg Podcasts
+- 原標題：Nvidia's Huang, Nokia CEO Talk Partnership and AI Push
+- 原影片：https://www.youtube.com/watch?v=egdwwfTyfyU
+- 摘要：這是一支十一分鐘的轉播三方對談（標題為他與那家電信設備公司執行長談合作與人工智慧推動）。它有兩層方法論難點：一是字幕完全沒有換人標記而現場有三個人，主持人、他、以及那家電信設備公司的執行長（字幕作 Nokia）；二是全片字幕極度破碎，大量行只剩兩三個詞、主詞與動詞皆缺，開場第一句還是從中途切入的殘尾（字幕作 you mentioned very briefly, which is the equity states）。
+- 段落：三方對談、字幕破碎從中途切入、角色、合作與破碎的市場討論、中間是非題與政治段落含混、他回答泡沫疑問與破碎收尾
+
+### GTC 華盛頓 2025 會後媒體問答（DRM News 直播版）：中國市占歸零、DOE 超級電腦與 AI 不是泡沫
+
+- 頁面：https://jensen.leoskiex.com/video-gFOMMP-fJ_Q.html
+- 日期／來源：2025 · DRM News
+- 原標題：LIVE: Nvidia CEO Jensen Huang holds media gaggle | DRM News | AI1F
+- 原影片：https://www.youtube.com/watch?v=gFOMMP-fJ_Q
+- 摘要：DRM News 直播的同一場 2025 年 10 月 GTC 華盛頓特區主題演講後媒體問答，與站內 《Live: Nvidia CEO Jensen Huang addresses th》 （DWS News 版）逐字稿約八成五重疊，約 47 分鐘，前約 15 分鐘同樣是記者等候閒聊。黃仁勳在走道快問快答：替能源部打造含 10 萬顆 GPU 在內的七台超級電腦；九個月把晶圓、封裝與系統製造搬回美國；在中國出貨為零、市占從 95% 掉到零，也沒申請 Blackwell 許可，因為中國目前不希望 NVIDIA 在那裡；AI 已能獲利所以不是泡沫；美國最缺的是電工、水電與營建技工。
+- 段落：同一場會後問答的另一機位、前段是記者等候閒聊、政府超算與製造等五塊、能源、量子與其他回答
+
+### APEC CEO 高峰會：受訪
+
+- 頁面：https://jensen.leoskiex.com/video-hheGmCRez_8.html
+- 日期／來源：2025 · moneycontrol
+- 原標題：LIVE: Nvidia CEO Jensen Huang Addresses Media at APEC CEO Summit 2025
+- 原影片：https://www.youtube.com/watch?v=hheGmCRez_8
+- 摘要：2025 年慶州 APEC CEO 高峰會期間的媒體圍訪直播。四小時長的檔案其實是同一段十多分鐘的圍訪反覆重播。他談對南韓供應約二十六萬顆 GPU 的合作、Samsung 與 SK 在 HBM 和製造上的角色，也說 NVIDIA 在中國的 AI 晶片市占已從過去的大部分掉到幾乎是零。對中國業務，他「期待是零、希望不是零」。
+- 段落：圍訪被重播與南韓合作、與三星不是在避險、中國市場與開源模型、感謝南韓的友誼
+
+### NVIDIA 年度大會主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-kH46JCcOG7k.html
+- 日期／來源：2025 · The Economic Times
+- 原標題：LIVE | NVIDIA CEO delivers keynote at annual conference
+- 原影片：https://www.youtube.com/watch?v=kH46JCcOG7k
+- 摘要：這是 The Economic Times 轉播的 GTC 2025（2025 年 3 月）主題演講。核心論點是推理模型與強化學習讓運算需求比去年預期多出百倍，「幾乎全世界都看錯了」。演講內容包括 CUDA-X 函式庫、GM 選擇 NVIDIA、Halos 車用安全、推論作業系統 Dynamo，以及「在同等功耗下 Blackwell 是 Hopper 的 25 倍、推理模型可達 40 倍」。他自嘲是「首席營收毀滅者」，並公布 Blackwell Ultra、Vera Rubin、Rubin Ultra 路線圖，以及 CPO 矽光子交換器與 DGX Spark/Station。這份轉播的機器人段落很短，可能經過剪輯。
+- 段落：從感知走到實體的四個階段、各領域都需要專屬框架、機櫃級設計與提前公布路線圖、企業用的個人超算
+
+### 談 AI 與下一個成長前沿
+
+- 頁面：https://jensen.leoskiex.com/video-m1wfJOqDUv4.html
+- 日期／來源：2025 · Citadel Securities
+- 原標題：Nvidia's Jensen Huang on AI & the Next Frontier of Growth
+- 原影片：https://www.youtube.com/watch?v=m1wfJOqDUv4
+- 摘要：2025 年 Citadel Securities 研討會的爐邊對談，主持人是 Sequoia Capital 的 AI 投資合夥人 Konstantine Buhler，台下是管理數兆美元資產的投資人。黃仁勳從 1993 年創業時「通用處理器終會撞牆」的判斷講起，談 CUDA、深度學習與第一台 DGX-1 送到 OpenAI 的經過；接著用「相容就是速度」「一 GW 的工廠只能比每瓦產出」解釋 NVIDIA 為何能年年換代；拿 2000 年網路泡沫對照，指出這次的需求來自超大規模業者既有業務的 AI 化、模型公司與 AI 原生應用；最後談機器人、主權 AI、對中國出口（股東應把中國當成零）、AI 安全，以及「搜尋是讀檔、AI 是生成」的運算轉移。
+- 段落：場合與創業時的相反觀察、深度學習機緣與相容就是速度、對照網路泡沫與下一波實體、買一些也建一些、運算模式翻轉
+
+### Microsoft Build 2025：與納德拉對談
+
+- 頁面：https://jensen.leoskiex.com/video-pBRXRApBQog.html
+- 日期／來源：2025 · Microsoft
+- 原標題：Conversation with NVIDIA CEO Jensen Huang: Satya Nadella at Microsoft Build 2025
+- 原影片：https://www.youtube.com/watch?v=pBRXRApBQog
+- 摘要：在 Microsoft Build 2025，他對納德拉說：兩年內從 Hopper 到 Grace Blackwell 做到約四十倍加速，而且不該四年才換一批設備，而該每年小規模升級，讓整支運算艦隊的效能被「平均拉高」。
+- 段落：兩年內加速與整層堆疊都變了、不該四年才換一批、該每年升級、死守架構相容與不只一種負載、更好的時代還在後面
+
+### 與 NVIDIA 創辦人暨 CEO 對談 AI 的未來
+
+- 頁面：https://jensen.leoskiex.com/video-q54RnCUwDuY.html
+- 日期／來源：2025 · World Wide Technology
+- 原標題：The Future of AI with NVIDIA Founder and CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=q54RnCUwDuY
+- 摘要：World Wide Technology（WWT）客戶活動上的對談，主持人是 WWT 執行長 Jim Kavanaugh，後半段開放現場提問。黃仁勳從「十年把運算成本降低一百萬倍」講起，說軟體業已從寫程式變成「生產智慧」；預言企業會有生物和數位兩種員工，代理能取代多數工作的 80% 而非 100%；說 NVIDIA 是「造市者而非搶市占者」，習慣先想像未來再倒推；並回答資安、主權 AI、教育（每個學生都該有 AI 家教）、能源與量子運算等問題。核心建議只有一句：火車跑得飛快時別在旁邊看，跳上去。
+- 段落：場合與一百萬倍、教你怎麼問、只做別人不做的事、資安誤報與跑得更快、讓AI去上學改善其餘能源
+
+### 米爾肯全球會議 2025 直播版：黃仁勳與 Michael Milken 談 AI 工業革命與技術鴻溝
+
+- 頁面：https://jensen.leoskiex.com/video-rj0xAU-PKcM.html
+- 日期／來源：2025 · Benzinga
+- 原標題：🔴 WATCH LIVE: A Conversation with Nvidia CEO Jensen Huang | Milken Institute Global Conference 2025
+- 原影片：https://www.youtube.com/watch?v=rj0xAU-PKcM
+- 摘要：Benzinga 轉播的 2025 年米爾肯研究所全球會議直播，與站內 《A Conversation with Nvidia CEO Jensen Huan》 是同一場對談（逐字稿約九成重疊），只是前面多了約七分半的等待畫面與音樂，正式對談約從 7:30 開始。黃仁勳連答兩個「是」：AI 是下一場工業革命，也是下一場製造革命；他把 AI 分成三層——能自動化的數位勞動力、生產 token 的 AI 工廠（每 GW 約 500 至 600 億美元）、以及繼能源與資訊之後的「智能基礎設施」。談工作時說「你不會把飯碗輸給 AI，會輸給會用 AI 的人」，並主張 AI 是縮小技術鴻溝的最大機會。
+- 段落：是工業革命也是製造革命、產出智能的地方是工廠、不會輸給更會用的人、產業才服務了一小片經濟
+
+### NVIDIA GTC 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-t11IVAZhbg0.html
+- 日期／來源：2025 · Yahoo Finance
+- 原標題：Nvidia GTC: CEO Jensen Huang delivers keynote address
+- 原影片：https://www.youtube.com/watch?v=t11IVAZhbg0
+- 摘要：Yahoo Finance 轉播的 GTC 華盛頓特區主題演講（2025 年 10 月），整場以「美國製造、美國技術堆疊」為主軸。發表包括與 Nokia 合作的 6G 基地台平台 NVIDIA ARC、連接量子電腦與 GPU 的 NVQLink，以及與能源部合作建造七台 AI 超級電腦。他說 Blackwell 加早期 Rubin 到 2026 年已有約五千億美元訂單能見度，Grace Blackwell 每顆 GPU 約是 H200 的 10 倍。其他還有 Vera Rubin 運算托盤、AI 工廠藍圖 Omniverse DSX，與 Palantir、Uber robotaxi、Figure 的合作，最後由 Disney 的 Blue 機器人登場。
+- 段落：場合與程式模型才是寶藏、與電信商合作的基地台平台、科技第一次能夠做工作、整櫃互連、開放模型與實體AI
+
+### GTC 2025：CUDA 的革命
+
+- 頁面：https://jensen.leoskiex.com/video-uHGIVb9piNY.html
+- 日期／來源：2025 · DRM News
+- 原標題：JENSEN HUANG Unveils CUDA Revolution at GTC 2025 | DRM News | AI1F
+- 原影片：https://www.youtube.com/watch?v=uHGIVb9piNY
+- 摘要：這是 2025 年在華府舉行的 GTC 主題演講開頭。他把 CUDA 與相容了三十年代、數百個函式庫稱為公司真正的寶藏，並宣布與 Nokia 合作推出 NVIDIA Arc：一套可同時做無線通訊與 AI 的軟體定義基地台電腦，目標是讓美國回到 6G 的中心。同一場稍後的量子段落見 《J.Huang Reveals Nvidia’s Quantum And AI Su》 。
+- 段落：場合與首度出現的新運算模型、必須重做、真正寶藏是編程模型、展示都是模擬、數學的美、電信宣布、把通訊和智能拆開看
+
+### 「參與馬斯克幾乎經手的每一件事」
+
+- 頁面：https://jensen.leoskiex.com/video-y2ab3A_pBiY.html
+- 日期／來源：2025 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang: Want to be part of almost everything Elon Musk is involved in
+- 原影片：https://www.youtube.com/watch?v=y2ab3A_pBiY
+- 摘要：這是一支九分零二的雙人問答訪談（財經電視節目），主持人提問、他作答，主題是供應商融資、那個人工智慧寫碼助手、以及人工智慧市場的規模與終局。
+- 段落：融資被重新定性、轉換才剛開始、助手已在用、不必等到通用智能、普遍智慧與專精不是同一回事、資金配置、值得投的新創與四層
+
+### 「毫無疑問」，數位 AI 是支撐所有產業的巨大產業
+
+- 頁面：https://jensen.leoskiex.com/video-yURnin6Jzyg.html
+- 日期／來源：2025 · CNBC Television
+- 原標題：Nvidia CEO Huang: 'No question' digital AI is a giant industry and it will underpin every industry
+- 原影片：https://www.youtube.com/watch?v=yURnin6Jzyg
+- 摘要：這支七分鐘出頭的訪談，核心是他把人工智慧講成一個支撐所有產業的新產業，而不是一項產品。他最花力氣的論證有兩條：一是「每家公司都在生產智慧」，據此他把人工智慧工廠定義成幫公司生產智慧的工廠，並推及汽車公司、銀行都會各有多座；二是面對「有人擔心這個變化」，他沒有逐條反駁，而改用四組「我們都同意」把辯論換成共識陳列，再以自己家庭一次喪親的經驗與一位小兒心臟科醫師的談話收尾。
+- 段落：場合與二十年後會回望新產業、生活、自駕、物理與開放機器人、該花這麼多、每家都在生產智慧、擔心之問、個人經歷與會動的自
+
+### 談新晶片、AI、馬斯克與會見川普
+
+- 頁面：https://jensen.leoskiex.com/video-yXKyH4NuqEU.html
+- 日期／來源：2025 · Bloomberg Television
+- 原標題：Nvidia CEO Huang on New Chips, AI, Musk, Meeting Trump
+- 原影片：https://www.youtube.com/watch?v=yXKyH4NuqEU
+- 摘要：CES 後的彭博專訪裡，他把 Cosmos 說成理解物理世界的模型，用來補真實資料、加速自動駕駛與機器人；並認為機器人很可能先出現在製造業，十年、二十年後數量可能以十億計。這份英文字幕較碎，細節請以影片為準。
+- 段落：場合與從昨晚發表裡挑最愛、理解物理世界、合成資料是補強、可能先出現在製造業與個人超算、是不是通用機器人元年
+
+### NVIDIA Q3 FY2025 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2024-11-20.html
+- 日期／來源：2024-11-20 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2024/11/20/nvidia-nvda-q3-2025-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 基礎模型的預訓練擴展依然完好，還在持續。如你所知，這是經驗法則，不是基本物理定律。
+  - 因為我們的裝機量很大，我們是當今世界最大的推論平台。
+  - 事實上，如 Colette 先前提到，本季我們交付的 Blackwell 會比之前估計的多。
+
+### NVIDIA Q2 FY2025 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2024-08-28.html
+- 日期／來源：2024-08-28 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2024/08/28/nvidia-nvda-q2-2025-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 光罩的修改已經完成，不需要任何功能上的變更。
+  - Blackwell 的功能就是那樣，我們預期在第四季開始量產。
+  - 首先，我說第四季出貨量產，意思是大量出貨，不是開始出貨，我是說——不是開始生產，而是出貨放量。
+
+### NVIDIA Q1 FY2025 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2024-05-29.html
+- 日期／來源：2024-05-29 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2024/05/29/nvidia-nvda-q1-2025-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 下一場工業革命已經開始。
+  - Token 生成將推動 AI 工廠多年的建設。
+  - 但我們的量產出貨會在第二季開始、第三季放量，客戶應該在第四季把資料中心建起來。
+
+### GTC 2024 三月主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Y2F8yisiS6E.html
+- 日期／來源：2024-03 · NVIDIA
+- 原標題：GTC March 2024 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=Y2F8yisiS6E
+- 摘要：NVIDIA 官方版的 GTC 2024 三月主題演講，Blackwell 在這場發表。這顆晶片有 2,080 億顆電晶體，兩顆晶粒之間以每秒 10 TB 互連，與 Grace 組成 GB200，NVL72 機櫃號稱有 720 PFLOPS 的訓練算力。他算了一筆帳：訓練 1.8 兆參數的模型，原本要 8,000 顆 GPU、耗電 15 MW，換成 Blackwell 只需約 2,000 顆。其他發表包括 NIM 推論微服務、Earth-2 氣候數位孿生，以及人形機器人專案 GR00T，迪士尼的 BDX 機器人也上台。官方字幕斷句很碎，本文只寫可確認的部分。
+- 段落：場合：這是開發者大會、臨界點與新架構發表、氣候孿生與推論微服務、機器人與人形基礎模型
+
+### 加州理工 2024 畢業典禮演講
+
+- 頁面：https://jensen.leoskiex.com/video-53iujxhGRsE.html
+- 日期／來源：2024 · 9696-official
+- 原標題：NVIDIA CEO Jensen Huang's Caltech 2024 Commencement Speech
+- 原影片：https://www.youtube.com/watch?v=53iujxhGRsE
+- 摘要：2024 年加州理工學院畢業典禮演講。黃仁勳先向家長致敬，再從 IBM System/360 與摩爾定律講到加速運算與 AlexNet 之後的十年重做。他說機器人事業是被一次次趕出市場之後，選了「沒有客戶、也就沒有競爭者」的零億美元市場。結尾用京都銀閣寺苔庭園丁的故事，勸畢業生找到手藝、把優先的事放在前面，就會有足夠的時間。
+- 段落：場合與先把掌聲分給家長、在任最久與從地基被重做、觸發新發展與機器人來自挫敗、銀閣寺苔庭與給畢業生的話
+
+### 「NVIDIA 是市場的創造者，不是份額的撿取者」
+
+- 頁面：https://jensen.leoskiex.com/video-5ltalI7LBSU.html
+- 日期／來源：2024 · CNBC Television
+- 原標題：Nvidia's a market maker, not share taker, says CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=5ltalI7LBSU
+- 摘要：這是一支十分四十五秒的財經電視雙人訪談（二〇二四年那個開發者大會期間錄製）。本片最大的方法論難點是字幕完全沒有換人標記，而主持人極愛自我宣稱與推崇，所以本檔採嚴格歸屬法：只有含第一人稱並自述自身公司、自身經歷、自身判斷的句子才歸他，提問、附和、稱讚、以及主持人自己的評論與自述一律歸主持人，判定不了者標存疑。
+- 段落：場合、民主化與為何機器人像人、教養、晶粒到系統與主持人鋪陳、合作經驗、失業之懼與裝置都會、國家該創造自己的智慧與串場
+
+### 奧勒岡州立大學全球未來論壇：黃仁勳與校長 Jayathi Murthy 對談 AI、教育與機器人
+
+- 頁面：https://jensen.leoskiex.com/video-6WVbxASaRGk.html
+- 日期／來源：2024 · Oregon State University
+- 原標題：Global Futures Forum: Q&A with NVIDIA CEO Jensen Huang and OSU President Jayathi Murthy
+- 原影片：https://www.youtube.com/watch?v=6WVbxASaRGk
+- 摘要：2024 年奧勒岡州立大學（OSU）第一屆全球未來論壇的開場對談，約 55 分鐘，由教務長 Ed Feser 主持，黃仁勳與 OSU 校長 Jayathi Murthy 同台，台下有學生提問。黃仁勳和太太 Lori 都是 OSU 校友，學校正在蓋以他們命名的新大樓與超級電腦。他從「5% 的程式碼占 99.9% 的執行時間」解釋加速運算的起點，說機器學習的突破是「讓電腦自己寫程式」；回答 AI 會不會擴大不平等時，他說 AI 讓不會 C++ 的人也能用電腦，「我們已經把競爭場地拉平了」，並說提示就是新的程式設計。本支字幕斷句很碎，只整理能確認的論點。
+- 段落：母校論壇與先問那又怎樣、分散的資料與聯邦學習、機會、教育與考試、從影片學會運動的意義
+
+### 「我們正在新一輪工業革命的起點」
+
+- 頁面：https://jensen.leoskiex.com/video-AIcZ6z18xMQ.html
+- 日期／來源：2024 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang: We are at the beginning of a new industrial revolution
+- 原影片：https://www.youtube.com/watch?v=AIcZ6z18xMQ
+- 摘要：這支不到八分鐘的影片是白宮外採訪的剪接：開場是兩位主播在鏡頭前報來賓與收聽預告，中段是他在白宮門前回答一個又一個追問，片尾是主播複述重點並以第三人稱署他的名。他最完整的論述有三處。
+- 段落：場合、能源與能省下的好處、做軟體的新方式與新產業願景、政策層次、美國標準與關稅之問、稅率多少都支持、不背書與收尾
+
+### 與 Ambani 對談：AI 重塑產業，與印度成為 AI 強權
+
+- 頁面：https://jensen.leoskiex.com/video-D5q4bwrkPBI.html
+- 日期／來源：2024 · moneycontrol
+- 原標題：Nvidia's Jensen Huang speaks to Mukesh Ambani on AI reshaping industries, India's rise as AI leader
+- 原影片：https://www.youtube.com/watch?v=D5q4bwrkPBI
+- 摘要：moneycontrol 上傳的 2024 年 10 月孟買 NVIDIA AI Summit 完整版，和 《NVIDIA AI SUMMIT: Mukesh Ambani Tech Talk 》 是同一場，字幕較清楚。這篇補上幾個細節：他說摩爾定律的免費午餐結束了，不加速就會出現「運算通膨」；Blackwell 一櫃約 3,000 磅、120 kW，預計第四季量產；Ambani 說 Jio 讓印度的數據使用量八年內從全球約第 158 名升到第 1，每 GB 約 15 美分；黃仁勳宣布 Reliance 與 NVIDIA 合作在印度建 AI 基礎設施；Ambani 提到 Hindi 的 vidya 意為知識，黃仁勳笑說「我就知道公司名字取對了」。
+- 段落：孟買峰會完整版、運算通膨與架構史、新架構量產與機櫃密度、對談裡對方口述的數字
+
+### 60 分鐘專訪：支撐整個 AI 的兩兆美元公司
+
+- 頁面：https://jensen.leoskiex.com/video-DpQQi2scsHo.html
+- 日期／來源：2024 · 60 Minutes
+- 原標題：Nvidia CEO Jensen Huang and the $2 trillion company powering today's AI | 60 Minutes
+- 原影片：https://www.youtube.com/watch?v=DpQQi2scsHo
+- 摘要：在 2024 年《60 分鐘》專訪裡，他把 Blackwell 說成在美國設計、在台灣製造的最快晶片，並承認 AI 帶來的既是驚奇也是不安；談到工作時，他仍主張要把人留在迴路裡，因為判斷力是機器還沒有的。創業故事則回到聖荷西那間 Denny’s。
+- 段落：專訪框架與台上的害怕、會場展示與說明、創業回到那間餐廳、普通洗碗工與嚴格要求
+
+### 談超強財季、AI、推論與持續的需求
+
+- 頁面：https://jensen.leoskiex.com/video-ER7iqeYx9HU.html
+- 日期／來源：2024 · Yahoo Finance
+- 原標題：Nvidia CEO Jensen Huang talks blowout quarter, AI, inferencing, ongoing demand, and more
+- 原影片：https://www.youtube.com/watch?v=ER7iqeYx9HU
+- 摘要：這是一支十二分十九秒的財經節目棚內訪談，字幕沒有換人標記，實際有三個人：主持人、科技編輯、與他。全片最容易讀錯的地方，是主持人報的財報數字、他自己宣佈的市佔與複雜度、以及他對第三人公司的評價，三種東西在同一個連續對話裡交替出現。
+- 段落：場合與主持人問下一代出貨、一大步、設計成能放進任何中心、自研推論晶片之問與推論很複雜、供貨受限、建的是工廠與其他產
+
+### 與 Jim Cramer 一對一訪談
+
+- 頁面：https://jensen.leoskiex.com/video-Fz4mLwW5Rx0.html
+- 日期／來源：2024 · CNBC Television
+- 原標題：Nvidia CEO Jensen Huang goes one-on-one with Jim Cramer
+- 原影片：https://www.youtube.com/watch?v=Fz4mLwW5Rx0
+- 摘要：這是一支十一分鐘的 CNBC 投資俱樂部聚會訪談（主持人那段自報「我今天是為了那個俱樂部的月會訪了他」）。它的歸屬難點不在兩人而在多方：主持人是那個財經節目的主持人（字幕以其名 Jim Kramer／Cramer 側寫、屬我方據收尾口播推定標存疑），現場還有俱樂部的會員（觀眾）會直接提問，字幕有廿八個 >> 換人標記但提問方不止主持人一人，所以本檔逐句把每一句話分成【主持人自述與推崇】【俱樂部會員提問與自述】【他的論述】三層。
+- 段落：場合與兩家很不同、巨大的系統、對手往事、愛人不是戰士與合作、財測為零、基礎力量與技術堆疊、是否仍樂觀、親美國政策與口播
+
+### SIGGRAPH 2024：黃仁勳與祖克柏對談開源 Llama、AI 代理與智慧眼鏡
+
+- 頁面：https://jensen.leoskiex.com/video-G4DsnGcRhSE.html
+- 日期／來源：2024 · UrbanDev
+- 原標題：Nvidia's Jensen Huang & Meta's Mark Zuckerberg - SlGGRAPH 2024
+- 原影片：https://www.youtube.com/watch?v=G4DsnGcRhSE
+- 摘要：2024 年 7 月底 SIGGRAPH 大會上，黃仁勳主持、Meta 執行長祖克柏（Mark Zuckerberg）受訪的爐邊對談，約 54 分鐘（這份上傳從對談中段的研究話題開始）。祖克柏談生成式 AI 會讓 Instagram、Facebook 的推薦從「跟你追蹤的人」變成「為你生成的內容」，談 AI Studio 讓每位創作者、每家企業都有自己的 AI，談開源 Llama 與 PyTorch 的動機——不想再透過競爭對手的平台出貨，並一度對封閉平台爆粗口；接著是 SAM 2 影片分割示範、Ray-Ban 智慧眼鏡與全像 AR 的路線。黃仁勳則說 NVIDIA 內部每位工程師都要有 AI、「還沒雇用 AI 的就趕快」，最後兩人再度交換外套。
+- 段落：場合與對方談推薦與生成、創作者分身工具與開源從哪來、分割追蹤示範與私交玩笑、下一運算平台與當先驅的代價
+
+### WIRED 對談：AI 的下一步
+
+- 頁面：https://jensen.leoskiex.com/video-H0WxJ7caZQU.html
+- 日期／來源：2024 · NVIDIA
+- 原標題：What’s Next in AI: NVIDIA’s Jensen Huang Talks With WIRED’s Lauren Goode
+- 原影片：https://www.youtube.com/watch?v=H0WxJ7caZQU
+- 摘要：SIGGRAPH 2024（丹佛）上 WIRED 資深記者 Lauren Goode 與黃仁勳的對談，NVIDIA 官方上傳。他先帶大家走一遍電腦圖學史（Utah 茶壺、光線追蹤、可程式化著色），再講 2012 年 AlexNet 讓 NVIDIA 意識到「這是一種新的寫軟體方式」；示範與 Getty 合作的 Edify 生成模型、用 OpenUSD 做 3D 條件生成、會說話的數位人 NIM；說沒有 AI 就做不出 Blackwell，當週開始送樣；面對自研晶片的競爭，他說 NVIDIA 一直是軟體公司；談能源時主張 AI 用電是為了省下其他 96% 的能源。結尾說未來會有一個「Jensen AI」，他也樂見其成。
+- 段落：場合與帶大家走一遍圖學史、交會點、幻覺與增強生成、內部怎麼用與能源、實體AI與永遠存在的版本
+
+### 戴爾、黃仁勳與 McDermott 談新的 AI 工廠
+
+- 頁面：https://jensen.leoskiex.com/video-HcOhAvWF0cc.html
+- 日期／來源：2024 · Bloomberg Television
+- 原標題：Michael Dell, Jensen Huang and Bill McDermott on New AI Factories
+- 原影片：https://www.youtube.com/watch?v=HcOhAvWF0cc
+- 摘要：2024 年戴爾四十週年活動上，彭博把戴爾的麥克爾·戴爾、NVIDIA 的黃仁勳與 ServiceNow 的麥克德莫特請到同一張桌子。黃仁勳說地端從未離開、只是又酷了起來，企業要建整套 AI 基礎設施就該找戴爾，並重申沒有國家能把智能外包出去。片尾字幕嚴重崩壞，後半只能讀到主權 AI 那一段。
+- 段落：三人同桌與沒有人能獨自完成、對方談信任與合作、絕對需要這位長期夥伴、沒有國家能把智能外包
+
+### NVIDIA AI 峰會：Ambani 與他的科技對談（生成式 AI）
+
+- 頁面：https://jensen.leoskiex.com/video-IZsI1LqqJBY.html
+- 日期／來源：2024 · CNBC Bajar
+- 原標題：NVIDIA AI SUMMIT: Mukesh Ambani Tech Talk with Jensen Huang | Generative Artificial Intelligence
+- 原影片：https://www.youtube.com/watch?v=IZsI1LqqJBY
+- 摘要：2024 年 10 月 NVIDIA 孟買 AI Summit 全程（CNBC Bajar 上傳）：先是黃仁勳的主題演講，從 IBM System/360 的架構相容性講到加速運算、CUDA-X、Software 2.0、Blackwell 與 NVLink，再談 Hindi 大語言模型、代理與實體 AI 的三台電腦；中段是與印度影星 Akshay Kumar 的輕鬆對談；最後與 Reliance 的 Mukesh Ambani 對談。核心訊息是印度過去出口軟體，未來要出口 AI；他轉述莫迪的話：印度不該出口資料、再進口智慧，就像不該出口麵粉、再進口麵包。
+- 段落：演講：從架構相容到加速、對印度的幾點、與影星的輕鬆對談、安巴尼談知識與連網
+
+### Acquired 現場（Chase Center）：與祖克柏、Daniel Ek 同台
+
+- 頁面：https://jensen.leoskiex.com/video-KVc7EVfWq3M.html
+- 日期／來源：2024 · Acquired
+- 原標題：Acquired LIVE from Chase Center (with Daniel Ek, Emily Chang, Jensen Huang and Mark Zuckerberg)
+- 原影片：https://www.youtube.com/watch?v=KVc7EVfWq3M
+- 摘要：2024 年 9 月 Acquired 在舊金山 Chase Center 的現場錄音，主持人是 Ben Gilbert 與 David Rosenthal，來賓有 Spotify 的 Daniel Ek、彭博的 Emily Chang 和祖克柏。黃仁勳只以預錄影片出場約兩分鐘，澄清先前爆紅的「如果重來我絕不會創辦 NVIDIA」。他說，要是把三十多年的艱辛全部壓進一個二十九歲年輕人的腦袋，那個人不可能去創業；創業者的超能力有一部分來自無知。祖克柏隨後也呼應了這個說法。
+- 段落：預錄片段與被誤解的短片、他真正想說的意思、後來有人表示有共鳴、節目其餘部分
+
+### NVIDIA AI 峰會：與 Reliance 合作為印度的資料創造價值
+
+- 頁面：https://jensen.leoskiex.com/video-Krsykmn6HQI.html
+- 日期／來源：2024 · CNBC-TV18
+- 原標題：Nvidia-RIL Partnership Will Add Value To India's Data: Jensen Huang Of Nvidia | NVIDIA AI Summit
+- 原影片：https://www.youtube.com/watch?v=Krsykmn6HQI
+- 摘要：他和 Reliance 宣布在印度合作興建 AI 基礎設施，並轉述莫迪的話：印度不該把資料出口再把智慧進口，要像「不要只出口麵粉、再進口麵包」一樣，自己把資料做成有價值的東西。
+- 段落：自有基礎設施與兩次接觸、把能力交到全體國民手上、對方談建置與負擔得起、收尾：印度少見的機會
+
+### 談財報、需求與 Blackwell 晶片
+
+- 頁面：https://jensen.leoskiex.com/video-NC5NZPrxbHk.html
+- 日期／來源：2024 · Bloomberg Television
+- 原標題：Nvidia CEO Jensen Huang on Earnings, Demand and Blackwell Chip (Full Interview)
+- 原影片：https://www.youtube.com/watch?v=NC5NZPrxbHk
+- 摘要：這一支十一分二十四秒的訪談，核心是他在一場財報之後回應那位記者的四個追問：那個晶片的設計是否有問題、那個主權人工智慧的營收佔比、那個供給跟不上需求、以及他們自己算不算算力供應商。他的回應方式值得留意：面對「那是個設計問題嗎」這個指控，他沒有正面辯駁，而是改講他們已讓功能運作並開始取樣，把話題從缺陷導向交付；面對那個佔比之問，他沒有接受記者給的數字，而是給出自己的另一個佔比並強調客戶多元。
+- 段落：設計之問、客戶結構與不只生成、主權誰在買與效能效率優勢、供給改善、模型在長與製造者更、算不算算力供應商與自我消費
+
+### NVIDIA AI 峰會 2024：印度能否成為全球 AI 樞紐
+
+- 頁面：https://jensen.leoskiex.com/video-QPa1TC4I2r8.html
+- 日期／來源：2024 · CNBC-TV18
+- 原標題：Jensen Huang, Mukesh Ambani Discuss India’s Potential As Global AI Hub | Nvidia AI Summit 2024
+- 原影片：https://www.youtube.com/watch?v=QPa1TC4I2r8
+- 摘要：2024 年 NVIDIA AI 峰會上，他與穆克什·安巴尼在孟買對談。他宣布 NVIDIA 與信實合作，在印度建造 AI 基礎設施；並轉述莫迪的話：印度不應出口資料、再進口智能，正如不該只出口麵粉、再進口麵包。他也說過去幾年已與對方一起，把約二十萬名 IT 專業人員培養進 AI。
+- 段落：場合與寒暄、提升技能、對方談有志向的印度、宣布合作建基礎設施與見總理、對方等成熟技術與印度的機會
+
+### 與 Databricks CEO Ali Ghodsi 對談
+
+- 頁面：https://jensen.leoskiex.com/video-SAsoWmMhX3Q.html
+- 日期／來源：2024 · Databricks
+- 原標題：Jensen Huang, Founder and CEO of NVIDIA with Ali Ghodsi, Co-founder and CEO of Databricks
+- 原影片：https://www.youtube.com/watch?v=SAsoWmMhX3Q
+- 摘要：2024 年他與 Databricks 執行長阿里·戈德西對談。他說企業資料是金礦，開源模型（Llama、DBRX）讓每家公司都能成為 AI 公司；雙方宣布用 GPU 加速 Databricks 的 Photon 引擎。最能超充企業的應用，他認為會是客戶服務，因為它會把資料飛輪轉得更猛。
+- 段落：場合與企業資料是金礦、開源與微服務的由來、加速資料處理、最興奮的是客服、永續與企業今天該怎麼開始
+
+### SIGGRAPH 2024 主題演講（下）：AI 與圖形的新運算革命
+
+- 頁面：https://jensen.leoskiex.com/video-Tj2iBBp16KE.html
+- 日期／來源：2024 · b y
+- 原標題：2024 SIGGRAPH Keynote Jensen Huang CEO Nvidia "AI & Graphics for New Computing Revolution" Part 2
+- 原影片：https://www.youtube.com/watch?v=Tj2iBBp16KE
+- 摘要：這是 2024 年 SIGGRAPH 主題演講後的對談，隨後才請上祖克柏。他談加速運算對抗已結束的登納德縮放、要用加速把應用能耗降到廿分之一，並提出「AI 不在乎在哪裡上學」：把資料中心搬到多餘能源所在之處。片中也介紹實體 AI 的三台電腦，以及 OpenUSD 是虛擬世界的 HTML。
+- 段落：對談場合與必須加速、用電與不在乎在哪裡上學、沒有開源各行各業做不成、開放格式讓內容活得更久
+
+### CadenceLIVE 矽谷 2024：與 Anirudh Devgan 圍爐對談
+
+- 頁面：https://jensen.leoskiex.com/video-YUrlLq2CuGM.html
+- 日期／來源：2024 · Cadence Design Systems
+- 原標題：Anirudh Devgan and Jensen Huang - CadenceLIVE Silicon Valley 2024 - Fireside Chat
+- 原影片：https://www.youtube.com/watch?v=YUrlLq2CuGM
+- 摘要：2024 年 CadenceLIVE Silicon Valley 上，黃仁勳與 Cadence 執行長 Anirudh Devgan 的爐邊談話。他說 Palladium 是他家裡除了冰箱以外最重要的電器，沒有它就不會有 Blackwell；並把加速運算與生成式 AI 說成讓設計空間可被探索的條件。領導上，他主張把資訊公開、在眾人面前推理，好讓當時約 2.8 萬人的公司打得過自己的體量。
+- 段落：場合與運算平台轉變是根基、只設計一次卻出貨一兆次、從晶片做成系統與最興奮的產業、用資訊賦能、公開推理
+
+### NVIDIA AI 峰會 2024：與 Ambani 圍爐對談（Reliance）
+
+- 頁面：https://jensen.leoskiex.com/video-Y_YtQJjBvdk.html
+- 日期／來源：2024 · CNN-News18
+- 原標題：NVIDIA AI Summit 2024 LIVE | Fireside Chat With Jensen Huang-Mukesh Ambani LIVE | Reliance | N18G
+- 原影片：https://www.youtube.com/watch?v=Y_YtQJjBvdk
+- 摘要：2024 年在孟買 NVIDIA AI 峰會上，他與 Reliance 董事長穆克什·安巴尼圍爐對談。他自己的話不多：他把印度的資訊與電腦科學人才稱為稀有的天然資源，並說雙方已一起把約二十萬名 IT 人員提升到 AI。片中大部分是安巴尼在談，片尾還接上無關的新聞，都不可算作他的主張。
+- 段落：孟買峰會與安巴尼對談、開場幾乎都是主人在歡迎、人才是稀有的天然資源、其後多半是對方在講
+
+### COMPUTEX 2024 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-aAup6V7kZ68.html
+- 日期／來源：2024 · JAYJAY`S PC BUILDS
+- 原標題：Nvidia CEO Jensen Huang Computex Keynote 2024! "i had to re-record the live stream :( "
+- 原影片：https://www.youtube.com/watch?v=aAup6V7kZ68
+- 摘要：YouTuber JAYJAY'S PC BUILDS 重新上傳的 COMPUTEX 2024 主題演講剪輯版（約 2.5 小時直播剪成 79 分鐘），和站內 《NVIDIA CEO Jensen Huang Keynote at COMPUTE》 是同一場。這篇聚焦幾個硬數字與工程論點：用 Pascal 訓練 GPT-4 等級模型要約 1,000 GWh，Blackwell 只要約 3 GWh；10 萬顆 GPU 的超級電腦平均故障間隔以分鐘計，所以可靠性本身就是技術；NVLink 把單一 GPU 網域從 8 顆擴大到 72 顆；Spectrum-X 乙太網路的年度路線圖；以及「已安裝的軟體慣性是電腦最重要的事」。片中 Earth-2 的旁白其實是「Jensen AI」，不是他本人。
+- 段落：同一場演講的重錄剪輯、加速運算與節能、訓練能耗與工程數字、為何能一年推出一代
+
+### BG2：Bill Gurley 與 Brad Gerstner 對談
+
+- 頁面：https://jensen.leoskiex.com/video-bUrCR4jQQg8.html
+- 日期／來源：2024 · Bg2 Pod
+- 原標題：Ep17. Welcome Jensen Huang | BG2 w/ Bill Gurley & Brad Gerstner
+- 原影片：https://www.youtube.com/watch?v=bUrCR4jQQg8
+- 摘要：2024 年 10 月 BG2 播客第 17 集（Bill Gurley、Brad Gerstner）。他說 NVIDIA 靠全堆疊協同設計做到「超摩爾定律」的創新速度；推論不是簡單的事，而是會隨推理模型爆炸成長；過去約一兆美元的通用運算資料中心都要重建成加速運算；NVIDIA 是市場創造者，不是搶市佔的公司，所以不擔心 ASIC；xAI 用 19 天把 10 萬顆 GPU 的叢集跑起來，堪稱前所未有。他也希望 NVIDIA 有一天是 5 萬名員工配上 1 億個 AI 助理的公司；監管應該針對應用，而不是設立一個「宇宙級 AI 委員會」。
+- 段落：超摩爾定律與飛輪、通用資料中心都要重建、組織與生產力、安全與多個主管機關
+
+### 史丹佛 SIEPR 經濟峰會 2024：與 John Shoven 對談加速運算、AGI 與企業文化
+
+- 頁面：https://jensen.leoskiex.com/video-cEg8cOx7UZk.html
+- 日期／來源：2024 · Stanford Institute for Economic Policy Research (SIEPR)
+- 原標題：Keynote by NVIDIA CEO Jensen Huang at 2024 SIEPR Economic Summit
+- 原影片：https://www.youtube.com/watch?v=cEg8cOx7UZk
+- 摘要：2024 年 3 月史丹佛經濟政策研究所（SIEPR）年度經濟峰會，黃仁勳與經濟學家 John Shoven 的台上對談加觀眾問答，約 55 分鐘。他解釋加速運算如何在十年內把深度學習成本降一百萬倍、為什麼全世界的推論幾乎都跑在 NVIDIA 上、為什麼「對手晶片免費也不夠便宜」；對 AGI 給出具體答案：如果定義是通過人類的各種考試，大約五年。後半談史丹佛畢業生最該有的是低期望與耐受痛苦、自己不做一對一會議的管理方式，以及 AI 讓每個人都能寫程式、弭平科技鴻溝。
+- 段落：場合與加速運算的突破是什麼、晶片本身與推論幾乎都在上面、何時達通用智能與給學生的建議、黑色上衣與還要不要學寫程式
+
+### 電腦歷史博物館院士頒獎演說（2024）
+
+- 頁面：https://jensen.leoskiex.com/video-cHpJUrcH9UA.html
+- 日期／來源：2024 · hfoo09
+- 原標題：2024 Computer History Museum Fellow Award Speech - Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=cHpJUrcH9UA
+- 摘要：在 2024 年電腦歷史博物館院士頒獎演說裡，他把公司的關鍵決策說成三件事：做出可程式的 GPU、為了 CUDA 願意「吃苦」把安裝基數做大，以及從 AlexNet 看出軟體將從人寫程式變成機器學習。最後說：現在我們正在工廠裡製造智慧，你得跑，不能走。
+- 段落：場合與想重新想像個人電腦、安裝基數、看出它不只是視覺、唯一客戶、正在工廠裡製造智慧、站在前人肩上、你得跑不能走
+
+### 對談：AI 與電力的未來
+
+- 頁面：https://jensen.leoskiex.com/video-doJDuLMnaWc.html
+- 日期／來源：2024 · Bipartisan Policy Center
+- 原標題：A Conversation with NVIDIA CEO Jensen Huang – The Future of AI and Energy
+- 原影片：https://www.youtube.com/watch?v=doJDuLMnaWc
+- 摘要：華府智庫兩黨政策中心（BPC）主辦的對談，2024 年 9 月底，主持人是 BPC 總裁暨前教育部長 Margaret Spellings，約 62 分鐘，現場也邀了 Constellation Energy 等能源業者提問。他的核心論點是：AI 訓練耗電，但模型做事比傳統計算省能得多，例如天氣預測可省到數千倍；資料中心不必蓋在人口旁，可以「把資料中心搬到有多餘能源的地方」；訓練用的 AI 工廠不需要 99.9999% 的可用率，可以檢查點重啟；AI 也能讓電網變聰明。其他重點：主權 AI 是因為語言與文化本身就是國家的資源；「擔心 AI 搶工作，不如擔心會用 AI 的人搶你的工作」；他每天用 AI 當家教。
+- 段落：場合與工廠比喻、資料中心可以搬到多餘能源處、親手用、會像員工一樣持續做事、核能供電與國家利益
+
+### 創辦人暨 CEO 談 AI 革命
+
+- 頁面：https://jensen.leoskiex.com/video-gsPdXHtgSno.html
+- 日期／來源：2024 · Goldman Sachs
+- 原標題：Nvidia Founder and CEO Jensen Huang on the AI revolution
+- 原影片：https://www.youtube.com/watch?v=gsPdXHtgSno
+- 摘要：2024 年高盛活動上，執行長 David Solomon 專訪黃仁勳。字幕相當殘缺。他回顧加速運算不是通用運算，必須問「你要加速什麼」，並把生成式 AI 說成一種技能、而不只是工具。護城河在他看來不是一顆晶片，而是三十年累積的安裝基數，以及把整座資料中心當成超級電腦來造。當時 Blackwell 正要在第四季放量，他說大家都在指望他們交貨。
+- 段落：場合與開出另一種運算形式、必須問要加速什麼、把中心變密、處在哪裡、護城河不是一顆晶片、供應鏈依賴與環節都要有冗餘
+
+### GTC 2024「Transforming AI」座談：黃仁勳主持《Attention Is All You Need》作者重聚
+
+- 頁面：https://jensen.leoskiex.com/video-hC_qASRcBhU.html
+- 日期／來源：2024 · NVIDIA Developer
+- 原標題：Transforming AI | NVIDIA GTC 2024 Panel Hosted by Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=hC_qASRcBhU
+- 摘要：2024 年 3 月 GTC，黃仁勳親自主持的座談，約 54 分鐘，請來 2017 年 Transformer 論文《Attention Is All You Need》八位作者中的七位（Niki Parmar 因家中急事缺席）。開場約 10 分鐘黃仁勳先講運算史：從 1964 年 IBM System 360 到 PC 革命、通用運算放緩、加速運算，再到「AI 工廠」——像發電機吃進水與能量、產出電力，AI 工廠吃進資料與能量、產出詞元。座談中作者們回憶 RNN 有多難用、為什麼取名 Transformer、「讓加速器開心」的設計哲學，並各自介紹創業（Character.AI、Cohere、Sakana AI、NEAR 等），最後談下一步：推理、從互動中學習、比 Transformer 更好的架構。本支字幕斷句很碎，只整理能確認的論點。
+- 段落：場合與他先補一段運算史、工業革命類比工廠、請出作者、為何催生與這個名字、下一步、各自公司與資料的未來
+
+### SIGGRAPH 2024 主題對談（上）：從 Utah 茶壺到生成式 AI，黃仁勳與 WIRED 的 Lauren Goode
+
+- 頁面：https://jensen.leoskiex.com/video-hi2Nrn8otCY.html
+- 日期／來源：2024 · b y
+- 原標題：2024 SIGGRAPH Keynote Jensen Huang Part 1
+- 原影片：https://www.youtube.com/watch?v=hi2Nrn8otCY
+- 摘要：2024 年 7 月 SIGGRAPH 丹佛大會，黃仁勳與 WIRED 資深記者 Lauren Goode 的台上對談前半段，約 37 分鐘，下半段接在 《2024 SIGGRAPH Keynote Jensen Huang CEO Nvi》 ，之後才是與祖克柏的對談（ 《2024 SIGGRAPH Keynote: Jensen Huang & Mark》 ）。他用一張「找團隊三小時做出來」的漫畫走過電腦圖學與 NVIDIA 的歷程：選電腦圖學當加速運算的第一個應用是公司最好的決定之一、2016 年把第一台 DGX-1 送給 OpenAI、2018 年 RTX 加上 DLSS 讓 AI 補像素。接著談軟體 3.0、RLHF／護欄／RAG 讓生成式 AI 更可控，發表文字生成 OpenUSD 與數位人客服微服務，並說沒有 AI 就做不出 Hopper 和 Blackwell，NVIDIA 從頭到尾都是軟體公司。
+- 段落：場合與三小時做出來的漫畫、新的寫軟體方式與各種模態、對創作者意味著什麼、軟體策略有多重要
+
+### No Priors 第 89 集：黃仁勳談超摩爾定律、AI 工廠與替 xAI 架設十萬 GPU 叢集
+
+- 頁面：https://jensen.leoskiex.com/video-hw7EnjC68Fw.html
+- 日期／來源：2024 · No Priors: AI, Machine Learning, Tech, & Startups
+- 原標題：No Priors Ep. 89 | With NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=hw7EnjC68Fw
+- 摘要：No Priors 播客第 89 集（2024 年），主持人 Sarah Guo 與 Elad Gil 在 NVIDIA 總部，距上次訪問剛好一年，約 37 分鐘。黃仁勳說未來十年要讓「整個系統」而非單顆晶片每年效能翻二到三倍，走上「超摩爾定律」；推論時代要同時做到極低延遲與極高吞吐；NVIDIA 為了讓 CUDA 無所不在，必須蓋出每一種資料中心配置；替 xAI 架設十萬顆 GPU 叢集的功勞要歸給馬斯克。後段談 AI 晶片設計師（沒有 AI 就做不出 Hopper）、AI 工廠、數位員工與軟體平台不會被顛覆而是「坐在金礦上」，最後說他自己每天都先問 AI 再學東西。
+- 段落：場合與是不是只剩下擴大規模、推論難處與先把整個中心建起、替對方架設超大叢集、工廠與公司會有各種AI員工
+
+### 完整訪談：誰會塑造 AI 的未來？
+
+- 頁面：https://jensen.leoskiex.com/video-iUOrH2FJKfo.html
+- 日期／來源：2024 · metinhaneke
+- 原標題：A Conversation with the Jensen Huang of Nvidia: Who Will Shape the Future of AI? (Full Interview)
+- 原影片：https://www.youtube.com/watch?v=iUOrH2FJKfo
+- 摘要：2024 年在阿聯一場會議上的完整訪談，GTC 還有六週。他談通用運算的結束、主權 AI，以及加速一百萬倍其實是在把技術平民化。被問發展中國家該先做哪件事，他說先建基礎設施，並把文化與語言編進自己的大語言模型。他也主張不該把 AI 說成只有兩三個人能做的神秘技術，程式語言已經變成「人話」。
+- 段落：場合與兩場同時發生的轉折、加速是平民化、先建基礎設施、恐懼與監理、各家也有內部晶片、現在程式語言就是人話
+
+### SIGGRAPH 2024：與祖克柏對談「AI 與圖形是下一個運算平台」
+
+- 頁面：https://jensen.leoskiex.com/video-iXK2H2NSNok.html
+- 日期／來源：2024 · b y
+- 原標題：2024 SIGGRAPH Keynote: Jensen Huang & Mark Zuckerberg, "AI & Graphics as Next Computing Platform"
+- 原影片：https://www.youtube.com/watch?v=iXK2H2NSNok
+- 摘要：2024 年 SIGGRAPH，他與祖克柏對談。他談用影片訓練世界模型、接到 Omniverse，以及倉庫攝影機只需記下重要事件；並說整個運算堆疊正在被重新發明。祖克柏則介紹 Segment Anything 2，以及智慧眼鏡與全像 AR 的兩條產品線。片尾兩人互換外套。
+- 段落：場合與用影片訓練世界模型、倉庫攝影機只需記下重要事件、對方談眼鏡與頭戴裝置、整個堆疊被重新發明與互換外套
+
+### Dreamforce 2024：與 Benioff 談 AI 代理的協作
+
+- 頁面：https://jensen.leoskiex.com/video-kfe3ajUYSdc.html
+- 日期／來源：2024 · CNET
+- 原標題：Jensen Huang and Marc Benioff Discuss AI Agents Collaborating at Dreamforce 2024
+- 原影片：https://www.youtube.com/watch?v=kfe3ajUYSdc
+- 摘要：這場對談裡他講的是「代理應該長成什麼樣」，而且講得比產品更抽象：他說那個約一萬億美元的生意正從工具業變成技能業，技能穿上代理這件外衣；他說代理該做四件事——懂你問的細微處、會用工具、彼此推理、彼此協作，還把難題丟給一組代理讓它們自己找同伴。他的技術判斷集中在「上限」這件事上：人力標記會變成天花板，無監督學習把上限拆掉，語言模型造語言模型再去學多模態；他把進度講成比摩爾定律快、十年一百倍、甚至是摩爾定律的平方，因為每一層都換了——從中央處理器換到圖形處理器、從人寫的軟體換到機器學習。
+- 段落：工具業變技能業、代理該做的事、比摩爾更快、飛輪與安全對齊、要把手伸進土裡、終於有了器具、對方歷程、熱血與未見過的自動
+
+### NVIDIA 創辦人暨 CEO 黃仁勳（人物訪談）
+
+- 頁面：https://jensen.leoskiex.com/video-lXLBTBBil2U.html
+- 日期／來源：2024 · Stanford Graduate School of Business
+- 原標題：Jensen Huang, Founder and CEO of NVIDIA
+- 原影片：https://www.youtube.com/watch?v=lXLBTBBil2U
+- 摘要：2024 年史丹佛商學院「View From The Top」系列訪談，由學生主持、現場同學提問。黃仁勳回顧離開 LSI Logic 創業、買了 Gordon Bell 寫的商業計畫書卻沒讀完、靠 LSI 執行長 Wilf Corrigan 引薦見到 Sequoia 的 Don Valentine；自稱「大概是 Denny's 最好的洗碗工」；講 NVIDIA 架構與 Direct3D 不相容、面對 89 個競爭對手時，在 Fry's 電子賣場買到 OpenGL 手冊而救回公司的故事，由此養成「能有多難？」的心態；說 NVIDIA 的定義是「創造技術、也創造市場」；談市值跌掉八成時如何面對員工、為何公開示範推理過程來授權他人；並說自己每天的工作就是做「人類回饋強化學習」。
+- 段落：為何離開與怎麼說服投資人、選錯路線、創造市場與領域語言、市值大跌時作息沒變、公開推理才是授權
+
+### NVIDIA AI 峰會：與 Ambani 圍爐對談
+
+- 頁面：https://jensen.leoskiex.com/video-nn3O4GCdHxk.html
+- 日期／來源：2024 · CNBC-TV18
+- 原標題：NVIDIA's Founder & CEO, Jensen Huang Fireside Chat With Mukesh Ambani | NVIDIA AI Summit | CNBC TV18
+- 原影片：https://www.youtube.com/watch?v=nn3O4GCdHxk
+- 摘要：這與站內 《Jensen Huang, Mukesh Ambani Discuss India’》 是同一場 2024 年孟買 NVIDIA AI 峰會、與安巴尼的對談。本支從稱讚對方的句子中途開始，也沒有片尾的排燈節祝福；對談主體相同。宣布與信實共建基礎設施、以及轉述莫迪「不該出口資料再進口智能」的細節，請以那一篇為準。
+- 段落：孟買峰會對談的另一剪輯、對方的歡迎與建設說明、轉述為印度建自己的AI
+
+### COMPUTEX 2024 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-pKXDVsWZmUU.html
+- 日期／來源：2024 · NVIDIA
+- 原標題：NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2024
+- 原影片：https://www.youtube.com/watch?v=pKXDVsWZmUU
+- 摘要：COMPUTEX 2024 主題演講，在台大體育館舉行，他說是 NVIDIA 第一場晚間主題演講。他主張 CPU 擴展已近停止、該加速一切，並用「CEO 數學：不精確但正確」解釋「買越多、省越多」。他把 AI 工廠比作發電機：產出的不是電子而是 token，未來電腦會「盡量生成、只檢索必要的」。其他內容有 NIM 與數位人、AI PC、從 Pascal 以來 token 能耗降了約 350 倍、已量產的 Blackwell，以及首次公開的 Blackwell Ultra、Rubin、Rubin Ultra 一年一代路線圖。
+- 段落：場合與兩種根本技術、從第一次接觸到盒子裡的服務、資料中心與一年一代路線圖、實體AI與機器人健身房
+
+### 《THE BILLIONAIRES》：與 Reliance 總裁 Ambani 會面
+
+- 頁面：https://jensen.leoskiex.com/video-rmJNrPl6OS4.html
+- 日期／來源：2024 · EdPublica
+- 原標題：When Nvidia CEO Jensen Huang meets Reliance chief Mukesh Ambani | THE BILLIONAIRES
+- 原影片：https://www.youtube.com/watch?v=rmJNrPl6OS4
+- 摘要：2024 年孟買 NVIDIA AI 峰會上，黃仁勳與 Reliance 的穆克什·安巴尼同台。這支由 EdPublica 上傳的剪輯含開場介紹與排燈節祝福，與站內 《Jensen Huang, Mukesh Ambani Discuss India’》 、 《NVIDIA's Founder & CEO, Jensen Huang Fires》 是同一場。黃仁勳把這時刻說成印度把運算產業做成智能產業的條件剛好齊了，並當面約定一起讓印度趕上這場智能革命。
+- 段落：孟買峰會對談的另一剪輯、開場稱讚與對方歡迎、開發者中心與實務應用、收尾的節日祝福
+
+### SAP Sapphire 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-sQwNp2M1c84.html
+- 日期／來源：2024 · NVIDIA
+- 原標題：NVIDIA CEO Jensen Huang at SAP Sapphire Keynote
+- 原影片：https://www.youtube.com/watch?v=sQwNp2M1c84
+- 摘要：在 2024 年 SAP Sapphire，他從台灣連線說明 Blackwell 一套系統有六十萬個零件、七十二顆 GPU 之間的纜線長達兩英里，整條供應鏈都跑在 SAP 上；並把 CUDA 與 ABAP 並舉，稱為無法從網路上學會的公司專屬語言，這正是雙方用 Joule 要教會 AI 的東西。
+- 段落：從台灣連線上場、複雜供應鏈與新工業革命、公司專屬語言最有價值、其後是對方團隊的演示
+
+### ServiceNow Knowledge 2024 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-t0r-6x3z3Ac.html
+- 日期／來源：2024 · NVIDIA
+- 原標題：Jensen Huang at the ServiceNow Knowledge24 Keynote
+- 原影片：https://www.youtube.com/watch?v=t0r-6x3z3Ac
+- 摘要：這是一支十一分鐘的臺上對談（那家企業軟體公司知識大會主題演講中的一段）。它有全專案最兇險的歸屬局面：主持人不是新聞主播而是【那家企業軟體公司的執行長】（字幕以其名 CJ 稱呼），字幕零換人標記、人稱高度反轉，中段還插入一段即時示範。
+- 段落：場合與他描述那個堆疊、對照摩爾定律與跳上那列火車、整段是即時示範不是他的宣稱、代理式之答與收尾是對方的話
+
+### NVIDIA 2024 第三季財報電話會議
+
+- 頁面：https://jensen.leoskiex.com/video-u4Nt596Ozak.html
+- 日期／來源：2024 · Benzinga
+- 原標題：🔴WATCH LIVE: Nvidia Q3 2024 Earnings Call With Jensen Huang | $NVDA
+- 原影片：https://www.youtube.com/watch?v=u4Nt596Ozak
+- 摘要：Benzinga 轉播的 NVIDIA 2025 會計年度第三季財報電話會議（2024 年 11 月 20 日；站內標題寫 Q3 2024）。片頭約 15 分鐘是分析師前言與等待音樂。CFO 報告營收 351 億美元、資料中心 308 億美元，H200 是公司史上爬坡最快的產品，Blackwell 需求「驚人」。黃仁勳在問答中說預訓練擴展定律仍然成立，另外還有後訓練與推論時兩種擴展方式；上一代基礎模型約用 10 萬顆 Hopper，下一代從 10 萬顆 Blackwell 起跳；在價值約一兆美元的資料中心完成現代化之前，不會出現「消化期」。
+- 段落：場合與財務長報告、擴展定律有沒有撞牆、需求會不會出現消化期、推論會無所不在
+
+### 各國自建 AI 系統會把需求推得更高
+
+- 頁面：https://jensen.leoskiex.com/video-uHBFMK6h4Mc.html
+- 日期／來源：2024 · Bloomberg Television
+- 原標題：Nvidia CEO Huang Says Nations Seeking Own AI Systems Will Raise Demand
+- 原影片：https://www.youtube.com/watch?v=uHBFMK6h4Mc
+- 摘要：這是一支十分四十九秒的多倫多現場訪談，字幕零換人標記，記者與他的話輪交織。記者的框架與他的論述必須切開：那個她人在多倫多、那個你與一所大學達成什麼、那個十二個月進步、那個與中國合作的渴望、那個那位名叫 Ray Kurzweil 的通用人工智慧那個十年末達成是不是你相信的軌跡，全部屬記者；其餘才是他。
+- 段落：慶祝研究中心與需要基礎設施、主權基建、盡量用雲與民主化、中國之問、合規與每個產業都要、通用智能之問與按當前速率
+
+### NVIDIA AI 峰會 2024：與 Ambani 圍爐對談
+
+- 頁面：https://jensen.leoskiex.com/video-wtT_eD_VYKc.html
+- 日期／來源：2024 · CNN-News18
+- 原標題：NVIDIA AI Summit 2024 LIVE | Fireside Chat With Jensen Huang And Mukesh Ambani LIVE | N18G
+- 原影片：https://www.youtube.com/watch?v=wtT_eD_VYKc
+- 摘要：2024 年 10 月孟買 NVIDIA AI 峰會的直播：主題演講約從 30 分開始，之後是演員 Akshay Kumar 客串，再來是與 Reliance 董事長 Mukesh Ambani 的對談（這段在檔案後半重播了幾次）。他說運算堆疊在十年內被徹底重造，Blackwell 預計第四季量產。到年底印度的算力將是一年多前的近二十倍，Reliance 也宣布和 NVIDIA 合作建 AI 基礎設施。
+- 段落：場合與運算的根本改變、展示新一代與擴展定律、發展都要先有基礎設施生態系、演員客串與和當地董事長對談
+
+### ai-PULSE：與 Aude Durand 圍爐對談
+
+- 頁面：https://jensen.leoskiex.com/video-yuWNb-Iw8vA.html
+- 日期／來源：2024 · NVIDIA
+- 原標題：Fireside Chat With Jensen Huang and Aude Durand at ai-PULSE
+- 原影片：https://www.youtube.com/watch?v=yuWNb-Iw8vA
+- 摘要：2024 年他因 APEC 行程從舊金山遠距參加巴黎 ai-PULSE，與 Aude Durand 對談。他說歐洲本來就有深厚的 AI 專長，缺的是基礎設施與在地資料；第二波會是主權 AI 加上傳統產業採用。開源則被他稱為過去十年進步的前提，也是讓能量不只留在兩三家公司裡的原因。
+- 段落：遠距連線、歐洲缺基建與資料、這些機器是超算與模型即服務、第二波是主權加上傳統產業採用、開源是過去十年進步的前提
+
+### NVIDIA Q3 FY2024 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2023-11-22.html
+- 日期／來源：2023-11-22 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2023/11/22/nvidia-nvda-q3-2024-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 生成式 AI 是我們幾十年來見過最大的軟硬體可服務市場（TAM）擴張。
+  - 我的猜測是，幾乎每個主要地區、而且肯定每個主要國家，都會有自己的 AI 雲。
+  - 我們的網通業務年化營收已超過 100 億美元，而且還會大很多。
+
+### 談扁平式管理，以及如何把人留在關鍵決策的迴路裡
+
+- 頁面：https://jensen.leoskiex.com/video-evQcbeOlvWc.html
+- 日期／來源：2023-11 · Harvard Business Review
+- 原標題：Jensen Huang on Leading Nvidia, Developing a Flat Management Style, and Keeping Humans in the Loop
+- 原影片：https://www.youtube.com/watch?v=evQcbeOlvWc
+- 摘要：哈佛商業評論的一場線上訪問，字幕殘缺，片中把話題收到「2023 年經營科技公司的挑戰」。黃仁勳談生成式 AI 是在學資料的意義、用檢索增強來減少幻覺，並解釋為何公司要扁平、資訊不能一層層傳。他說公司永遠處於險境，在很長一段時間裡，生成式 AI 仍會需要人在迴路裡。
+- 段落：場合與從意義講起、自己已在用的應用與你得學習、對華限制與人在迴路裡、永遠處於險境、扁平與量子
+
+### 台大 2023 畢業典禮演講
+
+- 頁面：https://jensen.leoskiex.com/video-TOXp-Yk_Gsk.html
+- 日期／來源：2023-05-27 · 9696-official
+- 原標題：Jensen Huang's National Taiwan University Commencement Speech (2023)
+- 原影片：https://www.youtube.com/watch?v=TOXp-Yk_Gsk
+- 摘要：2023 年台大畢業典禮演講。他用張博士那句「因為你的工作，我才能在有生之年做完自己的終身工作」說明公司存在的理由，並講了三段定義 NVIDIA 的故事：向世嘉認錯並求救、用十年虧損把 CUDA 熬出來，以及從手機市場戰略撤退、改去做機器人電腦。他要畢業生帶著謙卑、忍耐與犧牲去跑。
+- 段落：場合與先向父母鼓掌、那句話、世界較單純、三段定義公司故事、向對方認錯與把程式模型熬出來、從手機市場撤退與給畢業生的話
+
+### NVIDIA Q1 FY2024 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2023-05-24.html
+- 日期／來源：2023-05-24 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2023/05/24/nvidia-nvda-q1-2024-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 如 Colette 所說，我們必須大幅增加下半年的採購。
+  - 生成式 AI 出現時，它為這個準備了一段時間的運算平台觸發了殺手級應用。
+  - 所以我認為你正在看到一個約十年轉型的開始，基本上是把全世界的資料中心回收、重建成加速運算。
+
+### GTC 2023 爐邊對談：黃仁勳與 OpenAI 共同創辦人 Ilya Sutskever 談 GPT-4 與 AI 的未來
+
+- 頁面：https://jensen.leoskiex.com/video-I6qQinoY9WM.html
+- 日期／來源：2023-03 · Jason MJ (MJ)
+- 原標題：Fireside Chat With Ilya Sutskever and Jensen Huang AI Today and Vision of the Future March 2023
+- 原影片：https://www.youtube.com/watch?v=I6qQinoY9WM
+- 摘要：2023 年 3 月 GTC，GPT-4 發布隔天，黃仁勳與 OpenAI 共同創辦人兼首席科學家 Ilya Sutskever 的爐邊對談，約 53 分鐘。Sutskever 從多倫多跟著 Hinton 做 AlexNet 講起：只要能訓練夠大的神經網路、找到資料、有 GPU，就「一定會成功」；再到 OpenAI 早期相信「壓縮資料就是非監督學習」、看到 Transformer 就做 GPT-1、用 Dota 2 練強化學習，以及預測下一個字為什麼等於學習世界模型。黃仁勳說 ChatGPT 是「史上最容易使用的應用程式」。後半談 GPT-4 的推理、可靠性、幻覺與多模態——圖表題的正確率從 2% 跳到 40%。本支字幕斷句很碎，只整理能確認的論點。
+- 段落：場合與對方為什麼投入、做電腦視覺與早期兩個想法、誤解只預測下一個字、新一代差、多模態理由與一兩年後在哪裡
+
+### NVIDIA Q4 FY2023 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2023-02-22.html
+- 日期／來源：2023-02-22 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2023/02/22/nvidia-nvda-q4-2023-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 第二點，關於競爭。我們一直都有競爭。
+  - 我們架構的營運成本最低，比都沒得比。
+  - ChatGPT 是很棒的作品，團隊做得很好，OpenAI 做得很好。他們堅持下來了。
+
+### 學院院長講座：創辦人暨 CEO 黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-9hzVdV63scU.html
+- 日期／來源：2023 · UC Berkeley Haas
+- 原標題：Dean's Speaker Series | Jensen Huang Founder, President & CEO, NVIDIA
+- 原影片：https://www.youtube.com/watch?v=9hzVdV63scU
+- 摘要：柏克萊 Haas 商學院「院長講座」（2023 年初，ChatGPT 爆紅約兩三個月後），由院長 Ann Harrison 開場、NVIDIA 醫療新創負責人 Renee 主持，後段開放學生提問。他講創業時買了一本 Gordon Bell 寫的 490 頁商業計畫書指南；說 CEO 的核心問題是「公司做什麼、為什麼做、這部機器的架構」，NVIDIA 為協作與重複利用而設計，而非事業部與個別損益；以小公司對抗大公司「可以把產品送給客戶」的處境，說明定位與韌性；把當 CEO 比喻成像烹飪、園藝一樣的手藝；最後談 ChatGPT 之後兩個月冒出約 500 家新創，以及「犯錯多到選不出最大的一個」。
+- 段落：開場與創業起點、公司機器與打進產業、給學生的建議是韌性、提問：領導、科學與錯誤
+
+### GTC 2023 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-DiGB5uAYKAg.html
+- 日期／來源：2023 · NVIDIA
+- 原標題：GTC 2023 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=DiGB5uAYKAg
+- 摘要：GTC 2023（2023 年 3 月）主題演講。ChatGPT 爆紅四個月後，他宣布「AI 的 iPhone 時刻已經開始」。發表內容包括：與 TSMC、ASML、Synopsys 合作的 cuLitho，把計算微影加速 40 倍以上；H100 全面量產，DGX 成為「現代 AI 工廠」；與 Azure、GCP、OCI 合作的 DGX Cloud，讓企業用瀏覽器就能租用 AI 超級電腦；AI Foundations 雲端模型代工服務（NeMo、Picasso、BioNeMo）；L4、L40、H100 NVL、Grace Hopper 四種推論配置；以及 Omniverse 在汽車與工廠數位化的應用。他也提到自己親手把全球第一台 DGX 送到 OpenAI。
+- 段落：場合與加速運算的動力、函式庫與醫療軟體、超算基礎設施、四種配置的推論平台
+
+### GTC 2023：生成式 AI、metaverse 與機器人
+
+- 頁面：https://jensen.leoskiex.com/video-ETunKifUIwE.html
+- 日期／來源：2023 · TWiT News
+- 原標題：NVIDIA GTC 2023 Keynote - CEO Jensen Huang on generative AI, the metaverse, robotics
+- 原影片：https://www.youtube.com/watch?v=ETunKifUIwE
+- 摘要：這一檔的價值不在於它是主題演講本身——NVIDIA 自己的錄影纔是第一手——而在於它保留了這個主題演講被外界接收時的樣子，而這一點在檔案裡不能含糊：本檔是 TWiT News 的轉播版（自報為 TWiT News 特殊節目第 389 號、錄影於 2023 年 3 月 21 日週二），夾著 Leo Laporte 與 Micah Sargent 的開場、兩段贊助廣告（ACI Learning 與 Carvana）、以及在演講進行中反覆插入的評述。因此凡是那個旁白聽起來很像 AI、他們是故意的嗎、作為比特幣下降 AI 上升而他們真的做得很好、那個聊天機器人產品 幫他變得圓滑、那個我這是迴文、什麼是 Earth 2 之類的句子，全部屬轉播端的主持人，不可與他的臺詞寫進同一句引文；而兩段廣告文案（從可完全客製的訓練、把人送上月球，到賣車的那段）屬廣告，與他無關。字幕完全沒有換人標記，講者與評述在同一條字幕流中交織，這使本檔的歸屬難度高於他的一般演講。內容上真正值得留下的有兩件。第一是他把 AI 的當下接到一條具體的技術史上：2012 年那位研究者用一千四百萬張影像、在 GeForce GTX 580 上訓練了亞歷克斯網；後來變壓器模型被發明、而那位現在在 OpenAI 的人訓練了 GPT-3；而後者用掉比訓練亞歷克斯網多一百萬倍的浮點運算——他說這一次的結果就是 那個聊天機器人產品。那個一百萬倍是他整場最有說服力的裝置：它不訴諸願景，而是把兩件產品放在同一個度量上，讓聽眾自己得出結論。與之配套的是他的機制論——計算並不容易、它需要全棧的投入；應用享受難以置信的加速、並能橫跨許多電腦擴展；而加速與擴展的組合讓他們能解決從前不可能的問題。他隨後把這個機制講成一個循環：開發者帶來加速的應用、應用吸引終端使用者、使用者形成龐大的羣、而他們有三百年（字幕如此）個加速函式庫與四百個 AI 模型、歷時三十年建成一個網路的網路。這段良性循環是他三十年策略的自我總結，引用時要標明為他的框架而非已驗證的商業模型。第二件是他如何用可比較的數字取代形容詞：九倍於 CPU 伺服器的吞吐量、成本低九倍或能耗低十七倍、AT&T 三萬名技術人員服務一千三百萬客戶橫跨七百個區域而能快一百倍找到解、每年四千億個包裹送到三千七百七十億個站點、Uber 每秒數十萬個預期到達預測而有六千萬以上每日使用者。這些數字全為當場口述、未附計算口徑與時間範圍，屬他的宣稱，不可當成客戶公佈的績效或產業統計。他說商業量子電腦還有十到二十年、卻同時強調混合式 GPU 與量子的現在價值，這個把長期與短期拆開講的方式是他推銷一個尚未成熟的技術領域的典型手法。最後必須老實記錄本檔的限制：字幕對專名的走樣非常嚴重——訓練亞歷克斯網的研究者只被寫成 steep learning、變壓器論文的作者被寫成 Ilia、Meta 的向量檢索函式庫被寫成 phase AI、cuOpt 被寫成 co-opt、那家顧問公司（字幕作 soft serve） 被寫成 soft serve、另一家顧問公司（字幕作 Quantify） 被寫成 Quantify。本檔一律保留字幕寫法並標注如此，不復原任何真實姓名，因為本檔沒有出現那些姓名；把它們補進去會是來源優先檔案館裡最不可原諒的錯誤——用外部的知識偽造一份檔案裡沒有的東西。而 30:00 之後因轉播剪輯與廣告插入使講者與評述無法可靠分離，該時段不做逐句歸屬，這個不確定性必須留在待確認清單而不是被抹平。
+- 段落：場合、科學應用與全棧加速、資料、產業案例與雲端預覽、工廠時刻、客製代工與生成式、數位分身、協作平臺與轉播收尾
+
+### 柏林峰會：為 EVE 而做的主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-GTJVpPsSwpI.html
+- 日期／來源：2023 · NVIDIA
+- 原標題：NVIDIA CEO Jensen Huang Berlin Summit for EVE Keynote
+- 原影片：https://www.youtube.com/watch?v=GTJVpPsSwpI
+- 摘要：2023 年柏林峰會上，他為 EVE（地球數位孿生）站台，並介紹 Earth-2。傳統模擬若要做到一公里尺度，可能需要約 750 兆瓦；他們把希望寄在加速運算、FourCastNet 這類物理 AI，以及 Omniverse 裡可互動的全球高解析視覺化。片尾用改編的星艦迷航詞，作為 EVE 的任務聲明。
+- 段落：場合與不能創造就不理解、傳統模擬能耗與加速運算、物理模型與可互動的數位孿生、三類新的超級電腦
+
+### 他揭露 AI 與領導的兩把鑰匙
+
+- 頁面：https://jensen.leoskiex.com/video-MwiM_nPyx5Y.html
+- 日期／來源：2023 · Columbia Business School
+- 原標題：NVIDIA CEO Jensen Huang Reveals Keys to AI, Leadership
+- 原影片：https://www.youtube.com/watch?v=MwiM_nPyx5Y
+- 摘要：哥倫比亞大學商學院的講座對談（2023 年，NVIDIA 營收一年內翻倍之際，約 63 分鐘）。字幕斷裂嚴重，只能確認主要論點：從 Denny's 洗碗工講到 NVIDIA 在 Denny's 包廂創立；資料中心像發電廠，把能源變成「智慧 token」；一台 20 萬美元的 DGX 能取代數百萬美元的運算，所以「買越多，省越多」；加速一件事很容易，難在用一個架構加速很多領域；創業「不管公司大小，你永遠在垂死邊緣」；偉大來自品格，不去搶 TSMC 的生意；AI 會讓有想法的公司僱更多人；美國最大的優勢是吸引全世界最聰明的人。
+- 段落：從洗碗工講到在包廂裡創立、發電廠比喻與管理暴增的現金、卡在中間的細線與領導的核心、反駁工作被自動化就要裁員
+
+### 紐約時報 DealBook 峰會 2023：AI 的未來
+
+- 頁面：https://jensen.leoskiex.com/video-Pkj-BLHs6dE.html
+- 日期／來源：2023 · New York Times Events
+- 原標題：Jensen Huang of Nvidia on the Future of A.I. | DealBook Summit 2023
+- 原影片：https://www.youtube.com/watch?v=Pkj-BLHs6dE
+- 摘要：2023 年紐約時報 DealBook 峰會上，Andrew Ross Sorkin 專訪黃仁勳。他回憶把世上第一台 DGX 超級電腦交給馬斯克與 OpenAI，並說若把 AGI 定義成能通過一組反映基本智能的測驗、表現接近普通人，五年內就看得到。供應鏈完全自主他認為還要十到二十年；收尾時強調這是六十年來運算工業的一次徹底重做，不只是一顆晶片的事。
+- 段落：場合與交出第一台超算、看出了什麼、那種定義下五年可、風波、拒絕排名、供應鏈還要久、每天擔心、若重來與不是一顆晶
+
+### IIT 灣區校友大會 2023 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-VhSGmVyKykg.html
+- 日期／來源：2023 · IIT Bayarea
+- 原標題：Jensen Huang Keynote at the IIT Bay Area Alumni Conference 2023 Jensen Huang Keynote at the IIT Bay
+- 原影片：https://www.youtube.com/watch?v=VhSGmVyKykg
+- 摘要：2023 年 IIT 灣區校友大會的主題對談：三位出身 IIT 的 NVIDIA 副總，分別負責營運、先進技術與晶片工程，輪流訪問黃仁勳。內容包括：通用運算失去動能、深度學習是通用函數逼近器；NVIDIA 的效率文化，什麼都不浪費；當年前東家替他向 Sequoia 與 Sutter Hill 背書；GPU 的本質是物理模擬引擎，Hinton 說深度學習是「反向的電腦圖學」；每一代 GPU 投入約一萬人年；要放下痛苦、記住教訓；「你不會因為 AI 失業，而是會被會用 AI 的人取代」；以及印度與莫迪、量子運算。
+- 段落：場合與技術論述、創業與前東家幫他說話、韌性與領導、印度、量子與工作
+
+### SIGGRAPH 2023 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Z2VBKerS63A.html
+- 日期／來源：2023 · NVIDIA
+- 原標題：NVIDIA Keynote at SIGGRAPH 2023
+- 原影片：https://www.youtube.com/watch?v=Z2VBKerS63A
+- 摘要：SIGGRAPH 2023（洛杉磯）主題演講。他回顧五年前在 SIGGRAPH 2018 推出 RTX 是一次「押上整家公司」的決定，如今 RTX 已能全路徑追蹤；接著宣布生成式 AI 時代來臨，推出搭配 HBM3e 的新版 GH200 Grace Hopper，並用同預算、同工作量兩種比較說明加速運算的成本優勢；再推出 AI Workbench、與 Hugging Face 合作的 DGX Cloud 訓練服務、RTX Ada 工作站；後半是 OpenUSD：Omniverse 全面以 USD 為核心，與 Pixar 等成立 AOUSD 聯盟。全場重複了好幾次「買越多，省越多」。字幕段落有缺漏，數字取保守說法。
+- 段落：五年前押上整家公司、生成式時代與經濟性比較、讓人人可用的工具鏈、開放格式與資料往中心聚集
+
+### No Priors 第 13 集：黃仁勳談加速運算三十年、CUDA 的取捨與「無知是創業者的超能力」
+
+- 頁面：https://jensen.leoskiex.com/video-ZFtW3g1dbUU.html
+- 日期／來源：2023 · No Priors: AI, Machine Learning, Tech, & Startups
+- 原標題：No Priors Ep. 13 | With Jensen Huang, Founder & CEO of NVIDIA
+- 原影片：https://www.youtube.com/watch?v=ZFtW3g1dbUU
+- 摘要：2023 年 AI 創投播客 No Priors（主持人 Sarah Guo、Elad Gil）的專訪，約 52 分鐘。黃仁勳從大學畢業進 LSI Logic、AMD 講起，說當年矽谷 99% 的價值押在通用運算、只有 1% 在加速器；NVIDIA 的難題是既要比 CPU 快、又不能太通用，否則「怎麼用 CPU 加速 CPU」，而 CUDA 堅持架構相容才吸引得到開發者。他談 Hinton、吳恩達、LeCun 幾乎同時找上 NVIDIA，Transformer 讓序列資料能大規模平行學習，NVIDIA 只在對自己重要的領域做基礎模型；也談公司「只有一套指令集」的紀律、FP8、機器人約五年內會很驚人，以及給創業者的建議：無知是超能力，趁還沒失去它趕快做。
+- 段落：場合與大學徵才、兩家投緣、鋼索與深度學習怎麼找上門、會否自建模型、上市下的長期押、組織、不可能應用、無知當超能
+
+### 完整訪談：當年押注 AI，如今終於回收
+
+- 頁面：https://jensen.leoskiex.com/video-_-wjA4XlBl4.html
+- 日期／來源：2023 · CNBC
+- 原標題：Nvidia CEO Jensen Huang On How His Big Bet On A.I. Is Finally Paying Off - Full Interview
+- 原影片：https://www.youtube.com/watch?v=_-wjA4XlBl4
+- 摘要：2023 年 CNBC 對黃仁勳的完整訪談，字幕非常碎。他從加速運算的定義講起，回顧三十年前先把家安在繪圖與電玩，再談到 OpenAI 與 ChatGPT 讓這場押注被看見；後段被問到資料中心成本、出口管制，結尾說他還想把執行長再做很久。數字與年份請以正式材料為準。
+- 段落：字幕很碎的完整訪談、加速運算的定義與起步、這場押注終於被看見、還想把執行長再做很久
+
+### Strange Loop：領導打造全世界最快 AI 的團隊
+
+- 頁面：https://jensen.leoskiex.com/video-h5xY_kRKHxE.html
+- 日期／來源：2023 · Sana
+- 原標題：Leading the teams behind the world’s fastest AI | Jensen Huang | Strange Loop
+- 原影片：https://www.youtube.com/watch?v=h5xY_kRKHxE
+- 摘要：2023 年與 Sana 的 Joel 談如何領導團隊。他說自己不開一對一面談、不看進度報告，公司盡量扁平、沒有事業部；策略不是詞句而是行動，也沒有一年或五年計畫。領導人的任務是讓人去做一生的工作，不要把才華浪費在已經商品化的事情上。字幕很碎，轉述從寬。
+- 段落：場合與如何保持對技術同步、不做一對一面談、沒有一套風格、不做進度報告、策略是行動、任務是讓人去做一生的工作
+
+### COMPUTEX 2023 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-i-wpzS9ZsCs.html
+- 日期／來源：2023 · NVIDIA
+- 原標題：NVIDIA Keynote at COMPUTEX 2023
+- 原影片：https://www.youtube.com/watch?v=i-wpzS9ZsCs
+- 摘要：COMPUTEX 2023 主題演講，是他將近四年來第一場實體演講。他用 ACE 遊戲 NPC 與 DLSS 說明「電腦寫軟體」。他算給大家看：同樣花一千萬美元，CPU 伺服器約一千台，GPU 伺服器只要 48 台，耗電少很多，效能約高 44 倍。他喊出「買越多、省越多」，也說「數位落差已經消弭，人人都是程式設計師」。其他發表有全面量產的 Grace Hopper、256 顆串成一體的 DGX GH200，以及用 Omniverse 打造的數位工廠與自主移動機器人平台。
+- 段落：開場與圖學、運算平台的轉變、生成式與人人能寫程式、工廠先是數位的
+
+### ITF World 2023 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-wrdqsMqmAig.html
+- 日期／來源：2023 · NVIDIA
+- 原標題：ITF World 2023 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=wrdqsMqmAig
+- 摘要：2023 年 imec ITF World 主題演講。他向半導體生態系致敬，並說產業正同時經歷加速運算與生成式 AI 兩場平台轉移。計算微影已被加速約五十倍，可用幾百台 DGX 取代數萬台 CPU 伺服器；生成式 AI 則讓八十億人都有機會使用從前只屬於少數程式設計師的知識工具。
+- 段落：場合與兩場平台轉移、第一次接觸與加速晶片製造、生成式與下一波具身、期待也能推進晶片製造的未來
+
+### NVIDIA CEO 黃仁勳（訪談）
+
+- 頁面：https://jensen.leoskiex.com/video-y6NfxiemvHg.html
+- 日期／來源：2023 · Acquired
+- 原標題：NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=y6NfxiemvHg
+- 摘要：2023 年 Acquired 播客長訪（NVIDIA 創立 30 週年）。從 1997 年 RIVA 128 只剩幾個月現金、只能全靠模擬並一次投片成功講起，延伸出「把未來的風險提前到今天」的經營原則；接著談 AlexNet 後押注深度學習、17 年前就想進資料中心、收購 Mellanox、「零十億美元市場」、組織就是打造產品的機器。最後他說，如果 30 歲重來一次，他不會再創業，因為打造 NVIDIA 比預期難上一百萬倍；企業家的超能力是不知道有多難，只問自己「能有多難？」
+- 段落：只剩現金時一次投片成功、看見之後把籌碼押上去、讓公司站在樹下、較私人的後段
+
+### NVIDIA 2023 會計年度第四季財報電話會議：DGX Cloud 與生成式 AI 的轉折點
+
+- 頁面：https://jensen.leoskiex.com/video-zLjjdlOAJQQ.html
+- 日期／來源：2023 · WallStreetReporter 1843
+- 原標題：NVIDIA(NASDAQ: NVDA) CEO Jensen Huang "Accelerating Adoption of Generative AI" Q4 2023 Earnings Call
+- 原影片：https://www.youtube.com/watch?v=zLjjdlOAJQQ
+- 摘要：NVIDIA 2023 會計年度第四季（2023 年 2 月公布）財報電話會議的錄音，約 56 分鐘。開場是黃仁勳宣布 NVIDIA AI 雲端服務與 DGX Cloud：把 NVIDIA 的 AI 超級電腦架在 Oracle、Azure、Google 等雲端裡，客戶可以從硬體、加速軟體或預訓練模型（NeMo、BioNeMo）任何一層進來。接著 CFO 報各事業部數字與展望；問答時黃仁勳說 ChatGPT 讓全世界意識到人類語言就是一種程式語言，NVIDIA 十年內已把大型語言模型訓練加速一百萬倍，接下來還要再快一百萬倍，所以 NVIDIA 不只是晶片公司。
+- 段落：到了轉折點、宣布雲端服務、財務長報數字與軟體營收、少數才用得起嗎、是否像轉折點、系統級銷售與未來硬體支出
+
+### NVIDIA Q3 FY2023 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2022-11-16.html
+- 日期／來源：2022-11-16 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2022/11/16/nvidia-nvda-q3-2023-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 現在是生成式 AI 時代的開端。
+  - Grace 的話，我想我之前說過第一季會有量產樣品，我們仍按進度。
+  - 我記得當時他們一季大約幾億美元，約 4 億。現在我們一季就快做到他們以前一年的量。
+
+### GTC 2022 秋季主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-PWcNlRI00jo.html
+- 日期／來源：2022-09 · NVIDIA
+- 原標題：GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=PWcNlRI00jo
+- 摘要：GTC 2022 秋季主題演講，2022 年 9 月線上舉行。內容依 RTX、Omniverse、自駕與機器人、NVIDIA AI 四條主線展開。遊戲方面發表 Ada Lovelace 架構與 DLSS 3：AI 直接生成整張新影格，遊戲效能最高約 4 倍，RTX 4090 售價 1,599 美元、4080 起價 899 美元，另有 Portal RTX 與 RTX Remix。其他發表包括 Omniverse Cloud、取代 Atlan 的 Thor（2,000 TFLOPS）、Jetson Orin Nano、Isaac 上雲、NeMo 與 BioNeMo 大型語言模型服務，以及 L40 OVX 與 Grace Hopper 系統。
+- 段落：遊戲與新一代繪圖、協作平台與三維網路、自駕與機器人改款、加速AI與函式庫
+
+### NVIDIA Q2 FY2023 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2022-08-24.html
+- 日期／來源：2022-08-24 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2022/08/24/nvidia-nvda-q2-2023-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們的終端銷售從年初的高點回落，但仍非常穩固。事實上，終端銷售比疫情前增加了 70%。
+  - 我們的策略是減少出貨給通路，這一季或下一季減少出貨，讓通路庫存修正。顯然我們已離開高點，總體情勢急轉直下。
+  - 我們已減少出貨讓通路庫存修正，也和夥伴推出方案調整通路產品的價格定位，為下一代做準備。
+
+### NVIDIA Q1 FY2023 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2022-05-26.html
+- 日期／來源：2022-05-26 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2022/05/26/nvidia-nvda-q1-2023-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 扣除中國封城和俄羅斯的情況，遊戲產業的基本動態非常穩固。
+  - 所以看下半年，很難精確預測疫情和俄羅斯戰爭何時會過去。但無論如何，遊戲產業的主導動態很好。
+  - 這些其實是 AI 工廠，處理資料、精煉資料，把資料變成智慧。
+
+### NVIDIA Q4 FY2022 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2022-02-17.html
+- 日期／來源：2022-02-17 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2022/02/17/nvidia-nvda-q4-2022-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們與這兩家車廠共享的軟體營收機會會隨搭載 NVIDIA 的車隊規模擴大，兩家合計十年內可超過 1,000 萬輛。
+  - 上週我們終止了收購 Arm 的努力。
+  - 我們理解監管機關的疑慮。一年多來，我們和軟銀、Arm 密切合作，說明我們對 Arm 的願景，讓監管機關放心 NVIDIA 會是 Arm 生態系稱職的管理者。我們盡了全力，但逆風太強，我們無法給監管機關核准所需的安心。
+
+### GTC 2022 春季主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-39ubNuxnrK8.html
+- 日期／來源：2022 · NVIDIA
+- 原標題：GTC 2022 Spring Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=39ubNuxnrK8
+- 摘要：GTC 2022 春季主題演講，2022 年 3 月線上舉行，主軸是「資料中心正在變成 AI 工廠」。主角是 Hopper H100：新增 FP8 格式，AI 算力約是 A100 的六倍，大規模訓練約快九倍，也是第一顆支援機密運算的 GPU。他也發表 DGX H100、NVLink Switch、Grace CPU Superchip 與 Grace Hopper，並開放 NVLink 與 SerDes 給客製晶片使用。其他內容有 FourCastNet 天氣模型、Earth-2、Omniverse 與 OVX、Spectrum-4 交換器、DRIVE Map、Isaac for AMR，以及他的 Omniverse 虛擬分身 Toy Jensen。
+- 段落：開場與運算加速、新加速卡與處理器組合、協作平台與數位孿生、機器人與自駕
+
+### NVIDIA Q3 FY2021 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2021-11-18.html
+- 日期／來源：2021-11-18 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2021/11/18/nvidia-corporation-nvda-q3-2021-earnings-call-tran/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 所以這（Omniverse）會是我們見過最大的繪圖商機之一。
+  - 這一億輛車都能有類似 Omniverse Avatar 的功能，每輛車每年可能是 1,000 美元。
+  - 晶片是推動者，但晶片不創造市場，軟體才創造市場。
+
+### NVIDIA Q2 FY2022 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2021-08-18.html
+- 日期／來源：2021-08-18 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2021/08/18/nvidia-corporation-nvda-q2-2022-earnings-call-tran/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 這可能代表數十億美元的商機。
+  - 我們的挑戰是需求遠大於供應。
+  - 我們有足夠的供應達成下半年的成長目標，也預期明年能達成公司的成長計畫。
+
+### NVIDIA Q1 FY2022 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2021-05-27.html
+- 日期／來源：2021-05-27 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2021/05/27/nvidia-corp-nvda-q1-2022-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們現在看到非常強勁、而且越來越強的需求，為資料中心未來多年的成長打好基礎。
+  - 我們預期明年 BlueField 會有明顯、甚至顯著的營收貢獻。
+  - 你看得出來我對這個很興奮，我投入了很多心力。
+
+### GTC 2021：Omniverse、NVIDIA DRIVE 與更多
+
+- 頁面：https://jensen.leoskiex.com/video-NvC97c7sXKA.html
+- 日期／來源：2021-04-12 · TWiT News
+- 原標題：NVIDIA GTC21 Keynote - CEO Jensen Huang on NVIDIA Omniverse, NVIDIA DRIVE, & More
+- 原影片：https://www.youtube.com/watch?v=NvC97c7sXKA
+- 摘要：TWiT News 第 368 集特別節目，2021 年 4 月 12 日錄製。Leo Laporte 與汽車科技分析師 Sam Abuelsamid 一邊播 GTC 2021 春季主題演講，一邊即時評論，內容與 NVIDIA 官方上傳的同一場演講相同。看點在旁觀者的解讀：當時 NVIDIA 正在等待 Arm 併購案的監管核准，主持人認為 Grace CPU 和 Arm 夥伴關係是在 Intel 衰退之際搶占資料中心，並猜想 NVIDIA 會不會做 Arm 架構的 Windows 筆電晶片；也稱讚 NVIDIA 在自駕等「綠地市場」押對了方向。結尾提到演講開始後 NVIDIA 股價明顯上漲。
+- 段落：邊播邊評的特別節目、主持人補充協作平台背景、他們討論處理器架構與併購、自駕評論與節目總結
+
+### NVIDIA Q4 FY2021 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2021-02-25.html
+- 日期／來源：2021-02-25 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2021/02/25/nvidia-corp-nvda-q4-2021-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - A100 的採用才剛開始。隨著雲端和各產業採用 AI，我們接下來還會看到好幾年的持續成長。
+  - 就公司整體而言，我們受供應限制，需求大於供應。
+  - 不過資料中心方面，只要客戶跟我們密切合作、雙方規劃做好，資料中心不應該有供應問題。
+
+### GTC 2021 十一月主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Eva9Cc0SWzA.html
+- 日期／來源：2021 · askNK
+- 原標題：2021 Keynote with NVIDIA CEO - Jensen Huang [GTC November ]
+- 原影片：https://www.youtube.com/watch?v=Eva9Cc0SWzA
+- 摘要：GTC 2021 年 11 月主題演講的非官方轉載版（askNK 頻道，約 64 分鐘，從演講中段的蛋白質結構段落開始，前段沒有收錄）。主軸是「百萬倍加速」：AlphaFold 之後生物學革命的黎明、物理資訊機器學習預測颶風比模擬快 10 萬倍；Omniverse 數位分身（BMW 工廠、Ericsson 5G 天線城市）；NeMo Megatron 與 5,300 億參數的 MT-NLG；Triton 推論伺服器與「買越多，省越多」；Maxine 虛擬機器人與點餐 Avatar 示範；Isaac Sim Replicator 為機器人產生合成資料；Hyperion 8 自駕平台；最後宣布要打造地球數位分身超級電腦 Earth-2。
+- 段落：從中段開始的轉載、生物學黎明、篇幅最大的協作平台段落、語言模型與虛擬機器人、合成資料、自駕與百萬倍加速
+
+### NVIDIA 2021 第一季財報電話
+
+- 頁面：https://jensen.leoskiex.com/video-QL4aZ3VbJ90.html
+- 日期／來源：2021 · Daily Earnings Calls
+- 原標題：NVIDIA Corp NVDA CEO Jensen Huang on Q1 2021 Results
+- 原影片：https://www.youtube.com/watch?v=QL4aZ3VbJ90
+- 摘要：NVIDIA 2021 會計年度第一季財報電話會議，2020 年 5 月 21 日召開，正值疫情初期與 Mellanox 併購剛完成。財務長 Colette Kress 報告營收約 30.8 億美元、年增 39%，資料中心首次單季突破 10 億美元，達約 11.4 億、年增 80%；第二季營收指引約 36.5 億美元，Mellanox 約占百分之十幾。黃仁勳在問答中說 A100 是史上最大的世代躍進、「是我們最好的一次產品導入」，加速運算已過臨界點，資料中心正在變成新的運算單位；他也談 Mellanox 與 Cumulus 的整合，以及疫情對雲端、AI 與遊戲的長期影響。
+- 段落：場合與財務長報告、新加速卡的爬坡、三股成長動力、併購來的網路事業
+
+### GTC 2021 春季主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-eAn_oiZwUXA.html
+- 日期／來源：2021 · NVIDIA
+- 原標題：GTC Spring 2021 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=eAn_oiZwUXA
+- 摘要：GTC 2021 春季主題演講（2021 年 4 月，疫情期間線上舉行），分成 Omniverse、DGX 與資料中心、AI 應用、自駕與機器人四個堆疊。這場宣布了 NVIDIA 第一顆資料中心 CPU Grace，以及採用 Grace 的瑞士 Alps 超級電腦。路線圖改為 CPU、GPU、DPU 三種晶片，各自兩年一代、中間穿插改版，「每年都有新產品」。其他發表包括 BlueField-3、cuQuantum、Megatron、Jarvis 對話式 AI、Morpheus 資安平台，以及單晶片 1,000 TOPS 的 DRIVE Atlan。他提出「資料中心是新的運算單位」。
+- 段落：場合與協作平台、資料中心與第一顆中央處理器、企業與邊緣、自駕與機器人
+
+### Teratec 主題演講：工業 HPC 革命
+
+- 頁面：https://jensen.leoskiex.com/video-kirkvFf5ytI.html
+- 日期／來源：2021 · NVIDIA
+- 原標題：NVIDIA CEO Jensen Huang’s Teratec Keynote: The Industrial HPC Revolution
+- 原影片：https://www.youtube.com/watch?v=kirkvFf5ytI
+- 摘要：2021 年 Teratec 主題演講。他說科學用 HPC 測試理論的極限，工業要用它測試產品的極限，但從前模擬的尺度只是「最高的梯子」，上不了月球。CUDA 與深度學習讓模擬規模在十五年裡放大約一千萬倍，工業 HPC 的時刻已經到了。法語機構與產品名請以原片為準。
+- 段落：場合與自己產業：矽前模擬、模擬改寫電商與兩項突破、工業用例多樣性與開放授權、量子與收束回到主題
+
+### NVIDIA Q2 FY2021 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2020-08-20.html
+- 日期／來源：2020-08-20 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2020/08/20/nvidia-nvda-q2-2021-earnings-call-transcript/
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 首先，我們沒有看到提前拉貨，我們正處於 Ampere 全新產品週期的開端，資料中心成長絕大部分來自這裡。
+  - 我認為這種數位娛樂方式因疫情而加速，但我不認為會倒退回去。
+  - 所以我認為我描述的這些動態是永久的，只是因為我們正在經歷的一切而被提前到現在。
+
+### NVIDIA Q1 FY2021 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2020-05-22.html
+- 日期／來源：2020-05-22 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2020/05/22/nvidia-corp-nvda-q1-2021-earnings-call-transcript.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們把加薪提前六個月，讓員工手上有更多錢；NVIDIA 和員工至今已捐出超過 1,000 萬美元給需要的人。
+  - 往後，新的運算單位是整座資料中心。
+  - 首先退一步看，加速運算在資料中心已經是常識了。我們剛推出 Volta 時還不是這樣。
+
+### NVIDIA Q4 FY2020 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2020-02-14.html
+- 日期／來源：2020-02-14 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2020/02/14/nvidia-corp-nvda-q4-2020-earnings-call-transcript.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我認為我們供應狀況相當不錯。我們肯定不會有充裕的供應，產業確實很緊。
+  - 但我們所有人都得把預測做得更好，我們正和客戶及晶圓代工夥伴台積電緊密合作。
+  - 我相信有一天網路上的每一個查詢都會被加速。
+
+### NVIDIA 2020 第四季財報電話
+
+- 頁面：https://jensen.leoskiex.com/video-5Nv_pZBFF8w.html
+- 日期／來源：2020 · Daily Earnings Calls
+- 原標題：NVIDIA Corporation NVDA CEO Jensen Huang on Q4 2020 Results
+- 原影片：https://www.youtube.com/watch?v=5Nv_pZBFF8w
+- 摘要：NVIDIA 2020 會計年度第四季財報電話會議（2020 年 2 月，季度結束於 2020 年 1 月）。季營收 31.1 億美元、年增 41%，資料中心創新高 9.68 億美元、季增 33%；CFO Colette Kress 因新冠疫情把下一季展望下修 1 億美元，Mellanox 收購仍待中國核准。黃仁勳在問答中說：推論是極其複雜的軟體問題；Transformer 讓 AI 突破暴增；「網路上每一次查詢終有一天都會被加速」；光線追蹤是下一代圖學最重要的功能；GeForce NOW 長期可能多觸及十億玩家；每家車廠都得變成軟體定義的科技公司；NVIDIA 從誕生那天起就是加速運算公司。
+- 段落：場合與財務長報告、資料中心動能與長期能見度、遊戲與雲端遊戲、投資在晶片之上的軟體
+
+### 談完成 70 億美元收購 Mellanox
+
+- 頁面：https://jensen.leoskiex.com/video-83IkC9SAAGM.html
+- 日期／來源：2020 · CNBC Television
+- 原標題：Nvidia CEO talks closing on $7 billion Mellanox deal
+- 原影片：https://www.youtube.com/watch?v=83IkC9SAAGM
+- 摘要：這是一支十分三十六秒的財經電視棚內問答（二〇二〇年），主題是那筆七十億美元、買那家網路晶片公司的交易剛剛完成。本片最大的方法論難點是：字幕完全沒有任何換人標記，所有歸屬只能靠第一人稱與第二人稱的形勢線索逐句判定，因此本檔的歸屬一律採嚴格歸屬法，判定不了者在各段標存疑並進待查清單。
+- 段落：交易過關與資料中心拼圖、用運算協助抗疫、加薪與自駕不會放慢、科學被重視與節目收尾
+
+### COMPUTEX 線上對談：AI 創新讓人類向前
+
+- 頁面：https://jensen.leoskiex.com/video-WTOjavnBhss.html
+- 日期／來源：2020 · NVIDIA Taiwan
+- 原標題：NVIDIA FOUNDER AND CEO JENSEN HUANG'S #COMPUTEXOnlineTalks 'AI INNOVATION MOVES HUMANITY FORWARD'
+- 原影片：https://www.youtube.com/watch?v=WTOjavnBhss
+- 摘要：NVIDIA Taiwan 上傳的 COMPUTEX 線上對談（2020 年）。前十分鐘是專為台灣錄的開場：他感謝外貿協會主辦數位版 COMPUTEX，逐一點名台積電、矽品、緯創、台達、鴻海、廣達、華碩、微星、技嘉等夥伴，說要一起創造藍海成長，「台灣是個奇蹟」。之後大致是 2020 年 GTC「廚房主題演講」的內容：RTX 與 DLSS 2.0、Omniverse、Spark 3.0 加速、Merlin 推薦系統、Jarvis 對話式 AI、Ampere A100 與 MIG、DGX A100 與 SuperPOD、EGX 邊緣 AI、與 BMW 合作的 Isaac 工廠，以及 Ampere 進入 DRIVE。
+- 段落：專為台灣錄的開場與點名夥伴、圖學與學習補像素、四大支柱與新加速卡、邊緣與自主機器
+
+### NVIDIA Q3 FY2019 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2019-11-14.html
+- 日期／來源：2019-11-14 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2019/11/14/nvidia-corp-nvda-q3-2019-earnings-call-transcript.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我會說智慧邊緣很可能會是全世界最大的 AI 產業。
+  - 幾乎每個主要遊戲開發商都加入了光追，連下一代遊戲主機都得跟著把光追放進去。
+  - 我的感覺是，這（遊戲筆電）很可能會成為最大的新興遊戲平台。
+
+### 「2018 年我們趕上一場完美風暴」
+
+- 頁面：https://jensen.leoskiex.com/video-ZkjP4sdmWOs.html
+- 日期／來源：2019-11 · CNBC Television
+- 原標題：Nvidia CEO: Our business has benefited from a 'perfect storm' in 2018
+- 原影片：https://www.youtube.com/watch?v=ZkjP4sdmWOs
+- 摘要：這是一支八分五十七秒的雙人棚內問答訪談（二〇一八年，從丹佛現場直播），主持人提問、他作答。字幕完全沒有換人標記，所有說話者判定只能靠內容形勢；字幕品質又極差、大量聽錯，所以本檔的歸屬是逐句按第一人稱與第二人稱線索做出的，凡靠猜才讀得通的地方一律標為存疑。
+- 段落：讓不可能成為可能與革命的起點、光追、股市之問與承認低谷、落地雲與邊緣、合併與兩國之問、主持人收尾、幾乎沒有他的話
+
+### NVIDIA Q2 FY2020 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2019-08-16.html
+- 日期／來源：2019-08-16 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2019/08/16/nvidia-corp-nvda-q2-2020-earnings-call-transcript.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 現在相當清楚，遊戲的未來會包含光追。
+  - 除了少數幾家超大規模業者，我們在資料中心看到全面成長。
+  - 撇開幾個無法控制的情況、以及少數大客戶例外，資料中心業務的整體趨勢是往右上，成長得很好。
+
+### NVIDIA Q1 FY2020 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2019-05-20.html
+- 日期／來源：2019-05-20 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2019/05/20/nvidia-corp-nvda-q1-2020-earnings-call-transcript.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 中國看起來沒問題。我認為中國已經穩定下來。中國遊戲市場非常活躍，而且持續活躍。
+  - 我們 RTX 的策略是帶頭把世界推向光追。現在可以相當有把握地說，我們的領先已經變成一場運動，讓光追成為下一代遊戲的標準。
+  - 超大規模雲端業者正在消化手上的產能。現在相當清楚，去年下半年他們買進了稍微過多的產能。
+
+### NVIDIA Q4 FY2019 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2019-02-15.html
+- 日期／來源：2019-02-15 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2019/02/15/nvidia-nvda-q4-2019-earnings-conference-call-trans.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 所以條件並不理想。我們沒辦法用 2060 進入主流市場，原因我想大家現在都明白了。所以這個問題並不理想。
+  - 確實大家都希望第一天就有更多支援 RTX 的遊戲，但光追加 AI 影像處理是很新的技術，只能隨新遊戲推出。
+  - 這次放緩很全面，每個產業、每個地區都看到。企業客戶和雲端業者都出現了我們很久沒遇過的謹慎。
+
+### 2019 WMIF：與黃仁勳一對一圍爐對談
+
+- 頁面：https://jensen.leoskiex.com/video-0W_OaPa8v7Y.html
+- 日期／來源：2019 · World Medical Innovation Forum
+- 原標題：2019 WMIF | 1:1 Fireside Chat: Jensen Huang, CEO, NVIDIA
+- 原影片：https://www.youtube.com/watch?v=0W_OaPa8v7Y
+- 摘要：2019 年世界醫學創新論壇（WMIF）上，黃仁勳的一對一爐邊談話。他從當年深度學習的圖靈獎講起，說由資料驅動、讓軟體自己寫軟體的這件事不是潮流；並把醫療影像、藥物探索與自駕車對照，強調醫療資料幾乎不能移動，智能必須放在邊緣，而且要用「冗餘與多樣性」來做判斷，醫療儀器也必須可程式化。
+- 段落：醫學論壇開場與圖靈獎、這不是一陣潮流、智能必須放在邊緣、系統要能被軟體定義
+
+### CES 2019 記者會
+
+- 頁面：https://jensen.leoskiex.com/video-JyMdhW9qPE4.html
+- 日期／來源：2019 · NVIDIA
+- 原標題：NVIDIA Press Event at CES 2019 with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=JyMdhW9qPE4
+- 摘要：CES 2019 記者會。他一開場就說今年「完全只講遊戲」，主題是 RTX：以混合渲染結合點陣化、即時光線追蹤與深度學習的 DLSS。他從光照烘焙與螢幕空間反射的限制，解釋過去十五年遊戲為何「看起來還像卡通」，再用 Battlefield V、Anthem、Justice、Atomic Heart 示範。主要發表是售價 349 美元的 RTX 2060、約 40 款 RTX 筆電，以及 G-SYNC Compatible 認證：測了約 400 台 Adaptive Sync 螢幕，只有 12 台通過。其他還有與 OBS 合作的串流編碼、Max-Q 輕薄電競筆電，以及「遊戲是一種藝術」的 Ansel 截圖功能。
+- 段落：今年只講遊戲與為何仍像卡通、用學習補足高解析度、新卡發表、螢幕認證與筆電
+
+### CES 2019 記者會專訪
+
+- 頁面：https://jensen.leoskiex.com/video-V6xDGnWHcqE.html
+- 日期／來源：2019 · VentureBeat
+- 原標題：Nvidia CEO Jensen Huang unplugged at CES 2019.
+- 原影片：https://www.youtube.com/watch?v=V6xDGnWHcqE
+- 摘要：這是一支八分鐘的現場展示剪接：從講到一半開始，他直接推銷一款新顯示卡，接著講兩項發表（捆綁遊戲與一大批筆電），再講那個輕薄系列、專業創作能力與直播整合，最後突然轉成與日本現場人士的互動寒暄。
+- 段落：從中段推銷新卡與捆綁遊戲、運算量大增與取樣、下一代開始、創紀錄數目的筆電與輕薄系列、工作站能力、直播與現場寒暄
+
+### GTC 2019 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Z2XlNfCtxwI.html
+- 日期／來源：2019 · NVIDIA
+- 原標題：GTC 2019 Keynote with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=Z2XlNfCtxwI
+- 摘要：2019 年 GTC 主題演講，他說分成「三個好玩的章節」。圖學章節有 Quake II 即時光線追蹤和 Omniverse 協作平台。資料科學章節推出 RAPIDS 與資料科學工作站和伺服器，他說「資料科學是新的 HPC」，並請來剛宣布要收購的 Mellanox 的執行長。機器人與自駕章節有 99 美元的 Jetson Nano、安全力場和模擬平台，最後宣布 Toyota 從端到端和 NVIDIA 合作。
+- 段落：生態系成長、圖學與即時虛擬實境、資料科學是新的高效運算、機器人與自駕
+
+### NVIDIA Q3 FY2019 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2018-11-16.html
+- 日期／來源：2018-11-16 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2018/11/16/nvidia-corporation-nvda-q3-2019-earnings-conferenc.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 我們知道摩爾定律已經結束了。
+  - 加密泡沫退燒後，我們帶著過多的通路庫存進入第三季。我們預期市場價格會下跌，但跌得比預期慢。
+  - 老實說，這花的時間比我們預期的久。
+
+### GTC 中國：主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-Tom07EPbzrE.html
+- 日期／來源：2018-11 · NVIDIA
+- 原標題：GTC China: NVIDIA CEO Jensen Huang Keynote Address
+- 原影片：https://www.youtube.com/watch?v=Tom07EPbzrE
+- 摘要：在蘇州舉行的 GTC China 主題演講，分三章。第一章用 Turing、即時光線追蹤和 DLSS 重新發明電腦圖學，RTX 2070 以 499 美元超越 699 美元的 1080 Ti。第二章他說摩爾定律已終結、AI 將改變運算本身，介紹 HGX-2、上市三十天就成為史上採用最快的伺服器 GPU T4，以及 RAPIDS。第三章是自主機器，有京東的配送車、DRIVE 與百度等中國夥伴。從 T4 與 RAPIDS 的時間點看，這場應是 2018 年的演講。
+- 段落：場合與新架構重新發明圖學、摩爾定律盡頭與兩種架構、為機器學習加速的函式庫、自主機器與自駕示範
+
+### NVIDIA Q1 FY2019 earnings call
+
+- 頁面：https://jensen.leoskiex.com/video-ec-2018-05-16.html
+- 日期／來源：2018-05-16 · 財報會逐字稿
+- 逐字稿來源：https://www.fool.com/earnings/call-transcripts/2018/05/16/nvidia-corporation-nvda-q1-2019-earnings-conferenc.aspx
+- 抽出的發言（中譯 AI 初稿，前 3 句）：
+  - 加密貨幣礦工本季買走大量我們的 GPU，推高了價格。我想很多玩家因此買不到新的 GeForce。
+  - 我的感覺是整體遊戲市場非常健康。
+  - Google 發表了 TPU 3，但它仍然落後我們的 Tensor Core GPU。
+
+### 問答場（第二部）
+
+- 頁面：https://jensen.leoskiex.com/video-2O3PXoPMDRc.html
+- 日期／來源：2018 · VentureBeat
+- 原標題：Nvidia CEO Jensen Huang Q&A part two
+- 原影片：https://www.youtube.com/watch?v=2O3PXoPMDRc
+- 摘要：2018 年歲末的問答第二部，字幕相當雜亂。他認為 Intel 與 AMD 合推輕薄筆電晶片，是在回應 NVIDIA 的 Max-Q，但遊戲電腦最要緊的是能長期更新的軟體堆疊。談到自駕車時，他估計第一輛車出貨時會帶上約五萬人年的軟體，因此產業能長期支撐的架構數目會變少；CUDA 的穩定，是他給這個變化的答案。
+- 段落：場合與合推輕薄筆電晶片、自駕軟體堆疊與旁的超算、安全漏洞與框架增生、新年快樂、這年會看到很棒的
+
+### 2018 世界醫療創新論壇：黃仁勳談「會寫軟體的軟體」、自駕車教會 NVIDIA 的事與醫療 AI
+
+- 頁面：https://jensen.leoskiex.com/video-C5a-ByPsoyg.html
+- 日期／來源：2018 · World Medical Innovation Forum
+- 原標題：2018 WMIF | 1:1 Fireside Chat: Jensen Huang, CEO, NVIDIA
+- 原影片：https://www.youtube.com/watch?v=C5a-ByPsoyg
+- 摘要：2018 年由 Partners HealthCare 在波士頓主辦的世界醫療創新論壇（WMIF），黃仁勳與 Partners 資料科學長、麻省總醫院放射科副主任 Keith Dreyer 的一對一對談，約 37 分鐘（前約 5 分鐘是主辦方介紹）。他把 AI 定義為「會自己寫軟體的軟體」，說未來大家不用寫程式、而是當「電腦的老師」；用大腦想像紅色法拉利比喻 GPU；說 NVIDIA 先挑自駕車練 AI，結果動用 3,000 人、每年投資 10 億美元，最大的體悟是「公司的原始碼就是資料」；並勸醫療界把任何「資料進、洞見出」的方框拆小交給 AI。
+- 段落：場合與會寫軟體的軟體、公司怎麼轉型、車作為前例、體悟在資料、醫療界該怎麼準備、風險與最好的方式是民主化
+
+### SIGGRAPH 2018 主題演講：發表 Turing 與 Quadro RTX，「世界第一顆光線追蹤 GPU」
+
+- 頁面：https://jensen.leoskiex.com/video-MH3mG4IqZkk.html
+- 日期／來源：2018 · NVIDIA
+- 原標題：SIGGRAPH 2018: NVIDIA Keynote
+- 原影片：https://www.youtube.com/watch?v=MH3mG4IqZkk
+- 摘要：2018 年 8 月溫哥華 SIGGRAPH 的 NVIDIA 主題演講，約 48 分鐘，黃仁勳發表 Turing 架構與 Quadro RTX 系列。他從 Pixar RenderMan 三十週年與 Turner Whitted 1979 年的遞迴光線追蹤論文講起，說即時光線追蹤是電腦圖學最根本的障礙；Turing 結合 SM、新的 RT 核心（每秒 10 Giga Rays）與 Tensor 核心，用 AI 補足未追到的像素（DLAA），把渲染加速到 Pascal 的六倍，讓原本預估五到十年後才能在單卡做到的即時光追提前實現。後段示範 Cornell box、Porsche 70 週年即時渲染、建築視覺化，並推出取代 CPU 算圖農場的 RTX Server，價格從 2,300 到 10,000 美元，名句「買越多、省越多」就出自這場。
+- 段落：場合與電影算繪史、光的模擬與第一顆光追卡、盒子示範一步步加真實感、專業市場與建築視覺化
+
+### 從做電玩到 AI 億萬富翁
+
+- 頁面：https://jensen.leoskiex.com/video-RKjxg-gsoZ8.html
+- 日期／來源：2018 · Fortune Magazine
+- 原標題：Nvidia CEO Jensen Huang Interview: From Making Video Games to AI Billionaire
+- 原影片：https://www.youtube.com/watch?v=RKjxg-gsoZ8
+- 摘要：2018 年《財富》雜誌的一場現場專訪，正值英特爾安全漏洞鬧得沸沸揚揚。黃仁勳回顧 Sequoia 的唐·瓦倫丁警告、把三維圖形消費化的起點，並把深度學習說成終於解開了感知。對完全無人駕駛「幻想車」他給了五到十年；同時說區塊鏈會留下來，也坦言若 1993 年只是為了做酷遊戲，走不完這條路。
+- 段落：場合與不肯代說明安全缺陷、兩分鐘公司史、理解實境是表親、為什麼進自駕與時程、會留下來與何時發現在改變世界
+
+### 問答場（第一部）
+
+- 頁面：https://jensen.leoskiex.com/video-d90VLcCLP7k.html
+- 日期／來源：2018 · VentureBeat
+- 原標題：Nvidia CEO Jensen Huang Q&A part 1
+- 原影片：https://www.youtube.com/watch?v=d90VLcCLP7k
+- 摘要：2018 年消費電子展上的記者問答第一部。黃仁勳先補上主題演講沒講完的遊戲消息——Max-Q 筆電、大尺寸遊戲螢幕與 GeForce Now——再介紹當時號稱史上最複雜的車用系統單晶片 Xavier，以及用模擬來驗證自駕車安全。同一場的下集見站內 《Nvidia CEO Jensen Huang Q&A part two》 ，本片在回答「是不是正在離開 GPU」時被截斷。
+- 段落：場合與汽車是最大的消費電子、補遊戲消息與宣布筆電與桌機、車用晶片與安全必須設計進去、只能靠模擬、是否開始離開通用
+
+### SIGGRAPH 2018：重新發明電腦圖形
+
+- 頁面：https://jensen.leoskiex.com/video-jY28N0kv7Pk.html
+- 日期／來源：2018 · NVIDIA
+- 原標題：SIGGRAPH 2018 - NVIDIA CEO Jensen Huang - Reinventing Computer Graphics
+- 原影片：https://www.youtube.com/watch?v=jY28N0kv7Pk
+- 摘要：NVIDIA 官方上傳的 SIGGRAPH 2018 主題演講〈重新發明電腦圖學〉，和 《NVIDIA CEO - RTX Conference 2018 - Hosted 》 是同一場。這篇從經濟面來讀 Turing 與 RTX Server：一部長片製作費常破一億美元，約兩成花在算繪農場；他把 200 萬美元的 CPU 機房（他說只能算「花園」）換成 RTX Server，成本約 1/4、空間與耗電約 1/10，變成一個「花盆」；再引用 Blinn 定律說預算永遠會被用完，所以同樣 50 萬美元可換到約四倍效能，一個鏡頭從五、六小時縮到一小時。
+- 段落：同一場圖學演講的經濟面、運算需求永遠不夠、算繪農場的成本對照、買越多省越多的推銷
+
+### RTX 發表會 2018（他親自主持）
+
+- 頁面：https://jensen.leoskiex.com/video-rcrKYgGzVZ4.html
+- 日期／來源：2018 · I Like it Hardcore Tv
+- 原標題：NVIDIA CEO - RTX Conference 2018 - Hosted by Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=rcrKYgGzVZ4
+- 摘要：2018 年 8 月 SIGGRAPH（溫哥華）主題演講，也就是 Turing 架構與 Quadro RTX 的發表會（站內標題寫 RTX Conference）。他把這場定位為「努力十年後的歷史時刻」：從 Pixar RenderMan 30 週年與 Whitted 光線追蹤的歷史講起，發表內建 RT Core 與 Tensor Core 的 Turing，每秒 10 Giga Rays，並以光線追蹤、更快的著色與 AI 降噪、DLAA 讓算繪速度提升約六倍；原本預期還要五到十年才能在單張顯卡上做到的即時光追提前實現。他的名句「買越多，省越多」就出自這場的 Quadro RTX 定價段落。
+- 段落：新架構發表會的場合、從電影算繪史講起、新核心與光線追蹤能力、示範與專業卡商業面
+
+### Gamescom 2018 GeForce 遊戲發表現場
+
+- 頁面：https://jensen.leoskiex.com/video-x0JhLJ9_1yE.html
+- 日期／來源：2018 · Dee Batch
+- 原標題：Livestream of NVIDIA's Jensen Huang at GeForce Gaming Event, Gamescom 2018
+- 原影片：https://www.youtube.com/watch?v=x0JhLJ9_1yE
+- 摘要：2018 年 8 月科隆 Gamescom 的 GeForce 發表會直播，GeForce RTX 20 系列在這場發表。前二十多分鐘是主持人的現場訪問，黃仁勳上台後介紹 Turing 架構、RT Core、Tensor Core 和 DLSS，提出新的效能單位「RTX-OPS」（2080 Ti 約 78 兆，Titan X 約 12 兆）。現場有《古墓奇兵：暗影》、《戰慄深隧：流亡》、《戰地風雲 V》的光追示範，最後公布 RTX 2070、2080、2080 Ti，從 499 美元起，當天開放預購，9 月 20 日上市。
+- 段落：場合與即時光追的意義、提出新的效能單位、用深度學習生成像素、遊戲示範與公布三款顯卡
+
+### CES 2017 記者會專訪
+
+- 頁面：https://jensen.leoskiex.com/video-EJsRjGLtbwI.html
+- 日期／來源：2017 · JaeKwon Son
+- 原標題：Nvidia CEO Jen-Hsun Huang #CES2017 press interview _2
+- 原影片：https://www.youtube.com/watch?v=EJsRjGLtbwI
+- 摘要：2017 年 CES 記者會專訪的第二段。他說當時只做遊戲、VR、資料中心與自駕車四件事，並把「AI 車」定義為兩項能力：為你開、替你看。Drive PX 與 Level 4 領先三年的說法，是當年的主張，後來時程並未照走。他也認為這是新創的好時機，資料並不都在雲端巨頭手上。
+- 段落：場合與為何做車上運算、只做四件事、自駕還未做完、尺寸不能一概、語音助理一旦習慣就不想換
+
+### GTC 中國 2017：AI 工具與中國技術夥伴
+
+- 頁面：https://jensen.leoskiex.com/video-F3g7A4q0sO8.html
+- 日期／來源：2017 · NVIDIA
+- 原標題：GTC China 2017: AI Tools and China Technology Partners with NVIDIA CEO Jensen Huang
+- 原影片：https://www.youtube.com/watch?v=F3g7A4q0sO8
+- 摘要：GTC 中國 2017 北京主題演講。他先講摩爾定律終結：電晶體每年仍多約 50%，CPU 效能每年卻只增加約 10%，而 GPU 運算與神經網路複雜度兩條指數曲線都跑得比摩爾定律快。重點宣布有：阿里巴巴、百度、騰訊在內部研發與公有雲採用 Tesla Volta；華為、浪潮、聯想採用 HGX 架構；TensorRT 3 推論編譯器。他也以海康威視、大華為例談城市影像 AI，介紹自駕分級與 Xavier、JD 採用 NVIDIA 自主機器，以及在虛擬實境中學習的 Isaac 機器人。
+- 段落：摩爾定律終結與新曲線、中國雲端與伺服器夥伴、推論編譯器、智慧城市與自主機器
+
+### GeForce GTX 1080 Ti 正式發表
+
+- 頁面：https://jensen.leoskiex.com/video-L9ZSnI9woWg.html
+- 日期／來源：2017 · NVIDIA GeForce
+- 原標題：GeForce GTX 1080 Ti - Official Launch Presentation from Jen-Hsun Huang
+- 原影片：https://www.youtube.com/watch?v=L9ZSnI9woWg
+- 摘要：2017 年 GeForce GTX 1080 Ti 的官方發表會。黃仁勳以兩億 GeForce 玩家與電競觀眾成長開場，接著把即時電影級特效說成超算問題，並推出 3,584 個 CUDA 核心、11 GB 記憶體的「終極 GeForce」，標價 699 美元，現場已能量產試玩。這些都是當時的規格與比較。
+- 段落：開場與現場玩家、玩家成長與開放平台、即時電影級圖形的目標、宣布新一代顯示卡
+
+### GTC 2016 開幕主題演講：VR
+
+- 頁面：https://jensen.leoskiex.com/video-Z9Og9xtAY3w.html
+- 日期／來源：2016 · VR Related
+- 原標題：GTC 2016 Opening Keynote with Jen-Hsun Huang on VR
+- 原影片：https://www.youtube.com/watch?v=Z9Og9xtAY3w
+- 摘要：2016 年 GTC 開場主題演講的一段剪輯，開頭已在談虛擬實境是新的運算平台，結尾停在他把 2015 年定為現代 AI 的關鍵年。中間有聖母峰與火星的即時 VR 演示，並請出沃茲尼克當「第一張去火星的票」；同時發表 Iray VR，用預先算好的光探針，在工作站上做照片級即時漫遊。
+- 段落：虛擬實境是新的運算平台、聖母峰演示與去火星的第一張票、設計必須是照片級的物理模擬、回頭看最大事件之一會是AI
+
+### 2015：他專訪馬斯克
+
+- 頁面：https://jensen.leoskiex.com/video-SXO6E6heklk.html
+- 日期／來源：2015 · Economic Archive
+- 原標題：Nvidia CEO Jensen Huang Interviews Elon Musk | 2015
+- 原影片：https://www.youtube.com/watch?v=SXO6E6heklk
+- 摘要：他在這場對談裡的最終立場可以分三層。第一層是風險歸屬：他把自動駕駛明確歸入不必擔心的狹窄人工智能，真正需要謹慎的是深度智能那一類，這與他開場拿出的對方恐懼言論構成對照——他沒有替那個恐懼背書，也沒有否認它。
+- 段落：歡迎、不預演、直接問最尖的題、對方答窄智能、他問工業基座、三個子問、等需更多運算才開口、監管、軟體定義車與窄智能
+
+### GTC 2015：與馬斯克對談
+
+- 頁面：https://jensen.leoskiex.com/video-ixZF0WorsmE.html
+- 日期／來源：2015 · HotHardware
+- 原標題：NVIDIA CEO Jen-Hsun Huang Chats With Tesla's Elon Musk @ GTC 2015
+- 原影片：https://www.youtube.com/watch?v=ixZF0WorsmE
+- 摘要：他的最終立場可以拆成三層。第一層是定性：自動駕駛屬於窄義人工智慧，其難度低於外界想像，做到比人安全許比人們以為的容易，而且會像電梯一樣變成日常，人們在相當短的時間內就會把它視為理所當然。
+- 段落：對方把危險之問轉成會像電梯、車重、工業基盤與不會立即轉變、對方談感測、更新軟體與城市場、監管時間、影子模式與車輛資安
+
+### GTC 2015 開幕主題演講：視覺運算的躍進
+
+- 頁面：https://jensen.leoskiex.com/video-xQhb3C2hQoE.html
+- 日期／來源：2015 · NVIDIA
+- 原標題：Opening Keynote at GTC 2015: Leaps in Visual Computing
+- 原影片：https://www.youtube.com/watch?v=xQhb3C2hQoE
+- 摘要：GTC 2015 開幕主題演講（2015 年 3 月，聖荷西）。表面主題是「視覺運算」，實際上整場在講深度學習：發表 Maxwell 架構的 Titan X（80 億顆電晶體、3,000 個 CUDA 核心、12 GB），把 AlexNet 訓練從 43 天縮到 3 天；回顧 2012 年 AlexNet 是唯一用 GPU 的參賽者；推出 DIGITS DevBox；預告 Pascal 以 3D 記憶體、混合精度與 NVLink 帶來 10 倍提升；用 Drive PX 說明讓車子「學會開車」；最後約 18 分鐘與 Elon Musk 同台談自駕與 AI 風險。這是 NVIDIA 公開押注深度學習的早期關鍵場次。
+- 段落：場合與承諾、發表新卡、話鋒轉到深度學習怎麼運作、下一代路線圖與自駕車、邀對方上台、問先前危險的說法
+
+### GAME24 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-b57f0nR58RI.html
+- 日期／來源：2014 · NVIDIA
+- 原標題：GAME24 Keynote: NVIDIA CEO Jen-Hsun Huang
+- 原影片：https://www.youtube.com/watch?v=b57f0nR58RI
+- 摘要：他的立場是：遊戲已經不是邊緣文化，而 NVIDIA 的責任是把即時圖形的物理真實感推進到以前只有電影後期做得到的程度。
+- 段落：開場、電競成長與處理器能效、特效、統一物理與解析度技術、虛擬實境與全域光照的解法、登月光照謎團與四件開創性收尾
+
+### NVIDIA GAME24 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-qrqf-8KYaS0.html
+- 日期／來源：2014 · camwilmot
+- 原標題：NVIDIA GAME24 Jen-Hsun Huang Keynote
+- 原影片：https://www.youtube.com/watch?v=qrqf-8KYaS0
+- 摘要：這一版比 46 分鐘版珍貴的地方，在於它留下了他如何公開檢驗自己公司的產出，而不是隻展示產出。康乃爾盒那段他把方法講得很清楚：那個盒子本是康乃爾大學為了比較電腦圖形與照片而造的實驗，而他們用 Iray（要一百五十顆 GPU、三秒的依物理模擬渲染器）生成基準，再問即時那一個看起來對嗎；然後他逐條指給觀眾看天花板被照亮、接縫被照亮而角落有環境光遮蔽、紅綠牆把光反射到球上，再切到最先進的直接光照讓天花板變黑、角落變暗、球下失去軟陰影——他用自己的產品去推翻同業最好的結果，用的全是可觀察的現象而非規格。
+- 段落：開場與新架構能效、物理特效與新反鋸齒、虛擬實境與延遲、照片級圖像與登月光照
+
+### Engadget 專訪：執行長黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-JZShrhB7Cr4.html
+- 日期／來源：2013 · Engadget
+- 原標題：The Engadget Interview: NVIDIA CEO Jen-Hsun Huang | Engadget
+- 原影片：https://www.youtube.com/watch?v=JZShrhB7Cr4
+- 摘要：這支九分半的訪談發生在一場發表會現場，他的主軸不是產品規格而是「顯示器與電腦的關係正在被改寫」。他最完整的論證有兩段：一是顯示器從與電腦平行的兩個獨立系統，變成圖形處理器的從屬裝置，並用那個同步機制當作起點；二是把同一套東西推到其他有三維圖形的場合，還用「圖形處理器品牌之於個人電腦」去類比那個開放作業系統在裝置端的角色，並把開放與被產品化同時講成它的特質。
+- 段落：場合與清單式發表、顯示器與電腦的關係正在被改寫、要為它做顯示卡對電腦做過的事、有新晶片就該期待新裝置
+
+### CES 2013 專訪：執行長黃仁勳
+
+- 頁面：https://jensen.leoskiex.com/video-LvlyW1Rx3zE.html
+- 日期／來源：2013 · Živě cz
+- 原標題：CES 2013 interview: Jen-Hsun Huang, CEO Nvidia
+- 原影片：https://www.youtube.com/watch?v=LvlyW1Rx3zE
+- 摘要：他的立場是：NVIDIA 不是晶片供應商，而是視覺運算公司，任務是讓人們在儘可能多的裝置上享受到好的圖形——包括那些他們不在裡面的裝置。由此推出三個動作：把計算式攝影原生做進處理器，因為那纔是讓行動裝置變神奇的方式而不是把時脈再拉高一點；自己從晶片做到軟體做到接收端做出完整的雲端遊戲伺服器，因為 3D 圖形是唯一每一格都要從零即時計算的媒體，除了他們沒有別人有理由做這件事；用純安卓的開放裝置而不是主機去打遊戲市場。
+- 段落：新年、新行動處理器與雲端圖形、那臺不是主機、開放平臺怎麼活、得標還早、數據機與何時進行動、生命週期、雲端合作與為何非配
+
+### SC11 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-XH2nACjk5nE.html
+- 日期／來源：2012 · VR World
+- 原標題：NVIDIA CEO Jen-Hsun Huang keynote at SC11
+- 原影片：https://www.youtube.com/watch?v=XH2nACjk5nE
+- 摘要：這是一支二〇一一年超級計算年會的主題演講，八分半鐘，主題只有一個：把即時模擬放進工作站。他從「工作站的聖杯不只是視覺化與建模，而是邊看邊模擬」開場，把這件事講成二十年來最大的改變，接著宣佈前一日與工作站代工夥伴推出那套整合技術，然後請出一位在幕後工作的數位藝術家，用一整段現場示範演出特效工作的真實痛苦：導演進場開價、隔天交件被退回、跑完再看、看完重跑；他把這個循環歸結成一句判斷，把互動性定為真正的聖杯，並宣稱要把離線工具搬到即時介面上。
+- 段落：工作站革命與宣布整合技術、請出藝術家做即時模擬示範、聖杯是互動性、離線變即時、實拍或將不必、示範帶出的結論
+
+### CES 2012 NVIDIA 記者會
+
+- 頁面：https://jensen.leoskiex.com/video-lxWelmLPyRw.html
+- 日期／來源：2012 · VR World
+- 原標題：Nvidia CEO Jensen Huang Presenting at NVIDIA's CES 2012 Press Conference
+- 原影片：https://www.youtube.com/watch?v=lxWelmLPyRw
+- 摘要：他在這十五分鐘裡真正推進的只有一件事：把「平板能不能替代電腦」這個標準從畫面好不好，換成鏈路夠不夠快、以及價格能不能落地。前半段他用一個第三方應用的實機展示證明，只要輸入上送、電腦渲染、壓縮、回傳這條鏈路夠快到完全互動，連剛上市的新遊戲都能在平板上玩，因此遠端計算的完整還原度不再是幻象；他也刻意先把影片與簡報歸為輕量應用，拒絕在這個層次宣稱勝利。
+- 段落：遠端示範、鏈路夠快連新作也能、歸位到那臺平板與安卓介面、請來賓談靈感、定位與新機器、價格落地與握手致謝
+
+### GeForce Experience 主題演講（上海 GeForce LAN/NGF）
+
+- 頁面：https://jensen.leoskiex.com/video-wWeEPo_YZxA.html
+- 日期／來源：2012 · Matthias Helder
+- 原標題：Jen-Hsun Huang GeForce Experience Keynote from GeForce LAN/NGF Shanghai - 1080p
+- 原影片：https://www.youtube.com/watch?v=wWeEPo_YZxA
+- 摘要：這是一支十分五十二秒的展會主題演講（二〇一二年上海那個玩家大會，由第三人現場攝影上傳），單一講者對臺下、沒有主持人，字幕也沒有換人標記，形態與簡報一致，所以本檔歸屬風險低，風險全在無佐證宣稱與示範對照的可信度上；唯一需要特別切開的是 09:43 至 09:59 屬示範影片播放、他靜音讓影片播，該段沒有他的言論。
+- 段落：市場很複雜、情勢嚇人、五年珍視的專案與預設設定卻步、對照之後：效能加上主機的簡單、推出正是時候與示範影片
+
+### 2011：創業與把 NVIDIA 養大
+
+- 頁面：https://jensen.leoskiex.com/video-Bd201sF6z5g.html
+- 日期／來源：2011 · Economic Archive
+- 原標題：Jensen Huang 2011 | Starting and growing Nvidia
+- 原影片：https://www.youtube.com/watch?v=Bd201sF6z5g
+- 摘要：這場 2011 年的演講是他最像自己的一場：沒有 AI 敘事、沒有財報語言，只有一個創辦人拆開自己十六年的決策，而其中最珍貴的是他不掩飾的錯誤與運氣。
+- 段落：創業洞察與遊戲市場、競爭、摩爾定律與做公司、提問：文化與容忍失敗、共同創辦人、融資與再發明
+
+### CES 2011 演講
+
+- 頁面：https://jensen.leoskiex.com/video-rYMQZdycFnQ.html
+- 日期／來源：2011 · HiTechLegion
+- 原標題：CES 2011: NVIDIA CEO Jen-Hsun Huang Speaks
+- 原影片：https://www.youtube.com/watch?v=rYMQZdycFnQ
+- 摘要：這是一支十分二十九秒的展會簡報（二〇一一年一月消費性電子展，由第三人現場攝影上傳），全片只有一個講者、沒有主持人，字幕也沒有換人標記，形態與簡報一致，所以本檔的歸屬風險低、真正的風險全在無佐證宣稱與字幕聽錯兩處。
+- 段落：行動運算革命與約每十年一次、最重要的裝置與使用者數量膨脹、萬物網路與把這屆視為轉捩點、產業在回應、為未來投資與內容
+
+### FIRE 2010：共同創辦人暨 CEO
+
+- 頁面：https://jensen.leoskiex.com/video-ITdRAPI3RCw.html
+- 日期／來源：2010 · Future in Review
+- 原標題：Jensen Huang Co-Founder and CEO of NVIDIA at Future in Review (FIRE) 2010
+- 原影片：https://www.youtube.com/watch?v=ITdRAPI3RCw
+- 摘要：他的立場是：視覺運算會從一個工具變成所有運算的媒介，而 NVIDIA 的位置應該由人們如何享受運算體驗來定義，不是由個人電腦或工作站的形態來定義。因此他敢在摩爾定律明顯減緩的 2010 年把公司押在平行運算上，並承認代價不在技術而在動力——加速必須大到讓軟體人願意重寫。
+- 段落：平行運算與程式生態、低功耗晶片與裝置形態、從雷達到雲端渲染、提問：失敗與如何定義自己
+
+### NVIDIA 主題演講
+
+- 頁面：https://jensen.leoskiex.com/video-NxvrpNW_qyE.html
+- 日期／來源：2010 · HPCintheCloud
+- 原標題：NVIDIA CEO, Jen-Hsun Huang Keynote
+- 原影片：https://www.youtube.com/watch?v=NxvrpNW_qyE
+- 摘要：這是一支九分五十一秒的主題演講（二〇一〇年前後的開發者大會），他獨自站在臺上，說這場大會是關於在座各位的。
+- 段落：大會是關於在座各位與三個領域、行動將顛覆：有情境感知的電腦、品牌歸位、幾何與尚未上市示範、平行運算、兩個讓它被接受的決
+
+### GTC 2009：揭曉 GT300「Fermi」架構
+
+- 頁面：https://jensen.leoskiex.com/video-fYuH2Kl_b98.html
+- 日期／來源：2009 · Alien BabelTech
+- 原標題：Nvidia GTC 2009: GT300 "Fermi" architecture unveiled by Jen Hsun Huang (Full Version in HD)
+- 原影片：https://www.youtube.com/watch?v=fYuH2Kl_b98
+- 摘要：這是一支九分四十二秒的主題演講（二〇〇九年的開發者大會），他獨自站在臺上發佈那個新一代圖形處理器架構（字幕作那個代號，轉寫混亂）。
+- 段落：三年從聽眾學到的三項、定位、電腦優先與可靠性功能、示範、雙精度與完整浮點標準、它是什麼、顯微照與誰在等那顆
+
+### 2009 畢業典禮演講
+
+- 頁面：https://jensen.leoskiex.com/video-lMW5v7wK7zo.html
+- 日期／來源：2009 · Oregon State University
+- 原標題：Commencement Ceremony 2009 - Jen-Hsun Huang
+- 原影片：https://www.youtube.com/watch?v=lMW5v7wK7zo
+- 摘要：這七分鐘是他自我敘事最濃縮的版本，也是理解他後來所有公開談話的鑰匙：三個祝願——熱愛工作、擁抱失敗、像孩子一樣看世界——在 2009 年就已經完全成形，而他講的方式不是抽象勉勵，是把 NVIDIA 自己的早期失敗攤開來當證據。最珍貴的是那段技術自白：他們以一個叫 Forward Texture Mapping 的渲染技術創立公司，而正確的解是名字恰好相反的 Inverse；他們是數十家三維圖形公司中唯一走這條路的，兩年與數百萬美元之後才被迫改道。
+- 段落：開場與第一個祝願：熱愛工作、第二祝願：避免失敗不等於成功、核心技術錯了、目的是體驗、第三祝願：像孩子一樣看世界
+
+### 與 Morris Chang 對談
+
+- 頁面：https://jensen.leoskiex.com/video-u-x7PdnvCyI.html
+- 日期／來源：2007-10-17 · Computer History Museum
+- 原標題：Morris Chang, in conversation with Jen-Hsun Huang
+- 原影片：https://www.youtube.com/watch?v=u-x7PdnvCyI
+- 摘要：這一檔的價值有兩層，而且必須嚴格的歸屬才讀得出來。第一層是少見地把張忠謀的事業觀完整記錄下來，而且是從他自己的口：他在不能承受失敗的前提下自己定下三個價值（誠信、承諾、創新），並說價值是羅盤所以不能改、願景可以改；他把評核晶圓廠經理的制度改成按客戶投訴數量排序；他說他從這份工作得到的最大快樂是看到客戶成長並賺錢；他說純玩代工廠與 IDM 拿過剩產能做代工是兩回事，代工廠需要完全不同的企業文化，所以即使 IDM 進場也不會是他的有效競爭者。
+- 段落：博物館開場、他要介紹對方事業、價值是羅盤、代工廠之辯與不凡、對方談由來、說服投資人與接班、觀眾提問、地震那夜與自傳交棒
+
+### 2005 年記者會（自原始母帶修復）
+
+- 頁面：https://jensen.leoskiex.com/video-SQCyuG9W4Xo.html
+- 日期／來源：2005 · Adam Doree
+- 原標題：Nvidia CEO Jensen Huang 2005 Pres Restored from Source Tape
+- 原影片：https://www.youtube.com/watch?v=SQCyuG9W4Xo
+- 摘要：他的最終立場是：遊戲圖形的唯一根本障礙是美與速的張力，而解法只有一條——放棄固定功能的紋理映射，改為讓每一個像素都被可程式化著色器即時運算。他為此準備了完整的支撐鏈：技術面給出四項關鍵規格（136 個同時著色運算、128 位元浮點、2K×1K、系統架構），論證面說明舊架構為何不可能表達真實材質，佐證面則不靠自己宣稱而是交給視覺（Luna、高動態範圍對照）與第三方（Epic 兩個月做出 Unreal Engine 3、他甚至當場質疑其即時性要求證明）。
+- 段落：場合、研發投入與共同打造、美與速的張力與那條解法、為何要這麼多、展示與系統效能、請來賓做即時示範與收尾
+
+### 史丹佛大學演講（2003 年 1 月 29 日）
+
+- 頁面：https://jensen.leoskiex.com/video-SAYBJKGbq0w.html
+- 日期／來源：2003-01-29 · Matija Grcic
+- 原標題：Jensen Huang at Stanford University - January 29, 2003
+- 原影片：https://www.youtube.com/watch?v=SAYBJKGbq0w
+- 摘要：這份 2003 年的檔案最珍貴的有三件事。第一，他把創業敘事裡最舒服的那個假設直接拆掉：好點子人人都有，他們六十天內出現五十家同業，而那些公司今天全都不在了。
+- 段落：好點子人人都有、上市不是保證、根本優勢並不存在、執行更要緊、人人都有好工程師與一次冒險判、傳達願景、錯誤裡出點子與願望
