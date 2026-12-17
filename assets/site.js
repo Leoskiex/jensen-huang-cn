@@ -321,7 +321,7 @@
         a(base + "disclaimer.html", "免責聲明") + (repo ? a(repo, "開源程式碼", ' target="_blank" rel="noopener"') : '<span class="ft-disabled" aria-disabled="true" title="程式碼尚未公開">開源程式碼（即將公開）</span>') +
         a(base + "download.html", "下載語料") + a(base + "llms.txt", "llms.txt") + "</nav>" +
       '<div class="ft-col ft-support"><h2>支持這個專案</h2><p>一個人獨立製作，沒有廣告，也不收費。如果這裡的某篇精讀讓你有所收穫，歡迎請作者喝杯咖啡，讓它一直做下去。</p>' +
-        '<div class="ft-actions">' + ((cfg.DONATE_URL || '').trim() ? '<button type="button" class="ft-btn" data-donate>打賞支持</button>' : '') + a(x, "關注 X", ' class="ft-btn ghost" target="_blank" rel="noopener"') +
+        '<div class="ft-actions">' + ((cfg.DONATE_URL || '').trim() ? '<a class="ft-btn" data-donate href="' + (cfg.DONATE_URL || '').trim().replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">打賞支持</a>' : '') + a(x, "關注 X", ' class="ft-btn ghost" target="_blank" rel="noopener"') +
         (gh ? a(gh, "GitHub", ' class="ft-btn ghost" target="_blank" rel="noopener"') : "") + "</div></div>" +
       "</div>" +
       '<div class="ft-bottom"><span>© 2026 Leoskie_L · 非官方站點，與 NVIDIA 及黃仁勳無隸屬關係</span><span>影片與文稿版權歸原權利方所有，本站不託管媒體文件，中文精讀由 AI 改寫，僅供學習參考 · 視頻檔案數據來自 <a href="https://silicon-valley.tech/jensen/" target="_blank" rel="noopener">silicon-valley.tech</a></span></div>' +

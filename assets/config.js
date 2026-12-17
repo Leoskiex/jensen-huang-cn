@@ -10,7 +10,7 @@ window.JH_CONFIG={
   "ATTRIBUTION": "—— 黃仁勳",
   "QR_HINT": "長按識別二維碼，看原影片這一刻",
   /* 打賞連結（Leo 提供後填入）。留空時「打賞支持」顯示為尚未開放。 */
-  "DONATE_URL": "",
+  "DONATE_URL": "https://buymeacoffee.com/hamitarouu",
   /* 作者 GitHub（取自 Mac 上 gh 登入帳號）。留空則不顯示。 */
   "GITHUB_URL": "https://github.com/Leoskiex/jensen-huang-cn",
   /* 作者 X。 */
