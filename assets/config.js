@@ -4,7 +4,7 @@ window.JH_CONFIG={
   "BASE_URL": "https://leoskiex.github.io/jensen-huang-cn/",
   "SITE_URL_TEXT": "leoskiex.github.io/jensen-huang-cn",
   "SITE_NAME": "黃仁勳 全訪談",
-  "COUNTS_LINE": "279 支公開影片 · 27 場財報會 · 中文精讀 · 原話檢索",
+  "COUNTS_LINE": "290 支公開影片 · 27 場財報會 · 中文精讀 · 原話檢索",
   "POSTER_HEADER": "JENSEN HUANG 全訪談",
   "POSTER_KICKER": "黃仁勳原話",
   "ATTRIBUTION": "—— 黃仁勳",

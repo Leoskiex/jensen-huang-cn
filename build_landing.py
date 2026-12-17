@@ -15,6 +15,9 @@ def wr(f, s):
         os.makedirs(os.path.dirname(P(f)) or H, exist_ok=True)
         open(P(f), 'w', encoding='utf-8').write(s)
 
+# 2026-12-17：補原站有、本站缺的 11 支影片（頁面＋首頁卡片來源）
+exec(open(os.path.join(H, "build_missing.py"), encoding="utf-8").read())
+
 # 來源卡片：第一次執行時存一份原始影片庫首頁，之後重跑都從這份讀
 SRC = 'internal/home-src-index.html'
 if not os.path.exists(P(SRC)):
@@ -134,6 +137,7 @@ cfg_add('DONATE_URL', '', '打賞連結（Leo 提供後填入）。留空時「�
 cfg_add('GITHUB_URL', 'https://github.com/Leoskiex', '作者 GitHub（取自 Mac 上 gh 登入帳號）。留空則不顯示。')
 cfg_add('X_URL', 'https://x.com/Leoskie_L', '作者 X。')
 cfg_add('SOURCE_REPO_URL', '', '本站開源程式碼 repo。留空時頁尾顯示「即將公開」。')
+cfg = re.sub(r'"COUNTS_LINE": "\d+ 支公開影片 · \d+ 場財報會', '"COUNTS_LINE": "%d 支公開影片 · %d 場財報會' % (N_PUB, N_EARN), cfg)
 cfg = re.sub(r'"FOOTER_SPAN": \d+', '"FOOTER_SPAN": %d' % SPAN, cfg)
 cfg_add('FOOTER_SPAN', SPAN, '頁尾標語用：今年 − 最早影片年份')
 wr('assets/config.js', cfg)
