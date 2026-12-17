@@ -1,0 +1,321 @@
+# 黃仁勳 全訪談
+
+> 黃仁勳 2003 年至今的公開影片中文導讀站（非官方，與 NVIDIA 及黃仁勳無隸屬關係）：279 支公開影片＋27 場財報會逐字稿，279 篇 AI 改寫的中文精讀，附帶講者逐字稿與已核對原話。影片與文稿版權歸原權利方所有，本站不託管媒體檔案。
+
+## 主要頁面
+
+- [首頁：隨機精讀、數據洞察、必看精選、全部影片](https://leoskiex.github.io/jensen-huang-cn/index.html)
+- [影片目錄／研究總覽](https://leoskiex.github.io/jensen-huang-cn/overview.html)
+- [搜尋原話（英文原話＋中文譯稿，可跳到時間戳）](https://leoskiex.github.io/jensen-huang-cn/search.html)
+- [語錄](https://leoskiex.github.io/jensen-huang-cn/quotes.html)
+- [黃仁勳全訪談分析](https://leoskiex.github.io/jensen-huang-cn/themes.html)
+- [話題趨勢](https://leoskiex.github.io/jensen-huang-cn/trends.html)
+- [檔案數據](https://leoskiex.github.io/jensen-huang-cn/stats.html)
+- [預言與承諾追蹤（全部尚未查證）](https://leoskiex.github.io/jensen-huang-cn/predictions.html)
+
+## 主題
+
+- [軟體、開源與模型](https://leoskiex.github.io/jensen-huang-cn/theme-software.html)：323 句原話
+- [產品世代與量產](https://leoskiex.github.io/jensen-huang-cn/theme-products.html)：280 句原話
+- [AI 與工作、教育](https://leoskiex.github.io/jensen-huang-cn/theme-jobs.html)：270 句原話
+- [AI 工廠與資料中心需求](https://leoskiex.github.io/jensen-huang-cn/theme-ai-factory.html)：262 句原話
+- [遊戲、PC 與繪圖](https://leoskiex.github.io/jensen-huang-cn/theme-gaming.html)：196 句原話
+- [加速運算與 CUDA 平台](https://leoskiex.github.io/jensen-huang-cn/theme-accel.html)：155 句原話
+- [自駕與汽車](https://leoskiex.github.io/jensen-huang-cn/theme-auto.html)：127 句原話
+- [能源與電力](https://leoskiex.github.io/jensen-huang-cn/theme-energy.html)：108 句原話
+- [機器人與實體 AI](https://leoskiex.github.io/jensen-huang-cn/theme-robotics.html)：104 句原話
+- [政府、主權 AI 與政策](https://leoskiex.github.io/jensen-huang-cn/theme-gov.html)：103 句原話
+- [中國與出口管制](https://leoskiex.github.io/jensen-huang-cn/theme-china.html)：99 句原話
+- [醫療、生物與科學](https://leoskiex.github.io/jensen-huang-cn/theme-health.html)：74 句原話
+- [台積電、供應鏈與台灣](https://leoskiex.github.io/jensen-huang-cn/theme-supply.html)：69 句原話
+- [創業、倒閉與生存](https://leoskiex.github.io/jensen-huang-cn/theme-survival.html)：69 句原話
+- [量子運算](https://leoskiex.github.io/jensen-huang-cn/theme-quantum.html)：17 句原話
+
+## 訂閱與說明
+
+- [RSS 全文訂閱](https://leoskiex.github.io/jensen-huang-cn/feed.xml)
+- [免責聲明](https://leoskiex.github.io/jensen-huang-cn/disclaimer.html)
+
+## 中文精讀
+
+- [什麼樣的人格特質，能讓你在 AI 時代成事？](https://leoskiex.github.io/jensen-huang-cn/video-ncoMBc-oj_8.html#essay)：2026-10-23，NVIDIA CEO Jensen Huang: What Quality Will Help You Succeed in the Age of AI?
+- [「不需要新監管」：他在 Dreamforce 反對踩剎車](https://leoskiex.github.io/jensen-huang-cn/video-45e9bed8e5Q.html#essay)：2026-10，“We Don’t Need New Regulations”: Jensen Huang Rejects Calls to Slow AI at Dreamforce | AI1G
+- [Lex Fridman 長訪：在台灣聊 AI、半導體與人生](https://leoskiex.github.io/jensen-huang-cn/video-FGCP2F_7rQk.html#essay)：2026-10，Taiwan w/ Jensen Huang | Lex Fridman
+- [與納德拉對談：混合式智慧與 PC 的未來](https://leoskiex.github.io/jensen-huang-cn/video-lFyNu4eBrBE.html#essay)：2026-10，Satya Nadella and Jensen Huang discuss Hybrid Intelligence and the future of PC
+- [Dreamforce 2026：與 Salesforce CEO Benioff 同台激辯 AI](https://leoskiex.github.io/jensen-huang-cn/video--Qyd__IJIhg.html#essay)：2026-10，Nvidia's Jensen Huang Joins Marc Benioff as AI Debate Takes Center Stage at Dreamforce | AI1G
+- [微軟 Windows 發表會現場：納德拉與黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-RE_AsVyoOSQ.html#essay)：2026-10，Microsoft Windows Event with Satya Nadella and Jensen Huang | LIVE
+- [GTC 柏林開發者大會主題演講](https://leoskiex.github.io/jensen-huang-cn/video-0VLIrjFdJY8.html#essay)：2026-10，LIVE: Nvidia CEO Jensen Huang Keynote at GTC Developer Conference in Berlin | AI1F
+- [GTC 柏林開發者大會：AI 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-6dVPBvfhYsE.html#essay)：2026-10，LIVE: Nvidia CEO Jensen Huang Delivers Major AI Keynote at GTC Developer Conference in Berlin | AI1B
+- [Ezra Klein 訪談：他認為 AI 末日論走得太遠了](https://leoskiex.github.io/jensen-huang-cn/video-HjurAWAr_nY.html#essay)：2026-10，Jensen Huang Thinks A.I. Alarmism Has Gone Too Far | The Ezra Klein Show
+- [完整記者會：他不接受 AI 末日敘事（38 分鐘）](https://leoskiex.github.io/jensen-huang-cn/video-0LzDOmZQAmQ.html#essay)：2026-10，Jensen Huang Rejects AI Doom (Full 38-minute Press Briefing)
+- [柏林「投資德國」峰會：與總理梅爾茨共同演說](https://leoskiex.github.io/jensen-huang-cn/video-4e1bkPeMWX8.html#essay)：2026-10，FULL: Friedrich Merz & Jensen Huang Address "Invest in Germany Summit" in Berlin | AI1Z
+- [CNN 專訪：庫珀追問 AI 發展速度是否太快](https://leoskiex.github.io/jensen-huang-cn/video-OikCGINo-K8.html#essay)：2026-10，FULL INTERVIEW: CNN's Anderson Cooper Presses NVIDIA CEO Jensen Huang Over Pace Of AI Development
+- [AI 不是新物種，它是一種軟體](https://leoskiex.github.io/jensen-huang-cn/video-TxyayEjTiZQ.html#essay)：2026-10，AI is not a new species, it's software: Nvidia CEO Jensen Huang
+- [與馬斯克、Tom Brown 對談 AI 革命與下一步](https://leoskiex.github.io/jensen-huang-cn/video-388P7IFSpwE.html#essay)：2026-09-29，FULL: Elon Musk, Jensen Huang, Tom Brown Discuss the AI Revolution & What's Next - 09/29/26
+- [G20 圍爐對談：與美國商務部長盧特尼克同台](https://leoskiex.github.io/jensen-huang-cn/video-VrgRI00UPxc.html#essay)：2026-09-02，Commerce Sec. Lutnick and Nvidia CEO Jensen Huang in a fireside chat at G20 meeting — 9/2/2026
+- [他為什麼決定「把OK絆撕掉」：一次談組織與決策](https://leoskiex.github.io/jensen-huang-cn/video-WNmUYyqF2P0.html#essay)：2026-09，Nvidia CEO reveals why he decided to ‘RIP THE BAND-AID OFF’
+- [他說聯發科晶片是新一代 Windows PC 的基礎](https://leoskiex.github.io/jensen-huang-cn/video-7AOR_jUDOUY.html#essay)：2026-09，Nvidia CEO Says Mediatek Chip is Foundation of New Windows PC
+- [談收購 Hugging Face：開放模型對我們極其重要](https://leoskiex.github.io/jensen-huang-cn/video-ZHXzNEFvO3A.html#essay)：2026-09，Nvidia CEO Jensen Huang on Hugging Face deal: Open models matter greatly to our company
+- [彭博 Talks：與聯發科 CEO 蔡明介談新合作](https://leoskiex.github.io/jensen-huang-cn/video-9DdrGN9sGhA.html#essay)：2026-09，Nvidia CEO Jensen Huang & MediaTek CEO Rick Tsai Talk New Partnership | Bloomberg Talks
+- [彭博專訪：談 35 億美元投資聯發科](https://leoskiex.github.io/jensen-huang-cn/video-jgJgKJpuJTM.html#essay)：2026-09，Nvidia CEO Huang on the $3.5 Billion Deal With MediaTek
+- [All-In 訪談：末日論是騙局、超級智慧已經到來](https://leoskiex.github.io/jensen-huang-cn/video-S7CrlFLAmEA.html#essay)：2026-09，Jensen Huang: The Doomer Hoax, Superintelligence is Here, and The Future of AI (ft. President Trump)
+- [完整談話：AI 是global經濟的規則改變者](https://leoskiex.github.io/jensen-huang-cn/video-MiAl9CNZUuo.html#essay)：2026-09，FULL REMARKS: Nvidia CEO Jensen Huang Outlines AI Future As Global Economic Game Changer | AI14
+- [G20 訪談：他認為世界「幾乎」已經到達 AGI](https://leoskiex.github.io/jensen-huang-cn/video-IDy2SxjMOFM.html#essay)：2026-09，FULL INTERVIEW: Nvidia CEO Huang Says World Is “Practically” Already at AGI During G20 Talk | AI1G
+- [Axios《Open Interest》專訪：NVIDIA 的 AI 未來](https://leoskiex.github.io/jensen-huang-cn/video-T2q2Zv4ePII.html#essay)：2026-08-31，An Exclusive Interview with Jensen Huang on Nvidia’s AI Future | Open Interest 8/31/2026
+- [日本 AI 政策活動主題演講](https://leoskiex.github.io/jensen-huang-cn/video-0bUvNORSQRA.html#essay)：2026-08，WATCH LIVE: Nvidia CEO Jensen Huang delivers keynote speech at an event on AI policy event in Japan
+- [日本 AI 政策主題演講](https://leoskiex.github.io/jensen-huang-cn/video-lNokr-5fmLQ.html#essay)：2026-08，WATCH LIVE: Nvidia CEO Jensen Huang Delivers AI Policy Keynote in Japan
+- [南韓訪談：AI 黃金年代與對 Naver 的新投資](https://leoskiex.github.io/jensen-huang-cn/video-N5UhBCbxdIA.html#essay)：2026-08，Nvidia CEO Jensen Huang Talks AI Golden Age in South Korea, New Naver Investment (Full Interview)
+- [日本政府政策活動：AI 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Ov1qHXbDltQ.html#essay)：2026-08，LIVE: Nvidia CEO Jensen Huang Delivers Major AI Keynote at Japan Government Policy Event | AI1B
+- [Axios 專訪：他認為 AI 末日論者判斷錯了](https://leoskiex.github.io/jensen-huang-cn/video-fr1IQspixmM.html#essay)：2026-08，Jensen Huang says the AI doomers have it wrong
+- [日本經濟產業省實體 AI 政策活動（Firstpost 直播）：黃仁勳致詞「日本必須打造日本 AI」](https://leoskiex.github.io/jensen-huang-cn/video-fe6vhJ_nGcA.html#essay)：2026-08，Japan AI Event LIVE: Nvidia CEO Jensen Huang Speaks at AI Policy Event by Japan's Economy Ministry
+- [他認為 AI 將帶動一波晶片榮景](https://leoskiex.github.io/jensen-huang-cn/video-Y_Y85u6ErO8.html#essay)：2026-08，Huang Sees AI Driving Chip Boom
+- [日本實體 AI 峰會完整活動](https://leoskiex.github.io/jensen-huang-cn/video-zBGIewmT2aQ.html#essay)：2026-08，Full Event: Nvidia CEO Jensen Huang Joins Japan's Landmark Physical AI Summit | DWS News | AI1F
+- [為什麼企業需要開放的代理系統](https://leoskiex.github.io/jensen-huang-cn/video-Yy3JH6dDugc.html#essay)：2026-07，Jensen Huang: Why companies need open agent systems
+- [美聯社獨家專訪與 Coherent 德州謝爾曼廠動土：黃仁勳談 AI 時代的「新社會規範」與美國再工業化](https://leoskiex.github.io/jensen-huang-cn/video-VU8vRGWMOy4.html#essay)：2026-07，AP EXCLUSIVE: Nvidia CEO Jensen Huang says society needs 'new social norms' in age of AI
+- [COMPUTEX 2026 主題演講後半段直播：RTX Spark 重新發明 PC、Cosmos 3 與 Isaac GR00T 參考人形機器人](https://leoskiex.github.io/jensen-huang-cn/video-2W_bw9pILd0.html#essay)：2026-06，🔴LIVE: Nvidia CEO Huang Delivers Keynote Speech at Computex Show | AC1W
+- [完整訪談：AI 革命、工作流失，以及是什麼在推著他走](https://leoskiex.github.io/jensen-huang-cn/video-XVoyL8rzhWs.html#essay)：2026-06，Nvidia’s Jensen Huang on the AI revolution, job losses and what drives him | Full interview
+- [抵達台灣：AI 算力「就等於營收」](https://leoskiex.github.io/jensen-huang-cn/video-btlcKCMWSKA.html#essay)：2026-06，Nvidia CEO Jensen Huang Arrives in Taiwan, Says AI Compute “Equals Revenues” | AI1G
+- [打造智慧時代的發電機：談 AI 基礎設施](https://leoskiex.github.io/jensen-huang-cn/video-2UpQbeAZuqA.html#essay)：2026-06，NVIDIA's Jensen Huang on Building the Dynamo of the Intelligence Age
+- [COMPUTEX 現場演講](https://leoskiex.github.io/jensen-huang-cn/video-9CJ_MZOOj_E.html#essay)：2026-06，LIVE: Nvidia CEO Jensen Huang speaks at Computex
+- [COMPUTEX：Marvell CEO 主題演講，黃仁勳同台](https://leoskiex.github.io/jensen-huang-cn/video-l2u5ASwMJos.html#essay)：2026-06，LIVE | Marvell CEO Matt Murphy Delivers Computex Keynote Joined by Nvidia CEO Jensen Huang | VERTEX
+- [《Only In America》：與萊斯對談移民之路、創業冒險與 AI 五層蛋糕](https://leoskiex.github.io/jensen-huang-cn/video-ZEL0EAVtCTY.html#essay)：2026-06，Jensen Huang on Vision, Risk, and the GPU | Only In America
+- [運算的未來：AI、基礎設施與下一步](https://leoskiex.github.io/jensen-huang-cn/video-PY6TSu3U1Rg.html#essay)：2026-06，Jensen Huang on The Future of Computing | AI, Infrastructure & What’s Next
+- [中國賭注：他要投資人「不要期待任何事」](https://leoskiex.github.io/jensen-huang-cn/video-gXUGGZU9bSM.html#essay)：2026-06，CHINA GAMBLE: Jensen Huang tells investors to expect nothing
+- [「說 AI 會減少工作？完全胡說」：談 AI 代理](https://leoskiex.github.io/jensen-huang-cn/video-HWJSTGMGtQw.html#essay)：2026-06，'People talk about AI reducing jobs. Complete nonsense': NVIDIA CEO Jensen Huang On Agentic AI
+- [與議員 Ro Khanna 對談：美國的 AI 領導地位](https://leoskiex.github.io/jensen-huang-cn/video-tofBqR5N1RI.html#essay)：2026-05，U.S. Leadership in AI with Jensen Huang, Founder and CEO of NVIDIA, and Congressman Ro Khanna
+- [NVIDIA 的護城河守得住嗎？](https://leoskiex.github.io/jensen-huang-cn/video-Hrbq66XqtCo.html#essay)：2026-05，Jensen Huang – Will Nvidia’s moat persist?
+- [SCSP《給總統的備忘錄》：黃仁勳談生成式運算、再工業化、對中出口管制與「別嚇跑工程師」](https://leoskiex.github.io/jensen-huang-cn/video-pMjWLDvnApg.html#essay)：2026-05，Jensen Huang on Generative Computing, Re-industrialization, & Physical AI
+- [卡內基美隆大學畢業典禮主題演講](https://leoskiex.github.io/jensen-huang-cn/video-icTOYAQ0YP4.html#essay)：2026-05，Jensen Huang of Nvidia keynote speaker Carnegie Mellon CMU graduation.
+- [站在 NVIDIA 背後的男人（2026 年 4 月）](https://leoskiex.github.io/jensen-huang-cn/video-Y334D183ofE.html#essay)：2026-04，Jensen Huang: The Man Behind NVIDIA (April 2026)
+- [Lex Fridman #494：四兆美元的公司與 AI 革命](https://leoskiex.github.io/jensen-huang-cn/video-vif8NQcjVf0.html#essay)：2026-04，Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494
+- [AI 大會主題演講](https://leoskiex.github.io/jensen-huang-cn/video-kLPQiwTkTLg.html#essay)：2026-03，LIVE: Nvidia CEO delivers keynote speech at AI conference
+- [AI Conference 2026：他對 AI 未來的完整願景](https://leoskiex.github.io/jensen-huang-cn/video-0ETDLBleymw.html#essay)：2026-03，FULL KEYNOTE SPEECH: CEO Huang Unveils Nvidia’s Vision for the Future of AI at AI Conference | AI1E
+- [Cisco AI 峰會：與 Chuck Robbins 談 AI 工廠、「讓千花齊放」與企業該怎麼開始](https://leoskiex.github.io/jensen-huang-cn/video-1zURUZtPAE0.html#essay)：2026-02，The AI Factory: Infrastructure for Intelligence | Jensen Huang, CEO, NVIDIA
+- [AI 將徹底改變我們計算一切的方式](https://leoskiex.github.io/jensen-huang-cn/video-P9dX_ek_6yY.html#essay)：2026-02，Nvidia CEO Jensen Huang: AI is going to fundamentally change how we compute everything
+- [世界經濟論壇現場演講](https://leoskiex.github.io/jensen-huang-cn/video-CxysykYyRG8.html#essay)：2026-02，Nvidia CEO Jensen Huang speaks at the World Economic Forum
+- [世界經濟論壇（達沃斯）對談](https://leoskiex.github.io/jensen-huang-cn/video-ZQezPbUx0M8.html#essay)：2026-02，LIVE: Conversation with NVIDIA CEO Jensen Huang at World Economic forum | Davos | AI
+- [NVIDIA 創辦人暨 CEO 黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-8FOdAc_i_tM.html#essay)：2026-02，Jensen Huang: Founder and CEO of NVIDIA
+- [完整談話：AI 成長下，台灣的關鍵角色](https://leoskiex.github.io/jensen-huang-cn/video-fvcZ2bx-btM.html#essay)：2026-02，FULL REMARKS: Nvidia CEO Jensen Huang Hails Taiwan’s Role as AI Growth Drives New Chips | AI1G
+- [與貝萊德 Fink 對談：AI 的未來與全球經濟](https://leoskiex.github.io/jensen-huang-cn/video-eqpkLUUDvNg.html#essay)：2026-02，FULL DISCUSSION: Nvidia CEO Huang on Future of AI & Global Economy With BlackRock’s Fink | AC1G
+- [達梭系統 3DEXPERIENCE World：與 Pascal Daloz 對談虛擬分身、世界模型與 AI 夥伴](https://leoskiex.github.io/jensen-huang-cn/video-3e6dR82pmdU.html#essay)：2026-02，CEO Fireside Chat With Jensen Huang and Pascal Daloz at Dassault Systèmes 3DEXPERIENCE World
+- [達沃斯 2026：與黃仁勳對談（1 月 21 日）](https://leoskiex.github.io/jensen-huang-cn/video-Yvz3zby3UDg.html#essay)：2026-01-21，[LIVE] #WEF2026: Conversation with Jensen Huang, President and CEO of NVIDIA | 21th Jan 2026
+- [彭博《Asia Trade》：Rubin AI 晶片如期推進](https://leoskiex.github.io/jensen-huang-cn/video-t8r6tSz6WoM.html#essay)：2026-01-06，Nvidia's Jensen Huang Says Rubin AI Chips On Track | Bloomberg: The Asia Trade 01/06/2026
+- [我們在機器人上已經想了很久](https://leoskiex.github.io/jensen-huang-cn/video-mP-TyDeVoUU.html#essay)：2026-01，Nvidia CEO Jensen Huang: We've been thinking about robotics for a long time
+- [CES 現場：與黃仁勳連線](https://leoskiex.github.io/jensen-huang-cn/video-0NBILspM4c4.html#essay)：2026-01，NVIDIA Live at CES with CEO Jensen Huang
+- [CES（拉斯維加斯）現場演講](https://leoskiex.github.io/jensen-huang-cn/video-2nhcecncRPw.html#essay)：2026-01，LIVE: Nvidia's Jensen Huang speaks at CES in Las Vegas
+- [消費電子展現場演講](https://leoskiex.github.io/jensen-huang-cn/video-BccGxNPJWxw.html#essay)：2026-01，LIVE: NVIDIA CEO Jensen Huang Speaks at Computer Electronics Show | AI1N
+- [CES 主題演講：AI 代理、開放模型與實體 AI 的崛起](https://leoskiex.github.io/jensen-huang-cn/video-a7nqkc8zgR8.html#essay)：2026-01，Jensen Huang Delivers Keynote at CES, Reveals the Rise of Agentic AI, Open Models, Physical AI |AI1N
+- [次世代機器人：由 Omniverse 與 AI 物理驅動](https://leoskiex.github.io/jensen-huang-cn/video-2iElDEW13tU.html#essay)：2026-01，JENSEN HUANG REVEALS: NVIDIA CEO Unveils Next-Gen Robotics Powered by Omniverse and AI Physics |AI14
+- [AI Conference 2026：主題演講重點](https://leoskiex.github.io/jensen-huang-cn/video-isOIFzR0qpI.html#essay)：2026，WATCH: Nvidia CEO Jensen Huang Keynote Remarks at AI Conference 2026 | AI1E
+- [GTC 柏林 2026 完整主題演講](https://leoskiex.github.io/jensen-huang-cn/video-t2LLh6HUG2Y.html#essay)：2026，Nvidia GTC Berlin 2026: Jensen Huang Full Keynote
+- [COMPUTEX 2026 主題演講：AI 路線圖與全球科技影響](https://leoskiex.github.io/jensen-huang-cn/video-ARi53YXbzjI.html#essay)：2026，Nvidia Computex 2026 Keynote | Jensen Huang Reveals AI Roadmap & Global Tech Impact | Taiwan
+- [與戴爾 CEO 談 AI 代理、記憶體需求與中國](https://leoskiex.github.io/jensen-huang-cn/video--vdcz0cbNAw.html#essay)：2026，Nvidia CEO Jensen Huang & Dell CEO Michael Dell on Agentic AI, Memory Demand and China |...
+- [CES 2026：NVIDIA 的小機器人搶走所有鏡頭](https://leoskiex.github.io/jensen-huang-cn/video-2tLqIhFL0Pw.html#essay)：2026，NVIDIA’s Little Robots Steal the Show With Jensen Huang at CES 2026
+- [CES 2026：宣布多項突破性 AI 計畫](https://leoskiex.github.io/jensen-huang-cn/video-EkVxlYLH5sw.html#essay)：2026，NVIDIA's CEO Jensen Huang Announces Groundbreaking AI Projects at CES 2026 | AI1N
+- [CES 2026 現場：與黃仁勳連線](https://leoskiex.github.io/jensen-huang-cn/video-W8WjR6o1u9I.html#essay)：2026，NVIDIA Live with CEO Jensen Huang from CES 2026
+- [GTC 台北 2026 主題演講（完整回放）](https://leoskiex.github.io/jensen-huang-cn/video-wSp6AiNIrsY.html#essay)：2026，NVIDIA GTC Taipei 2026 Keynote | Full Replay
+- [NVIDIA GTC 2026 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-jw_o0xr8MWU.html#essay)：2026，NVIDIA GTC Keynote 2026
+- [GTC 柏林 2026 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-v-NGxyPjcrE.html#essay)：2026，NVIDIA GTC Berlin 2026 Keynote With CEO Jensen Huang
+- [GTC 2026：發表 Vera Rubin 平台與開放模型](https://leoskiex.github.io/jensen-huang-cn/video-3Dx5RKPxnJQ.html#essay)：2026，NVIDIA GTC 2026 🚀 Jensen Huang Unveils Vera Rubin AI Platform, Open-Source AI Models !
+- [COMPUTEX 2026（台灣）主題演講](https://leoskiex.github.io/jensen-huang-cn/video-JRfBJWggYx8.html#essay)：2026，NVIDIA CEO Jensen Huang Delivers Keynote At Computex 2026 In Taiwan
+- [摩根士丹利 TMT 會議 2026：「算力等於營收」、OpenClaw 與 AI 工廠怎麼付錢](https://leoskiex.github.io/jensen-huang-cn/video-xv7UVAfyebk.html#essay)：2026，Morgan Stanley TMT Conference 2026 | Jensen Huang on AI, Compute, Tokens and the New Global Economy
+- [米爾肯全球會議 2026：與 Becky Quick 談 AI 變得有用、Mythos 與開源防禦、放射科與財富稅](https://leoskiex.github.io/jensen-huang-cn/video-dUFis1dte14.html#essay)：2026，Leading in the Age of AI: A Conversation with NVIDIA CEO Jensen Huang | Global Conference 2026
+- [COMPUTEX 2026（台灣）主題演講](https://leoskiex.github.io/jensen-huang-cn/video-j59Lm-hgBe8.html#essay)：2026，LIVE: Nvidia CEO Jensen Huang Delivers Powerful Computex 2026 Keynote in Taiwan | AI1Z
+- [CES 2026 現場演講](https://leoskiex.github.io/jensen-huang-cn/video-e624tWBQRD0.html#essay)：2026，LIVE: NVIDIA CEO Jensen Huang speaks at CES 2026
+- [GTC 2026 三月（聖荷西）現場主題演講](https://leoskiex.github.io/jensen-huang-cn/video-5zllPdP4nc8.html#essay)：2026，LIVE from San Jose, CA: NVIDIA CEO Jensen Huang at GTC March, 2026
+- [Dreamforce 2026：與 Dario Amodei、西門子 CEO 辯論 AI 未來](https://leoskiex.github.io/jensen-huang-cn/video-YmSzE5hpWiQ.html#essay)：2026，Jensen Huang, Dario Amodei and Siemens CEO Busch Debate AI’s Future at Dreamforce 2026 | AI1G
+- [GTC 2026：Microduck 小機器人成為全場焦點](https://leoskiex.github.io/jensen-huang-cn/video--hsU_0qhaBI.html#essay)：2026，Jensen Huang's Tiny Microduck Robots Steal the Spotlight at NVIDIA GTC 2026
+- [Dreamforce 2026：與 Marc Benioff 對談](https://leoskiex.github.io/jensen-huang-cn/video-eJmR8nPYO5A.html#essay)：2026，Jensen Huang x Marc Benioff at Dreamforce 2026
+- [他在 CES 2026 公布 NVIDIA 最新技術](https://leoskiex.github.io/jensen-huang-cn/video-M8fL0RUmbP0.html#essay)：2026，Jensen Huang reveals Nvidia's latest innovations at CES 2026
+- [NVIDIA GTC 2026：自駕車與機器人的未來](https://leoskiex.github.io/jensen-huang-cn/video-bvg4zdOeFMk.html#essay)：2026，Jensen Huang Reveals the Future of Self Driving Cars and Robots at NVIDIA GTC 2026
+- [CES 2026：發表 Cosmos 實體 AI 與 Alpamo 推理自駕車](https://leoskiex.github.io/jensen-huang-cn/video-c_yhyGhdhgE.html#essay)：2026，Jensen Huang Reveals Cosmos Physical AI and Alpamo Reasoning Autonomous Vehicle at CES 2026 | AI1N
+- [Microsoft Build 2026：與納德拉談「不受計量的智慧」](https://leoskiex.github.io/jensen-huang-cn/video-rASAk00B3JU.html#essay)：2026，Jensen Huang & Satya Nadella on unmetered intelligence | Microsoft Build 2026
+- [CadenceLIVE 2026：與 Anirudh Devgan 談「為 AI 而設計」](https://leoskiex.github.io/jensen-huang-cn/video-Ec6kkQH0Fzo.html#essay)：2026，Jensen Huang & Anirudh Devgan on Design for AI and AI for Design at CadenceLIVE 2026 – Fireside Chat
+- [2026 年度慈善晚宴：與 Juju Chang 對談](https://leoskiex.github.io/jensen-huang-cn/video-9Wy5tgJR-TU.html#essay)：2026，Fireside Chat with Jensen Huang & Juju Chang - 2026 Annual Gala
+- [Dreamforce 2026 完整對談：與 Salesforce CEO Benioff](https://leoskiex.github.io/jensen-huang-cn/video-N2Zekittusw.html#essay)：2026，FULL TALK: NVIDIA CEO Jensen Huang & Salesforce CEO Marc Benioff at Dreamforce 2026 | AI1E
+- [CES 2026 完整演講：大型次世代 AI 計畫](https://leoskiex.github.io/jensen-huang-cn/video-hAId5ByLOxM.html#essay)：2026，FULL SPEECH: NVIDIA's CEO Jensen Huang Unveils Massive Next-Gen AI Projects at CES 2026 | AI1N
+- [COMPUTEX 2026（台北）完整活動：AI PC 革命](https://leoskiex.github.io/jensen-huang-cn/video-VXIKmdtkBCw.html#essay)：2026，FULL EVENT: Nvidia’s Jensen Huang Unveils AI PC Revolution at COMPUTEX 2026 in Taipei | AI1B
+- [Dreamforce 2026：Anthropic、Salesforce 與 NVIDIA 三方會面](https://leoskiex.github.io/jensen-huang-cn/video-ZdzbBFf7i28.html#essay)：2026，FULL EVENT: Anthropic CEO Dario, Salesforce CEO Benioff & Nvidia CEOs Meet at Dreamforce 2026 | AC1E
+- [CES 2026 完整活動：實體 AI 與自動機器人改變產業](https://leoskiex.github.io/jensen-huang-cn/video-UrMnOp2N9Kw.html#essay)：2026，FULL CES 2026 EVENT: NVIDIA CEO Reveals Physical AI and Autonomous Robots Changing Industries | AI14
+- [世界經濟論壇 2026：與黃仁勳對談](https://leoskiex.github.io/jensen-huang-cn/video-hoDYYCyxMuE.html#essay)：2026，Conversation with Jensen Huang, President and CEO of NVIDIA | WEF Annual Meeting 2026
+- [COMPUTEX 2026 NVIDIA 主題演講：極限共同設計與 AI 工廠](https://leoskiex.github.io/jensen-huang-cn/video-LvbUFwNtyPI.html#essay)：2026，COMPUTEX 2026 | NVIDIA Keynote | Extreme Co-Design: Building the AI Factory
+- [發表 NVIDIA RTX Spark｜GTC 台北 2026](https://leoskiex.github.io/jensen-huang-cn/video-11Y3B33oCLE.html#essay)：2026，Announcing NVIDIA RTX Spark | GTC Taipei 2026 Keynote by CEO Jensen Huang
+- [卡內基美隆大學 2026 畢業典禮演講](https://leoskiex.github.io/jensen-huang-cn/video-FZh_0uRgrg4.html#essay)：2026，2026 CMU Commencement Keynote Speaker: Jensen Huang
+- [與馬斯克宣布 xAI 在沙烏地的超大型資料中心](https://leoskiex.github.io/jensen-huang-cn/video-uuummv7TGlQ.html#essay)：2025-12，WATCH: Elon Musk and Nvidia's Jensen Huang Announce Massive xAI Data Center in Saudi Arabia | N18G
+- [美沙投資論壇：川普、馬斯克與黃仁勳同台](https://leoskiex.github.io/jensen-huang-cn/video-8KA2XUXNrac.html#essay)：2025-12，President Trump, Tesla's Elon Musk, & Nvidia's Jensen Huang speak at the US-Saudi Investment Forum
+- [黃仁勳口述歷史](https://leoskiex.github.io/jensen-huang-cn/video-0c8i4T9BSqY.html#essay)：2025-12，Oral History of Jensen Huang
+- [彭博亞洲晨間：與黃仁勳對談樂觀財測](https://leoskiex.github.io/jensen-huang-cn/video-fs3DhRznM6U.html#essay)：2025-12，Nvidia's Upbeat Forecast, A Conversation with CEO Jensen Huang | Bloomberg Daybreak: Asia Edition
+- [華府 CSIS 對談（Yahoo Finance 版）：中國的成本優勢、走私說法、大小寫的國家安全](https://leoskiex.github.io/jensen-huang-cn/video-hypIdkS_aSU.html#essay)：2025-12，Nvidia CEO Jensen Huang holds fireside chat on AI
+- [CSIS 對談：黃仁勳談 AI 五層蛋糕、與中國的競賽、能源與美國再工業化](https://leoskiex.github.io/jensen-huang-cn/video-jpZ0dPsnIWw.html#essay)：2025-12，NVIDIA’s Jensen Huang on Securing American Leadership on AI
+- [「我們同時被中國和美國封鎖，這是史上第一次」](https://leoskiex.github.io/jensen-huang-cn/video-aAQzOTwJUNQ.html#essay)：2025-12，NVIDIA CEO Jensen Huang: ‘We’re Banned in China and the US—First in History!’ | AC1G
+- [中國如何在機器人與 AI 上超前全世界](https://leoskiex.github.io/jensen-huang-cn/video-K4_pm7X58P8.html#essay)：2025-12，NVIDIA CEO Jensen Huang Reveals How China is Outpacing the World in Robotics and AI | AI1G
+- [美沙商業論壇現場：川普、馬斯克與黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-CXF97dfC7a0.html#essay)：2025-12，LIVE: Trump, Elon Musk, and Jensen Huang Speak at US-Saudi Business Forum | AC1G
+- [Joe Rogan Experience #2422](https://leoskiex.github.io/jensen-huang-cn/video-3hptKYix4X8.html#essay)：2025-12，Joe Rogan Experience #2422 - Jensen Huang
+- [與馬斯克談 AI 會怎麼改變工作與生活（美沙論壇）](https://leoskiex.github.io/jensen-huang-cn/video-mssPDPWKDD0.html#essay)：2025-12，Jensen Huang, Elon Musk Reveal How AI Will Transform Work-Life at US-Saudi Investment Forum | AI1G
+- [美沙投資論壇：與馬斯克談 AI、工作的未來與太空](https://leoskiex.github.io/jensen-huang-cn/video-Yars9xmXn28.html#essay)：2025-12，Elon Musk and Jensen Huang Talk AI, Future of Work and Space at US Saudi Investment Forum
+- [彭博科技：談樂觀的財測（Bloomberg Tech）](https://leoskiex.github.io/jensen-huang-cn/video-2i4PPodn2L8.html#essay)：2025-12，Bloomberg Tech Special: Nvidia CEO Jensen Huang on Upbeat Forecast | Bloomberg Tech
+- [彭博《Surveillance》：談樂觀的財測](https://leoskiex.github.io/jensen-huang-cn/video--_fzD5zUwiY.html#essay)：2025-12，Bloomberg Tech Special: Nvidia CEO Jensen Huang on Upbeat Forecast | Bloomberg Surveillance
+- [「銷售完全破表」：獨家專訪](https://leoskiex.github.io/jensen-huang-cn/video-qqYwvEmg8fQ.html#essay)：2025-12，'Off The Charts' Sales | Nvidia CEO Jensen Huang Exclusive Interview (Full Exclusive Interview)
+- [GTC 華盛頓：主題演講（2025-10-28）](https://leoskiex.github.io/jensen-huang-cn/video-xDjbj_sLy_s.html#essay)：2025-10-28，Nvidia CEO Jensen Huang gives a keynote address at the GTC conference in Washington — 10/28/25
+- [倫敦科技週 2025：與英國首相同台](https://leoskiex.github.io/jensen-huang-cn/video-7TXaADD3ElI.html#essay)：2025-06-09，Kier Starmer, Jensen Huang, Poppy Gustafsson at London Tech Week 9th June 2025
+- [GTC 2025 三月主題演講](https://leoskiex.github.io/jensen-huang-cn/video-_waPvOwL9Z8.html#essay)：2025-03，GTC March 2025 Keynote with NVIDIA CEO Jensen Huang
+- [米爾肯全球會議 2025 直播版：黃仁勳與 Michael Milken 談 AI 工業革命與技術鴻溝](https://leoskiex.github.io/jensen-huang-cn/video-rj0xAU-PKcM.html#essay)：2025，🔴 WATCH LIVE: A Conversation with Nvidia CEO Jensen Huang | Milken Institute Global Conference 2025
+- [現代 AI 的思想者：他與 Hinton、LeCun 的願景](https://leoskiex.github.io/jensen-huang-cn/video-0zXSrsKlm5A.html#essay)：2025，The Minds of Modern AI: Jensen Huang, Geoffrey Hinton, Yann LeCun & the AI Vision of the Future
+- [與 NVIDIA 創辦人暨 CEO 對談 AI 的未來](https://leoskiex.github.io/jensen-huang-cn/video-q54RnCUwDuY.html#essay)：2025，The Future of AI with NVIDIA Founder and CEO Jensen Huang
+- [Supermicro COMPUTEX 2025 主題演講：梁見後發表 DLC-2 液冷與資料中心積木方案，黃仁勳上台談推理與 AI 工廠](https://leoskiex.github.io/jensen-huang-cn/video-VOdVO7qMzZs.html#essay)：2025，Supermicro CEO Keynote 2025 | Charles Liang and NVIDIA CEO Jensen Huang | During COMPUTEX 2025
+- [ServiceNow Knowledge 2025：Bill McDermott、黃仁勳與 Acquired](https://leoskiex.github.io/jensen-huang-cn/video-ODc2tv2sP5M.html#essay)：2025，ServiceNow Knowledge 2025 keynote | Bill McDermott Jensen Huang and Acquired Podcast
+- [談 AI 與下一個成長前沿](https://leoskiex.github.io/jensen-huang-cn/video-m1wfJOqDUv4.html#essay)：2025，Nvidia's Jensen Huang on AI & the Next Frontier of Growth
+- [倫敦科技週 2025：與英國首相施凱爾同台談 AI 人才與基礎設施（Bloomberg The Pulse）](https://leoskiex.github.io/jensen-huang-cn/video-SsNS3Xm9ig4.html#essay)：2025，Nvidia's Jensen Huang Talks Up UK's AI Talent at London Tech Week | Bloomberg The Pulse 06/09
+- [與諾基亞 CEO 談合作與 AI 布局](https://leoskiex.github.io/jensen-huang-cn/video-egdwwfTyfyU.html#essay)：2025，Nvidia's Huang, Nokia CEO Talk Partnership and AI Push
+- [NVIDIA GTC 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-t11IVAZhbg0.html#essay)：2025，Nvidia GTC: CEO Jensen Huang delivers keynote address
+- [GTC 2025：他親Self 解釋 Hopper 架構](https://leoskiex.github.io/jensen-huang-cn/video-Ft0idYO_7A4.html#essay)：2025，Nvidia GTC25 Keynote: Jensen Huang, Nvidia’s CEO, explains Hopper
+- [消費端 AI 的採用速度快得驚人](https://leoskiex.github.io/jensen-huang-cn/video-MN1m7CtdUCY.html#essay)：2025，Nvidia CEO: Consumer AI adoption is incredibly fast
+- [「會持續跟川普政府對話」](https://leoskiex.github.io/jensen-huang-cn/video-7uYtbUQDMJQ.html#essay)：2025，Nvidia CEO Jensen Huang: We are going to keep dialogue going with the Trump administration
+- [「參與馬斯克幾乎經手的每一件事」](https://leoskiex.github.io/jensen-huang-cn/video-y2ab3A_pBiY.html#essay)：2025，Nvidia CEO Jensen Huang: Want to be part of almost everything Elon Musk is involved in
+- [談財報、中國、川普與遊戲](https://leoskiex.github.io/jensen-huang-cn/video-KB-TfLWlCOg.html#essay)：2025，Nvidia CEO Jensen Huang talks earnings, China, Trump, and gaming
+- [談 AI、馬斯克與川普](https://leoskiex.github.io/jensen-huang-cn/video-c-XAL2oYelI.html#essay)：2025，Nvidia CEO Jensen Huang on AI, Musk and Trump
+- [GTC 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-RT2oQs0XUtY.html#essay)：2025，Nvidia CEO Jensen Huang delivers keynote speech at 2025 GTC
+- [VivaTech 2025（巴黎）演講](https://leoskiex.github.io/jensen-huang-cn/video-85wA4XJ6164.html#essay)：2025，Nvidia CEO Jensen Huang Speaks at VivaTech 2025 in Paris
+- [「AI 是人類史上最大的商業機會」](https://leoskiex.github.io/jensen-huang-cn/video-91itrckfGO4.html#essay)：2025，Nvidia CEO Huang: AI is the largest business opportunity in history
+- [「毫無疑問」，數位 AI 是支撐所有產業的巨大產業](https://leoskiex.github.io/jensen-huang-cn/video-yURnin6Jzyg.html#essay)：2025，Nvidia CEO Huang: 'No question' digital AI is a giant industry and it will underpin every industry
+- [談新晶片、AI、馬斯克與會見川普](https://leoskiex.github.io/jensen-huang-cn/video-yXKyH4NuqEU.html#essay)：2025，Nvidia CEO Huang on New Chips, AI, Musk, Meeting Trump
+- [「我說過我 30 歲會當上 CEO」：他跟太太搭訕的那句話](https://leoskiex.github.io/jensen-huang-cn/video-NuTZNgrLBJk.html#essay)：2025，NVIDIA's Jensen Huang On How He Wooed His Wife Saying He'll Be CEO By 30, Leaves Students In Splits
+- [CES 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-MC7L_EWylb0.html#essay)：2025，NVIDIA CEO Keynote Livestream | CES 2025
+- [CES 2025：機器人發表](https://leoskiex.github.io/jensen-huang-cn/video-LETO_-keVFg.html#essay)：2025，NVIDIA CEO Jensen Huang Robots Presentation at CES 2025
+- [GTC 巴黎（VivaTech 2025）主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Fr5QvxE9Y8E.html#essay)：2025，NVIDIA CEO Jensen Huang Live GTC Paris Keynote at VivaTech 2025
+- [COMPUTEX 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-TLzna9__DnI.html#essay)：2025，NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2025
+- [GTC 華盛頓 2025 主題演講後的媒體快問快答：DOE 超級電腦、中國市占歸零、AI 泡沫與藍領工作](https://leoskiex.github.io/jensen-huang-cn/video-T-IpJdbLU54.html#essay)：2025，Live: Nvidia CEO Jensen Huang addresses the media after his landmark keynote | DWS News | AI14
+- [APEC 場邊受訪](https://leoskiex.github.io/jensen-huang-cn/video-TNQyOuXkRPw.html#essay)：2025，LIVE: Nvidia CEO Jensen Huang speaks on the sidelines of APEC | REUTERS
+- [GTC 華盛頓 2025 會後媒體問答（DRM News 直播版）：中國市占歸零、DOE 超級電腦與 AI 不是泡沫](https://leoskiex.github.io/jensen-huang-cn/video-gFOMMP-fJ_Q.html#essay)：2025，LIVE: Nvidia CEO Jensen Huang holds media gaggle | DRM News | AI1F
+- [COMPUTEX 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Y82vpJqblY8.html#essay)：2025，LIVE: Nvidia CEO Jensen Huang gives keynote speech at COMPUTEX 2025
+- [VivaTech 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-UmqDYWlPA8c.html#essay)：2025，LIVE: Nvidia CEO Jensen Huang delivers keynote speech at VivaTech 2025
+- [APEC CEO 高峰會：受訪](https://leoskiex.github.io/jensen-huang-cn/video-hheGmCRez_8.html#essay)：2025，LIVE: Nvidia CEO Jensen Huang Addresses Media at APEC CEO Summit 2025
+- [NVIDIA 年度大會主題演講](https://leoskiex.github.io/jensen-huang-cn/video-kH46JCcOG7k.html#essay)：2025，LIVE | NVIDIA CEO delivers keynote at annual conference
+- [CES 2025 主題演講前半段（News18 轉播）：RTX 50 系列、三條擴展定律與代理 AI](https://leoskiex.github.io/jensen-huang-cn/video-2UC69Kea9ys.html#essay)：2025，LIVE Jensen Huang Delivers Keynote Speech | NVIDIA CEO Live | NVIDIA CEO At CES 2025 | News18 | N18G
+- [VivaTech 巴黎 2025：與馬克宏、Mistral AI 談歐洲 AI 主權](https://leoskiex.github.io/jensen-huang-cn/video-T4TI5rZ2dnc.html#essay)：2025，Jensen Huang, Macron, & Mistral AI: Building Europe's AI Sovereignty - Vivatech Paris 25
+- [Computerphile：談 GPU](https://leoskiex.github.io/jensen-huang-cn/video-G6R7UOFx1bw.html#essay)：2025，Jensen Huang on GPUs - Computerphile
+- [ServiceNow Knowledge 2025：與 Bill McDermott 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Iy0KaTmoz14.html#essay)：2025，Jensen Huang and Bill McDermott at the ServiceNow Knowledge25 Keynote
+- [與 Mistral CEO Arthur Mensch 對談：為什麼每個國家都需要自己的 AI 策略](https://leoskiex.github.io/jensen-huang-cn/video-Ww9SkW0Em58.html#essay)：2025，Jensen Huang & Arthur Mensch: Why Every Nation Needs Its Own AI Strategy
+- [劍橋辯論學會 2025 Hawking Fellow](https://leoskiex.github.io/jensen-huang-cn/video-YNshj2oOr3E.html#essay)：2025，Jensen Huang & @NVIDIA | 2025 Hawking Fellow | Cambridge Union
+- [GTC 2025：CUDA 的革命](https://leoskiex.github.io/jensen-huang-cn/video-uHGIVb9piNY.html#essay)：2025，JENSEN HUANG Unveils CUDA Revolution at GTC 2025 | DRM News | AI1F
+- [GTC 2025：量子與 AI 超級電腦的突破](https://leoskiex.github.io/jensen-huang-cn/video-PJ65NEUi5iw.html#essay)：2025，J.Huang Reveals Nvidia’s Quantum And AI Supercomputing Breakthroughs | GTC 2025 | DRM News | AI1F
+- [他希望自己被怎麼記住](https://leoskiex.github.io/jensen-huang-cn/video-7ARBJQn6QkM.html#essay)：2025，How NVIDIA's Jensen Huang Wants to be Remembered
+- [GTC 巴黎 2025：自動駕駛與機器人](https://leoskiex.github.io/jensen-huang-cn/video-NMKNrPi4Jm4.html#essay)：2025，GTC Paris 2025 Keynote (Vivatech) | Nvidia CEO Jensen Hwang on Autonomous Driving and Robotics
+- [GTC 巴黎 2025（VivaTech）：人工智慧](https://leoskiex.github.io/jensen-huang-cn/video-7e6-rLEWs_s.html#essay)：2025，GTC Paris 2025 Keynote (Vivatech) | Nvidia CEO Jensen Huang on Artificial Intelligence
+- [完整主題演講：打造 AI 與全球運算的未來](https://leoskiex.github.io/jensen-huang-cn/video-9AhsOqf7Cfg.html#essay)：2025，FULL KEYNOTE: Nvidia CEO Jensen Huang on Building the Future of AI & Global Computing | AI14
+- [Microsoft Build 2025：與納德拉對談](https://leoskiex.github.io/jensen-huang-cn/video-pBRXRApBQog.html#essay)：2025，Conversation with NVIDIA CEO Jensen Huang: Satya Nadella at Microsoft Build 2025
+- [CES 2025：創辦人暨 CEO 黃仁勳主題演講](https://leoskiex.github.io/jensen-huang-cn/video-AnncPnkBh_Q.html#essay)：2025，Consumer Electronics Show 2025 LIVE | NVIDIA Founder And CEO Jensen Huang CES Keynote | N18G
+- [與 Cisco CEO、Jim Cramer 三方對談](https://leoskiex.github.io/jensen-huang-cn/video-X0QyREoybbY.html#essay)：2025，Cisco CEO Chuck Robbins and Nvidia CEO Jensen Huang sit down with Jim Cramer
+- [CES 2025 主題演講：創辦人暨 CEO 黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-K4qQtPpSn-k.html#essay)：2025，CES 2025 Keynote with NVIDIA Founder and CEO, Jensen Huang
+- [發表 GeForce RTX 50 系列｜CES 2025 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-YBJEiWDPyGs.html#essay)：2025，Announcing GeForce RTX 50 Series | CES 2025 Keynote from CEO Jensen Huang
+- [米爾肯全球會議 2025：與黃仁勳對談](https://leoskiex.github.io/jensen-huang-cn/video-HT8-KPAjpiA.html#essay)：2025，A Conversation with Nvidia CEO Jensen Huang | Global Conference 2025
+- [GTC 2024 三月主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Y2F8yisiS6E.html#essay)：2024-03，GTC March 2024 Keynote with NVIDIA CEO Jensen Huang
+- [NVIDIA 2024 第三季財報電話會議](https://leoskiex.github.io/jensen-huang-cn/video-u4Nt596Ozak.html#essay)：2024，🔴WATCH LIVE: Nvidia Q3 2024 Earnings Call With Jensen Huang | $NVDA
+- [《THE BILLIONAIRES》：與 Reliance 總裁 Ambani 會面](https://leoskiex.github.io/jensen-huang-cn/video-rmJNrPl6OS4.html#essay)：2024，When Nvidia CEO Jensen Huang meets Reliance chief Mukesh Ambani | THE BILLIONAIRES
+- [WIRED 對談：AI 的下一步](https://leoskiex.github.io/jensen-huang-cn/video-H0WxJ7caZQU.html#essay)：2024，What’s Next in AI: NVIDIA’s Jensen Huang Talks With WIRED’s Lauren Goode
+- [GTC 2024「Transforming AI」座談：黃仁勳主持《Attention Is All You Need》作者重聚](https://leoskiex.github.io/jensen-huang-cn/video-hC_qASRcBhU.html#essay)：2024，Transforming AI | NVIDIA GTC 2024 Panel Hosted by Jensen Huang
+- [NVIDIA AI 峰會：與 Reliance 合作為印度的資料創造價值](https://leoskiex.github.io/jensen-huang-cn/video-Krsykmn6HQI.html#essay)：2024，Nvidia-RIL Partnership Will Add Value To India's Data: Jensen Huang Of Nvidia | NVIDIA AI Summit
+- [「NVIDIA 是市場的創造者，不是份額的撿取者」](https://leoskiex.github.io/jensen-huang-cn/video-5ltalI7LBSU.html#essay)：2024，Nvidia's a market maker, not share taker, says CEO Jensen Huang
+- [與 Ambani 對談：AI 重塑產業，與印度成為 AI 強權](https://leoskiex.github.io/jensen-huang-cn/video-D5q4bwrkPBI.html#essay)：2024，Nvidia's Jensen Huang speaks to Mukesh Ambani on AI reshaping industries, India's rise as AI leader
+- [SIGGRAPH 2024：黃仁勳與祖克柏對談開源 Llama、AI 代理與智慧眼鏡](https://leoskiex.github.io/jensen-huang-cn/video-G4DsnGcRhSE.html#essay)：2024，Nvidia's Jensen Huang & Meta's Mark Zuckerberg - SlGGRAPH 2024
+- [創辦人暨 CEO 談 AI 革命](https://leoskiex.github.io/jensen-huang-cn/video-gsPdXHtgSno.html#essay)：2024，Nvidia Founder and CEO Jensen Huang on the AI revolution
+- [「我們正在新一輪工業革命的起點」](https://leoskiex.github.io/jensen-huang-cn/video-AIcZ6z18xMQ.html#essay)：2024，Nvidia CEO Jensen Huang: We are at the beginning of a new industrial revolution
+- [談超強財季、AI、推論與持續的需求](https://leoskiex.github.io/jensen-huang-cn/video-ER7iqeYx9HU.html#essay)：2024，Nvidia CEO Jensen Huang talks blowout quarter, AI, inferencing, ongoing demand, and more
+- [談財報、需求與 Blackwell 晶片](https://leoskiex.github.io/jensen-huang-cn/video-NC5NZPrxbHk.html#essay)：2024，Nvidia CEO Jensen Huang on Earnings, Demand and Blackwell Chip (Full Interview)
+- [與 Jim Cramer 一對一訪談](https://leoskiex.github.io/jensen-huang-cn/video-Fz4mLwW5Rx0.html#essay)：2024，Nvidia CEO Jensen Huang goes one-on-one with Jim Cramer
+- [60 分鐘專訪：支撐整個 AI 的兩兆美元公司](https://leoskiex.github.io/jensen-huang-cn/video-DpQQi2scsHo.html#essay)：2024，Nvidia CEO Jensen Huang and the $2 trillion company powering today's AI | 60 Minutes
+- [COMPUTEX 2024 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-aAup6V7kZ68.html#essay)：2024，Nvidia CEO Jensen Huang Computex Keynote 2024! "i had to re-record the live stream :( "
+- [各國自建 AI 系統會把需求推得更高](https://leoskiex.github.io/jensen-huang-cn/video-uHBFMK6h4Mc.html#essay)：2024，Nvidia CEO Huang Says Nations Seeking Own AI Systems Will Raise Demand
+- [No Priors 第 89 集：黃仁勳談超摩爾定律、AI 工廠與替 xAI 架設十萬 GPU 叢集](https://leoskiex.github.io/jensen-huang-cn/video-hw7EnjC68Fw.html#essay)：2024，No Priors Ep. 89 | With NVIDIA CEO Jensen Huang
+- [NVIDIA AI 峰會：與 Ambani 圍爐對談](https://leoskiex.github.io/jensen-huang-cn/video-nn3O4GCdHxk.html#essay)：2024，NVIDIA's Founder & CEO, Jensen Huang Fireside Chat With Mukesh Ambani | NVIDIA AI Summit | CNBC TV18
+- [加州理工 2024 畢業典禮演講](https://leoskiex.github.io/jensen-huang-cn/video-53iujxhGRsE.html#essay)：2024，NVIDIA CEO Jensen Huang's Caltech 2024 Commencement Speech
+- [SAP Sapphire 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-sQwNp2M1c84.html#essay)：2024，NVIDIA CEO Jensen Huang at SAP Sapphire Keynote
+- [COMPUTEX 2024 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-pKXDVsWZmUU.html#essay)：2024，NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2024
+- [NVIDIA AI 峰會 2024：與 Ambani 圍爐對談（Reliance）](https://leoskiex.github.io/jensen-huang-cn/video-Y_YtQJjBvdk.html#essay)：2024，NVIDIA AI Summit 2024 LIVE | Fireside Chat With Jensen Huang-Mukesh Ambani LIVE | Reliance | N18G
+- [NVIDIA AI 峰會 2024：與 Ambani 圍爐對談](https://leoskiex.github.io/jensen-huang-cn/video-wtT_eD_VYKc.html#essay)：2024，NVIDIA AI Summit 2024 LIVE | Fireside Chat With Jensen Huang And Mukesh Ambani LIVE | N18G
+- [NVIDIA AI 峰會：Ambani 與他的科技對談（生成式 AI）](https://leoskiex.github.io/jensen-huang-cn/video-IZsI1LqqJBY.html#essay)：2024，NVIDIA AI SUMMIT: Mukesh Ambani Tech Talk with Jensen Huang | Generative Artificial Intelligence
+- [戴爾、黃仁勳與 McDermott 談新的 AI 工廠](https://leoskiex.github.io/jensen-huang-cn/video-HcOhAvWF0cc.html#essay)：2024，Michael Dell, Jensen Huang and Bill McDermott on New AI Factories
+- [史丹佛 SIEPR 經濟峰會 2024：與 John Shoven 對談加速運算、AGI 與企業文化](https://leoskiex.github.io/jensen-huang-cn/video-cEg8cOx7UZk.html#essay)：2024，Keynote by NVIDIA CEO Jensen Huang at 2024 SIEPR Economic Summit
+- [NVIDIA AI 峰會 2024：印度能否成為全球 AI 樞紐](https://leoskiex.github.io/jensen-huang-cn/video-QPa1TC4I2r8.html#essay)：2024，Jensen Huang, Mukesh Ambani Discuss India’s Potential As Global AI Hub | Nvidia AI Summit 2024
+- [與 Databricks CEO Ali Ghodsi 對談](https://leoskiex.github.io/jensen-huang-cn/video-SAsoWmMhX3Q.html#essay)：2024，Jensen Huang, Founder and CEO of NVIDIA with Ali Ghodsi, Co-founder and CEO of Databricks
+- [NVIDIA 創辦人暨 CEO 黃仁勳（人物訪談）](https://leoskiex.github.io/jensen-huang-cn/video-lXLBTBBil2U.html#essay)：2024，Jensen Huang, Founder and CEO of NVIDIA
+- [ServiceNow Knowledge 2024 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-t0r-6x3z3Ac.html#essay)：2024，Jensen Huang at the ServiceNow Knowledge24 Keynote
+- [Dreamforce 2024：與 Benioff 談 AI 代理的協作](https://leoskiex.github.io/jensen-huang-cn/video-kfe3ajUYSdc.html#essay)：2024，Jensen Huang and Marc Benioff Discuss AI Agents Collaborating at Dreamforce 2024
+- [奧勒岡州立大學全球未來論壇：黃仁勳與校長 Jayathi Murthy 對談 AI、教育與機器人](https://leoskiex.github.io/jensen-huang-cn/video-6WVbxASaRGk.html#essay)：2024，Global Futures Forum: Q&A with NVIDIA CEO Jensen Huang and OSU President Jayathi Murthy
+- [ai-PULSE：與 Aude Durand 圍爐對談](https://leoskiex.github.io/jensen-huang-cn/video-yuWNb-Iw8vA.html#essay)：2024，Fireside Chat With Jensen Huang and Aude Durand at ai-PULSE
+- [BG2：Bill Gurley 與 Brad Gerstner 對談](https://leoskiex.github.io/jensen-huang-cn/video-bUrCR4jQQg8.html#essay)：2024，Ep17. Welcome Jensen Huang | BG2 w/ Bill Gurley & Brad Gerstner
+- [CadenceLIVE 矽谷 2024：與 Anirudh Devgan 圍爐對談](https://leoskiex.github.io/jensen-huang-cn/video-YUrlLq2CuGM.html#essay)：2024，Anirudh Devgan and Jensen Huang - CadenceLIVE Silicon Valley 2024 - Fireside Chat
+- [Acquired 現場（Chase Center）：與祖克柏、Daniel Ek 同台](https://leoskiex.github.io/jensen-huang-cn/video-KVc7EVfWq3M.html#essay)：2024，Acquired LIVE from Chase Center (with Daniel Ek, Emily Chang, Jensen Huang and Mark Zuckerberg)
+- [完整訪談：誰會塑造 AI 的未來？](https://leoskiex.github.io/jensen-huang-cn/video-iUOrH2FJKfo.html#essay)：2024，A Conversation with the Jensen Huang of Nvidia: Who Will Shape the Future of AI? (Full Interview)
+- [對談：AI 與電力的未來](https://leoskiex.github.io/jensen-huang-cn/video-doJDuLMnaWc.html#essay)：2024，A Conversation with NVIDIA CEO Jensen Huang – The Future of AI and Energy
+- [SIGGRAPH 2024：與祖克柏對談「AI 與圖形是下一個運算平台」](https://leoskiex.github.io/jensen-huang-cn/video-iXK2H2NSNok.html#essay)：2024，2024 SIGGRAPH Keynote: Jensen Huang & Mark Zuckerberg, "AI & Graphics as Next Computing Platform"
+- [SIGGRAPH 2024 主題對談（上）：從 Utah 茶壺到生成式 AI，黃仁勳與 WIRED 的 Lauren Goode](https://leoskiex.github.io/jensen-huang-cn/video-hi2Nrn8otCY.html#essay)：2024，2024 SIGGRAPH Keynote Jensen Huang Part 1
+- [SIGGRAPH 2024 主題演講（下）：AI 與圖形的新運算革命](https://leoskiex.github.io/jensen-huang-cn/video-Tj2iBBp16KE.html#essay)：2024，2024 SIGGRAPH Keynote Jensen Huang CEO Nvidia "AI & Graphics for New Computing Revolution" Part 2
+- [電腦歷史博物館院士頒獎演說（2024）](https://leoskiex.github.io/jensen-huang-cn/video-cHpJUrcH9UA.html#essay)：2024，2024 Computer History Museum Fellow Award Speech - Jensen Huang
+- [談扁平式管理，以及如何把人留在關鍵決策的迴路裡](https://leoskiex.github.io/jensen-huang-cn/video-evQcbeOlvWc.html#essay)：2023-11，Jensen Huang on Leading Nvidia, Developing a Flat Management Style, and Keeping Humans in the Loop
+- [台大 2023 畢業典禮演講](https://leoskiex.github.io/jensen-huang-cn/video-TOXp-Yk_Gsk.html#essay)：2023-05-27，Jensen Huang's National Taiwan University Commencement Speech (2023)
+- [GTC 2023 爐邊對談：黃仁勳與 OpenAI 共同創辦人 Ilya Sutskever 談 GPT-4 與 AI 的未來](https://leoskiex.github.io/jensen-huang-cn/video-I6qQinoY9WM.html#essay)：2023-03，Fireside Chat With Ilya Sutskever and Jensen Huang AI Today and Vision of the Future March 2023
+- [完整訪談：當年押注 AI，如今終於回收](https://leoskiex.github.io/jensen-huang-cn/video-_-wjA4XlBl4.html#essay)：2023，Nvidia CEO Jensen Huang On How His Big Bet On A.I. Is Finally Paying Off - Full Interview
+- [No Priors 第 13 集：黃仁勳談加速運算三十年、CUDA 的取捨與「無知是創業者的超能力」](https://leoskiex.github.io/jensen-huang-cn/video-ZFtW3g1dbUU.html#essay)：2023，No Priors Ep. 13 | With Jensen Huang, Founder & CEO of NVIDIA
+- [NVIDIA 2023 會計年度第四季財報電話會議：DGX Cloud 與生成式 AI 的轉折點](https://leoskiex.github.io/jensen-huang-cn/video-zLjjdlOAJQQ.html#essay)：2023，NVIDIA(NASDAQ: NVDA) CEO Jensen Huang "Accelerating Adoption of Generative AI" Q4 2023 Earnings Call
+- [SIGGRAPH 2023 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Z2VBKerS63A.html#essay)：2023，NVIDIA Keynote at SIGGRAPH 2023
+- [COMPUTEX 2023 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-i-wpzS9ZsCs.html#essay)：2023，NVIDIA Keynote at COMPUTEX 2023
+- [GTC 2023：生成式 AI、metaverse 與機器人](https://leoskiex.github.io/jensen-huang-cn/video-ETunKifUIwE.html#essay)：2023，NVIDIA GTC 2023 Keynote - CEO Jensen Huang on generative AI, the metaverse, robotics
+- [他揭露 AI 與領導的兩把鑰匙](https://leoskiex.github.io/jensen-huang-cn/video-MwiM_nPyx5Y.html#essay)：2023，NVIDIA CEO Jensen Huang Reveals Keys to AI, Leadership
+- [柏林峰會：為 EVE 而做的主題演講](https://leoskiex.github.io/jensen-huang-cn/video-GTJVpPsSwpI.html#essay)：2023，NVIDIA CEO Jensen Huang Berlin Summit for EVE Keynote
+- [NVIDIA CEO 黃仁勳（訪談）](https://leoskiex.github.io/jensen-huang-cn/video-y6NfxiemvHg.html#essay)：2023，NVIDIA CEO Jensen Huang
+- [Strange Loop：領導打造全世界最快 AI 的團隊](https://leoskiex.github.io/jensen-huang-cn/video-h5xY_kRKHxE.html#essay)：2023，Leading the teams behind the world’s fastest AI | Jensen Huang | Strange Loop
+- [紐約時報 DealBook 峰會 2023：AI 的未來](https://leoskiex.github.io/jensen-huang-cn/video-Pkj-BLHs6dE.html#essay)：2023，Jensen Huang of Nvidia on the Future of A.I. | DealBook Summit 2023
+- [IIT 灣區校友大會 2023 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-VhSGmVyKykg.html#essay)：2023，Jensen Huang Keynote at the IIT Bay Area Alumni Conference 2023 Jensen Huang Keynote at the IIT Bay
+- [ITF World 2023 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-wrdqsMqmAig.html#essay)：2023，ITF World 2023 Keynote with NVIDIA CEO Jensen Huang
+- [GTC 2023 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-DiGB5uAYKAg.html#essay)：2023，GTC 2023 Keynote with NVIDIA CEO Jensen Huang
+- [學院院長講座：創辦人暨 CEO 黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-9hzVdV63scU.html#essay)：2023，Dean's Speaker Series | Jensen Huang Founder, President & CEO, NVIDIA
+- [GTC 2022 秋季主題演講](https://leoskiex.github.io/jensen-huang-cn/video-PWcNlRI00jo.html#essay)：2022-09，GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang
+- [GTC 2022 春季主題演講](https://leoskiex.github.io/jensen-huang-cn/video-39ubNuxnrK8.html#essay)：2022，GTC 2022 Spring Keynote with NVIDIA CEO Jensen Huang
+- [GTC 2021：Omniverse、NVIDIA DRIVE 與更多](https://leoskiex.github.io/jensen-huang-cn/video-NvC97c7sXKA.html#essay)：2021-04-12，NVIDIA GTC21 Keynote - CEO Jensen Huang on NVIDIA Omniverse, NVIDIA DRIVE, & More
+- [NVIDIA 2021 第一季財報電話](https://leoskiex.github.io/jensen-huang-cn/video-QL4aZ3VbJ90.html#essay)：2021，NVIDIA Corp NVDA CEO Jensen Huang on Q1 2021 Results
+- [Teratec 主題演講：工業 HPC 革命](https://leoskiex.github.io/jensen-huang-cn/video-kirkvFf5ytI.html#essay)：2021，NVIDIA CEO Jensen Huang’s Teratec Keynote: The Industrial HPC Revolution
+- [GTC 2021 春季主題演講](https://leoskiex.github.io/jensen-huang-cn/video-eAn_oiZwUXA.html#essay)：2021，GTC Spring 2021 Keynote with NVIDIA CEO Jensen Huang
+- [GTC 2021 十一月主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Eva9Cc0SWzA.html#essay)：2021，2021 Keynote with NVIDIA CEO - Jensen Huang [GTC November ]
+- [談完成 70 億美元收購 Mellanox](https://leoskiex.github.io/jensen-huang-cn/video-83IkC9SAAGM.html#essay)：2020，Nvidia CEO talks closing on $7 billion Mellanox deal
+- [COMPUTEX 線上對談：AI 創新讓人類向前](https://leoskiex.github.io/jensen-huang-cn/video-WTOjavnBhss.html#essay)：2020，NVIDIA FOUNDER AND CEO JENSEN HUANG'S #COMPUTEXOnlineTalks 'AI INNOVATION MOVES HUMANITY FORWARD'
+- [NVIDIA 2020 第四季財報電話](https://leoskiex.github.io/jensen-huang-cn/video-5Nv_pZBFF8w.html#essay)：2020，NVIDIA Corporation NVDA CEO Jensen Huang on Q4 2020 Results
+- [「2018 年我們趕上一場完美風暴」](https://leoskiex.github.io/jensen-huang-cn/video-ZkjP4sdmWOs.html#essay)：2019-11，Nvidia CEO: Our business has benefited from a 'perfect storm' in 2018
+- [CES 2019 記者會專訪](https://leoskiex.github.io/jensen-huang-cn/video-V6xDGnWHcqE.html#essay)：2019，Nvidia CEO Jensen Huang unplugged at CES 2019.
+- [CES 2019 記者會](https://leoskiex.github.io/jensen-huang-cn/video-JyMdhW9qPE4.html#essay)：2019，NVIDIA Press Event at CES 2019 with NVIDIA CEO Jensen Huang
+- [GTC 2019 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Z2XlNfCtxwI.html#essay)：2019，GTC 2019 Keynote with NVIDIA CEO Jensen Huang
+- [2019 WMIF：與黃仁勳一對一圍爐對談](https://leoskiex.github.io/jensen-huang-cn/video-0W_OaPa8v7Y.html#essay)：2019，2019 WMIF | 1:1 Fireside Chat: Jensen Huang, CEO, NVIDIA
+- [GTC 中國：主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Tom07EPbzrE.html#essay)：2018-11，GTC China: NVIDIA CEO Jensen Huang Keynote Address
+- [SIGGRAPH 2018 主題演講：發表 Turing 與 Quadro RTX，「世界第一顆光線追蹤 GPU」](https://leoskiex.github.io/jensen-huang-cn/video-MH3mG4IqZkk.html#essay)：2018，SIGGRAPH 2018: NVIDIA Keynote
+- [SIGGRAPH 2018：重新發明電腦圖形](https://leoskiex.github.io/jensen-huang-cn/video-jY28N0kv7Pk.html#essay)：2018，SIGGRAPH 2018 - NVIDIA CEO Jensen Huang - Reinventing Computer Graphics
+- [問答場（第二部）](https://leoskiex.github.io/jensen-huang-cn/video-2O3PXoPMDRc.html#essay)：2018，Nvidia CEO Jensen Huang Q&A part two
+- [問答場（第一部）](https://leoskiex.github.io/jensen-huang-cn/video-d90VLcCLP7k.html#essay)：2018，Nvidia CEO Jensen Huang Q&A part 1
+- [從做電玩到 AI 億萬富翁](https://leoskiex.github.io/jensen-huang-cn/video-RKjxg-gsoZ8.html#essay)：2018，Nvidia CEO Jensen Huang Interview: From Making Video Games to AI Billionaire
+- [RTX 發表會 2018（他親自主持）](https://leoskiex.github.io/jensen-huang-cn/video-rcrKYgGzVZ4.html#essay)：2018，NVIDIA CEO - RTX Conference 2018 - Hosted by Jensen Huang
+- [Gamescom 2018 GeForce 遊戲發表現場](https://leoskiex.github.io/jensen-huang-cn/video-x0JhLJ9_1yE.html#essay)：2018，Livestream of NVIDIA's Jensen Huang at GeForce Gaming Event, Gamescom 2018
+- [2018 世界醫療創新論壇：黃仁勳談「會寫軟體的軟體」、自駕車教會 NVIDIA 的事與醫療 AI](https://leoskiex.github.io/jensen-huang-cn/video-C5a-ByPsoyg.html#essay)：2018，2018 WMIF | 1:1 Fireside Chat: Jensen Huang, CEO, NVIDIA
+- [CES 2017 記者會專訪](https://leoskiex.github.io/jensen-huang-cn/video-EJsRjGLtbwI.html#essay)：2017，Nvidia CEO Jen-Hsun Huang #CES2017 press interview _2
+- [GeForce GTX 1080 Ti 正式發表](https://leoskiex.github.io/jensen-huang-cn/video-L9ZSnI9woWg.html#essay)：2017，GeForce GTX 1080 Ti - Official Launch Presentation from Jen-Hsun Huang
+- [GTC 中國 2017：AI 工具與中國技術夥伴](https://leoskiex.github.io/jensen-huang-cn/video-F3g7A4q0sO8.html#essay)：2017，GTC China 2017: AI Tools and China Technology Partners with NVIDIA CEO Jensen Huang
+- [GTC 2016 開幕主題演講：VR](https://leoskiex.github.io/jensen-huang-cn/video-Z9Og9xtAY3w.html#essay)：2016，GTC 2016 Opening Keynote with Jen-Hsun Huang on VR
+- [GTC 2015 開幕主題演講：視覺運算的躍進](https://leoskiex.github.io/jensen-huang-cn/video-xQhb3C2hQoE.html#essay)：2015，Opening Keynote at GTC 2015: Leaps in Visual Computing
+- [2015：他專訪馬斯克](https://leoskiex.github.io/jensen-huang-cn/video-SXO6E6heklk.html#essay)：2015，Nvidia CEO Jensen Huang Interviews Elon Musk | 2015
+- [GTC 2015：與馬斯克對談](https://leoskiex.github.io/jensen-huang-cn/video-ixZF0WorsmE.html#essay)：2015，NVIDIA CEO Jen-Hsun Huang Chats With Tesla's Elon Musk @ GTC 2015
+- [NVIDIA GAME24 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-qrqf-8KYaS0.html#essay)：2014，NVIDIA GAME24 Jen-Hsun Huang Keynote
+- [GAME24 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-b57f0nR58RI.html#essay)：2014，GAME24 Keynote: NVIDIA CEO Jen-Hsun Huang
+- [Engadget 專訪：執行長黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-JZShrhB7Cr4.html#essay)：2013，The Engadget Interview: NVIDIA CEO Jen-Hsun Huang | Engadget
+- [CES 2013 專訪：執行長黃仁勳](https://leoskiex.github.io/jensen-huang-cn/video-LvlyW1Rx3zE.html#essay)：2013，CES 2013 interview: Jen-Hsun Huang, CEO Nvidia
+- [CES 2012 NVIDIA 記者會](https://leoskiex.github.io/jensen-huang-cn/video-lxWelmLPyRw.html#essay)：2012，Nvidia CEO Jensen Huang Presenting at NVIDIA's CES 2012 Press Conference
+- [SC11 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-XH2nACjk5nE.html#essay)：2012，NVIDIA CEO Jen-Hsun Huang keynote at SC11
+- [GeForce Experience 主題演講（上海 GeForce LAN/NGF）](https://leoskiex.github.io/jensen-huang-cn/video-wWeEPo_YZxA.html#essay)：2012，Jen-Hsun Huang GeForce Experience Keynote from GeForce LAN/NGF Shanghai - 1080p
+- [2011：創業與把 NVIDIA 養大](https://leoskiex.github.io/jensen-huang-cn/video-Bd201sF6z5g.html#essay)：2011，Jensen Huang 2011 | Starting and growing Nvidia
+- [CES 2011 演講](https://leoskiex.github.io/jensen-huang-cn/video-rYMQZdycFnQ.html#essay)：2011，CES 2011: NVIDIA CEO Jen-Hsun Huang Speaks
+- [NVIDIA 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-NxvrpNW_qyE.html#essay)：2010，NVIDIA CEO, Jen-Hsun Huang Keynote
+- [FIRE 2010：共同創辦人暨 CEO](https://leoskiex.github.io/jensen-huang-cn/video-ITdRAPI3RCw.html#essay)：2010，Jensen Huang Co-Founder and CEO of NVIDIA at Future in Review (FIRE) 2010
+- [GTC 2009：揭曉 GT300「Fermi」架構](https://leoskiex.github.io/jensen-huang-cn/video-fYuH2Kl_b98.html#essay)：2009，Nvidia GTC 2009: GT300 "Fermi" architecture unveiled by Jen Hsun Huang (Full Version in HD)
+- [2009 畢業典禮演講](https://leoskiex.github.io/jensen-huang-cn/video-lMW5v7wK7zo.html#essay)：2009，Commencement Ceremony 2009 - Jen-Hsun Huang
+- [與 Morris Chang 對談](https://leoskiex.github.io/jensen-huang-cn/video-u-x7PdnvCyI.html#essay)：2007-10-17，Morris Chang, in conversation with Jen-Hsun Huang
+- [2005 年記者會（自原始母帶修復）](https://leoskiex.github.io/jensen-huang-cn/video-SQCyuG9W4Xo.html#essay)：2005，Nvidia CEO Jensen Huang 2005 Pres Restored from Source Tape
+- [史丹佛大學演講（2003 年 1 月 29 日）](https://leoskiex.github.io/jensen-huang-cn/video-SAYBJKGbq0w.html#essay)：2003-01-29，Jensen Huang at Stanford University - January 29, 2003
+
+引用時請註明出處（影片、日期、時間戳），並以原始影片與逐字稿為準。

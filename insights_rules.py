@@ -1,0 +1,42 @@
+# 員工／競爭者／失敗改用抽取時的 signals（見 build_insights.py），不再重複用關鍵詞
+# 主題／人物／公司關鍵詞規則（只比對黃仁勳原話英文＋AI 中譯初稿；可能誤分，頁面公開規則）
+import re
+THEMES=[
+('ai-factory','AI 工廠與資料中心需求','🏭',r'ai factor|data ?cent|gigawatt|\bgw\b|capex|build.?out|token|inference|infrastructure|資料中心|ai 工廠|推論|基礎建設'),
+('accel','加速運算與 CUDA 平台','⚙️',r'accelerated computing|\bcuda\b|cuda-x|general.purpose computing|moore.s law|cpu|加速運算|摩爾定律'),
+('products','產品世代與量產','🧩',r'blackwell|rubin|hopper|h100|h200|a100|gb\d00|nvl\d|grace|vera|feynman|volta|pascal|ampere|kepler|dgx|in full production|量產|出貨'),
+('supply','台積電、供應鏈與台灣','🇹🇼',r'tsmc|foundry|supply chain|taiwan|morris|packaging|cowos|台積電|供應鏈|台灣|張忠謀'),
+('china','中國與出口管制','🌏',r'china|chinese|export control|huawei|beijing|中國|出口管制|華為'),
+('gov','政府、主權 AI 與政策','🏛',r'sovereign|government|president|trump|biden|administration|regulat|policy|national security|主權|政府|總統|監管|政策'),
+('robotics','機器人與實體 AI','🤖',r'robot|humanoid|physical ai|omniverse|cosmos|groot|isaac|digital twin|機器人|實體 ai|數位孿生'),
+('auto','自駕與汽車','🚗',r'self.driving|autonomous (vehicle|car|driving)|\bav\b|\bcar\b|cars\b|mercedes|drive|自駕|汽車'),
+('gaming','遊戲、PC 與繪圖','🎮',r'geforce|\brtx\b|gaming|gamer|video game|graphics|\bpc\b|dlss|ray tracing|遊戲|玩家|繪圖|光線追蹤'),
+('software','軟體、開源與模型','🧠',r'open.?source|software|nemotron|llama|deepseek|\bmodel(s)?\b|chatgpt|openai|開源|軟體|模型'),
+('jobs','AI 與工作、教育','👷',r'\bjobs?\b|job loss|unemploy|workforce|radiolog|electrician|plumber|teach|student|educat|工作機會|失業|工作|教育|學生'),
+('energy','能源與電力','⚡',r'energy|electricity|power plant|nuclear|\bpower\b|grid|watt|能源|電力|核能|電網'),
+('quantum','量子運算','⚛️',r'quantum|qpu|量子'),
+('health','醫療、生物與科學','🧬',r'drug|biolog|protein|healthcare|medical|genom|science|scientific|醫療|生物|蛋白質|藥|科學'),
+('survival','創業、倒閉與生存','🔥',r'out of business|bankrupt|go(ing)? out of|survive|survival|30 days|founder|start a company|startup|倒閉|生存|活下|創業|創辦'),
+]
+ENT=[ # (中文, 英文, 身分, regex)
+('台積電／張忠謀','TSMC / Morris Chang','晶圓代工夥伴',r'\btsmc\b|morris|台積電|張忠謀'),
+('OpenAI／Sam Altman','OpenAI / Sam Altman','AI 實驗室',r'openai|open ai|sam altman|\baltman\b'),
+('馬斯克','Elon Musk','xAI／Tesla',r'\belon\b|musk|馬斯克'),
+('川普','Donald Trump','美國總統',r'trump|川普'),
+('拜登','Joe Biden','美國前總統',r'biden|拜登'),
+('微軟／納德拉','Microsoft / Satya Nadella','雲端客戶',r'microsoft|satya|nadella|微軟'),
+('Meta／祖克柏','Meta / Mark Zuckerberg','客戶',r'\bmeta\b|zuckerberg|facebook|祖克柏'),
+('Google／DeepMind','Google / DeepMind','雲端客戶／對手',r'google|deepmind|alphabet|谷歌'),
+('亞馬遜／AWS','Amazon / AWS','雲端客戶',r'amazon|\baws\b|bezos|亞馬遜'),
+('英特爾','Intel','對手／夥伴',r'\bintel\b|英特爾'),
+('AMD','AMD','對手',r'\bamd\b|lisa su'),
+('華為','Huawei','中國對手',r'huawei|華為'),
+('DeepSeek','DeepSeek','中國模型',r'deepseek'),
+('孫正義／軟銀','Masayoshi Son / SoftBank','投資方',r'masa|masayoshi|softbank|孫正義|軟銀'),
+('戴爾','Michael Dell / Dell','夥伴',r'\bdell\b|戴爾'),
+('甲骨文／Ellison','Oracle / Larry Ellison','雲端客戶',r'oracle|ellison|甲骨文'),
+('Mercedes','Mercedes-Benz','汽車夥伴',r'mercedes|賓士'),
+('Hinton／Ilya','Geoffrey Hinton / Ilya Sutskever','AI 研究者',r'hinton|ilya|sutskever|alexnet'),
+('Jobs／Apple','Steve Jobs / Apple','',r'steve jobs|\bapple\b|蘋果'),
+('盧特尼克','Howard Lutnick','美國商務部長',r'lutnick'),
+]

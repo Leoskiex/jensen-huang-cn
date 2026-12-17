@@ -1,0 +1,256 @@
+{
+  "generated_at": "2026-12-03T17:50:06+08:00",
+  "tz": "Asia/Taipei (UTC+8)",
+  "model": {
+    "host": "211",
+    "name": "qwen3.6-35b-a3b",
+    "url": "(local)"
+  },
+  "disclaimer": "摘要與原因由本地模型依原文改寫，未新增事實；討論量來自爆文雷達；請以原始連結為準。",
+  "sources": {
+    "aistockmap": {
+      "api": "http://127.0.0.1:8778",
+      "ok": true,
+      "wall": 60,
+      "top": 50,
+      "suppliers": 20,
+      "note": "新聞牆 API 最多回 60 則（標註當日抽樣總數 2496），另合併頭條 50 則與供應商代號篩選 20 則。"
+    },
+    "radar": {
+      "path": "pipeline/input/latest.json",
+      "ok": true,
+      "pool": 63,
+      "theme_pool": 18,
+      "generated_at": "2026-12-03T17:36:22+08:00",
+      "note": "爆文雷達 2026-12-03T17:36:22+08:00；池 63 則，進主題歸納 18 則（去掉加密／非產業且無瓶頸詞的）。舊熱點偵察已停產。本輪只用雷達檔，沒有發文或按讚。"
+    },
+    "news_fetched": 60,
+    "news_keyword_hits": 23,
+    "news_sent_to_model": 0,
+    "news_reused": 23,
+    "reportable": 3,
+    "rejected": 20,
+    "themes": 3,
+    "theme_note": ""
+  },
+  "x_hot": {
+    "as_of": "2026-12-03T17:36:22+08:00",
+    "themes": [
+      {
+        "id": "1b24d71d7dd8f0cd",
+        "title": "八大科技巨頭推動後量子密碼學轉型",
+        "summary": "亞馬遜、Anthropic、蘋果、Cloudflare、Google、微軟、OpenAI、甲骨文及SpaceX聯合聲明支持立即轉向抗量子加密技術，NSA亦建議轉用後量子密碼學以保護國家安全系統。",
+        "posts": 11,
+        "views": 16152120,
+        "views_per_h": 4417147,
+        "links": [
+          {
+            "author": "@AnthropicAI",
+            "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+            "time": "2026-12-03 11:18",
+            "views": 9970969,
+            "excerpt": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 關於轉型至…"
+          },
+          {
+            "author": "@eastdakota",
+            "url": "https://x.com/eastdakota/status/2128329678633287903",
+            "time": "2026-12-03 11:25",
+            "views": 4626602,
+            "excerpt": "別忽視這件事。別低估它。是的，我們確實收到了某件事的簡報。是的，這是件大事。不，我們目前還不能告訴你所有細節。但將加密系統升級至後量子（或許更恰…"
+          },
+          {
+            "author": "@elonmusk",
+            "url": "https://x.com/elonmusk/status/2128358917470318873",
+            "time": "2026-12-03 13:21",
+            "views": 967186,
+            "excerpt": "高速公路營運即將開始 Tesla 剛剛將其在德州奧斯汀的 Robotaxi 服務範圍擴大了 56%，新增 248 平方英里，使總覆蓋面積達到 6…"
+          }
+        ]
+      },
+      {
+        "id": "336214bbd7be62fc",
+        "title": "AI與軟體工具技術創新",
+        "summary": "Forma工具以純Rust重寫無介面3D引擎以解決Blender AI生成模型的問題，另有技術將網頁運行於拋棄式電子菸晶片上，以及小球墜落視頻技能開源。",
+        "posts": 3,
+        "views": 524066,
+        "views_per_h": 31389,
+        "links": [
+          {
+            "author": "@Psalteric",
+            "url": "https://x.com/Psalteric/status/2128150173746389127",
+            "time": "2026-12-02 23:31",
+            "views": 437483,
+            "excerpt": "這個網站是在一支拋棄式電子菸上運行的 不是伺服器 不是樹莓派 就是那種被人們丟進垃圾桶的小東西裡的微小晶片 24mhz 的 arm 核心 3kb…"
+          },
+          {
+            "author": "@s21walker",
+            "url": "https://x.com/s21walker/status/2128250689319244235",
+            "time": "2026-12-03 06:11",
+            "views": 71355,
+            "excerpt": "每次請 AI 用 Blender 做一個 3D 模型，都覺得怎麼這麼重、錯誤又這麼多，這款工具就是答案 原本的 Blender（`bpy`）必須…"
+          },
+          {
+            "author": "@Gorden_Sun",
+            "url": "https://x.com/Gorden_Sun/status/2128158597922349341",
+            "time": "2026-12-03 00:05",
+            "views": 15228,
+            "excerpt": "把这个小球坠落解压视频的技能开源了 基本任意模型都能用，实测DeepSeek 1017效果很好。为了兼容能力弱的模型，缩减了发散性，更多的是提供…"
+          }
+        ]
+      },
+      {
+        "id": "57f29f57cc427916",
+        "title": "Anthropic股權結構與投資關係",
+        "summary": "分析指出若亞馬遜將持有的Anthropic票據轉換為股權，傑夫・貝佐斯、賴瑞・佩吉、謝爾蓋・布林及達里奧・阿莫迪將分別持有特定比例的股權。",
+        "posts": 1,
+        "views": 14507,
+        "views_per_h": 12594,
+        "links": [
+          {
+            "author": "@Yuchenj_UW",
+            "url": "https://x.com/Yuchenj_UW/status/2128354181295882242",
+            "time": "2026-12-03 13:02",
+            "views": 14507,
+            "excerpt": "一個讓人震驚的發現：如果亞馬遜將其持有的 Anthropic 票據全部轉換為股權： - 傑夫・貝佐斯將透過亞馬遜間接持有約 1.9% 的 Ant…"
+          }
+        ]
+      }
+    ]
+  },
+  "news": {
+    "items": [
+      {
+        "id": "6274220a87d85103",
+        "title": "聯發科攜手Ayar Labs，完成多款光學引擎設計定案",
+        "summary": "聯發科攜手Ayar Labs完成多款光學引擎設計定案。",
+        "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%91%E6%94%9C%E6%89%8Bayar-labs-%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E5%85%89%E5%AD%B8%E5%BC%95%E6%93%8E%E8%A8%AD%E8%A8%88%E5%AE%9A%E6%A1%88-024000256.html",
+        "time": "2026-12-03 10:40:00",
+        "origin": "AISTOCKMAP 新聞牆",
+        "source_type": "aistockmap",
+        "verdict": "可報",
+        "reason": "聯發科與Ayar Labs完成多款光學引擎設計定案，涉及CPO實體技術進展。",
+        "bottleneck": "CPO",
+        "x_hot": false,
+        "x_hot_theme": "",
+        "keywords_hit": [
+          "台積電",
+          "先進封裝",
+          "矽光子",
+          "CPO",
+          "玻璃基板",
+          "HBM"
+        ]
+      },
+      {
+        "id": "495f8b0f9aba3d72",
+        "title": "聯發科攜Ayar Labs　完成台積電平台光學引擎設計",
+        "summary": "聯發科與Ayar Labs合作完成台積電平台的光學引擎設計。",
+        "url": "https://www.cna.com.tw/news/afe/202612030037.aspx",
+        "time": "2026-12-03 09:43:30",
+        "origin": "AISTOCKMAP 新聞牆",
+        "source_type": "aistockmap",
+        "verdict": "可報",
+        "reason": "聯發科與Ayar Labs在台積電平台完成光學引擎設計，涉及CPO與矽光子技術。",
+        "bottleneck": "CPO",
+        "x_hot": false,
+        "x_hot_theme": "",
+        "keywords_hit": [
+          "台積電",
+          "先進封裝",
+          "矽光子",
+          "CPO",
+          "玻璃基板",
+          "HBM"
+        ]
+      },
+      {
+        "id": "f678e2de5a3429f4",
+        "title": "M10 CCL 驗證誰過關？台光電穩居首選、台燿被點名無緣輝達名單 - 鏈新聞 ABMedia",
+        "summary": "台光電穩居 M10 CCL 驗證首選，台燿則被點名無緣輝達供應商名單。",
+        "url": "https://abmedia.io/m10-ccl-emc-tuc-nvidia-avl",
+        "time": "2026-12-02 04:33:28",
+        "origin": "AISTOCKMAP 新聞牆",
+        "source_type": "aistockmap",
+        "verdict": "可報",
+        "reason": "新聞提及台光電與台燿在 M10 CCL 驗證上的差異及輝達供應商名單，涉及實體材料供應瓶頸，亦為 X 爆點。",
+        "bottleneck": "其他",
+        "x_hot": false,
+        "x_hot_theme": "",
+        "keywords_hit": [
+          "CCL",
+          "台光電",
+          "台燿",
+          "輝達",
+          "載板"
+        ]
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "6274220a87d85103",
+      "title": "聯發科攜手Ayar Labs，完成多款光學引擎設計定案",
+      "summary": "聯發科攜手Ayar Labs完成多款光學引擎設計定案。",
+      "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%91%E6%94%9C%E6%89%8Bayar-labs-%E5%AE%8C%E6%88%90%E5%A4%9A%E6%AC%BE%E5%85%89%E5%AD%B8%E5%BC%95%E6%93%8E%E8%A8%AD%E8%A8%88%E5%AE%9A%E6%A1%88-024000256.html",
+      "time": "2026-12-03 10:40:00",
+      "origin": "AISTOCKMAP 新聞牆",
+      "source_type": "aistockmap",
+      "verdict": "可報",
+      "reason": "聯發科與Ayar Labs完成多款光學引擎設計定案，涉及CPO實體技術進展。",
+      "bottleneck": "CPO",
+      "x_hot": false,
+      "x_hot_theme": "",
+      "keywords_hit": [
+        "台積電",
+        "先進封裝",
+        "矽光子",
+        "CPO",
+        "玻璃基板",
+        "HBM"
+      ]
+    },
+    {
+      "id": "495f8b0f9aba3d72",
+      "title": "聯發科攜Ayar Labs　完成台積電平台光學引擎設計",
+      "summary": "聯發科與Ayar Labs合作完成台積電平台的光學引擎設計。",
+      "url": "https://www.cna.com.tw/news/afe/202612030037.aspx",
+      "time": "2026-12-03 09:43:30",
+      "origin": "AISTOCKMAP 新聞牆",
+      "source_type": "aistockmap",
+      "verdict": "可報",
+      "reason": "聯發科與Ayar Labs在台積電平台完成光學引擎設計，涉及CPO與矽光子技術。",
+      "bottleneck": "CPO",
+      "x_hot": false,
+      "x_hot_theme": "",
+      "keywords_hit": [
+        "台積電",
+        "先進封裝",
+        "矽光子",
+        "CPO",
+        "玻璃基板",
+        "HBM"
+      ]
+    },
+    {
+      "id": "f678e2de5a3429f4",
+      "title": "M10 CCL 驗證誰過關？台光電穩居首選、台燿被點名無緣輝達名單 - 鏈新聞 ABMedia",
+      "summary": "台光電穩居 M10 CCL 驗證首選，台燿則被點名無緣輝達供應商名單。",
+      "url": "https://abmedia.io/m10-ccl-emc-tuc-nvidia-avl",
+      "time": "2026-12-02 04:33:28",
+      "origin": "AISTOCKMAP 新聞牆",
+      "source_type": "aistockmap",
+      "verdict": "可報",
+      "reason": "新聞提及台光電與台燿在 M10 CCL 驗證上的差異及輝達供應商名單，涉及實體材料供應瓶頸，亦為 X 爆點。",
+      "bottleneck": "其他",
+      "x_hot": false,
+      "x_hot_theme": "",
+      "keywords_hit": [
+        "CCL",
+        "台光電",
+        "台燿",
+        "輝達",
+        "載板"
+      ]
+    }
+  ]
+}
