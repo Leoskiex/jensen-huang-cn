@@ -321,7 +321,7 @@
         a(base + "disclaimer.html", "免責聲明") + (repo ? a(repo, "開源程式碼", ' target="_blank" rel="noopener"') : '<span class="ft-disabled" aria-disabled="true" title="程式碼尚未公開">開源程式碼（即將公開）</span>') +
         a(base + "download.html", "下載語料") + a(base + "llms.txt", "llms.txt") + "</nav>" +
       '<div class="ft-col ft-support"><h2>支持這個專案</h2><p>一個人獨立製作，沒有廣告，也不收費。如果這裡的某篇精讀讓你有所收穫，歡迎請作者喝杯咖啡，讓它一直做下去。</p>' +
-        '<div class="ft-actions">' + ((cfg.DONATE_URL || '').trim() ? '<a class="ft-btn" data-donate href="' + (cfg.DONATE_URL || '').trim().replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">打賞支持</a>' : '') + a(x, "關注 X", ' class="ft-btn ghost" target="_blank" rel="noopener"') +
+        '<div class="ft-actions">' + ((cfg.DONATE_URL || '').trim() ? '<button type="button" class="ft-btn" data-donate aria-haspopup="dialog">請我喝咖啡</button>' : '') + a(x, "關注 X", ' class="ft-btn ghost" target="_blank" rel="noopener"') +
         (gh ? a(gh, "GitHub", ' class="ft-btn ghost" target="_blank" rel="noopener"') : "") + "</div></div>" +
       "</div>" +
       '<div class="ft-bottom"><span>© 2026 Leoskie_L · 非官方站點，與 NVIDIA 及黃仁勳無隸屬關係</span><span>影片與文稿版權歸原權利方所有，本站不託管媒體文件，中文精讀由 AI 改寫，僅供學習參考 · 視頻檔案數據來自 <a href="https://silicon-valley.tech/jensen/" target="_blank" rel="noopener">silicon-valley.tech</a></span></div>' +
@@ -356,8 +356,19 @@
         else modal("jhInstallModal", "安裝為應用程式", "<p>Chrome／Edge：點網址列右側的安裝圖示，或選單裡的「安裝…」「加到主畫面」。</p><p>Safari（Mac）：檔案 → 加入 Dock。iPhone／iPad：點「分享」→「加入主畫面」。</p>");
       } else if (t.closest("[data-donate]")) {
         const u = (cfg.DONATE_URL || "").trim();
-        if (u) window.open(u, "_blank", "noopener");
-        else modal("jhDonateModal", "打賞支持", "<p>謝謝你的支持！打賞連結還在準備中，之後會放在這裡。</p>");
+        if (u) {
+          // 2026-12-17：照 Elon 站 rewardModal 做法，開出 QR 彈窗（QR 由 build_coffee_qr.js 產生）
+          const eu = u.replace(/"/g, "&quot;");
+          modal("jhDonateModal", "謝謝你的支持",
+            '<p class="jh-coffee-sub">每一份咖啡都會變成更多認真校過的精讀</p>' +
+            '<img class="jh-coffee-qr" src="' + base + 'assets/coffee-qr.svg" alt="請我喝咖啡 QR code" width="220" height="220" loading="lazy">' +
+            '<p class="jh-coffee-links">用手機相機掃描，或<a href="' + eu + '" target="_blank" rel="noopener">開啟 Buy Me a Coffee ↗</a></p>' +
+            '<p class="jh-coffee-url"><a href="' + eu + '" target="_blank" rel="noopener">' + eu.replace(/^https?:\/\//, "") + '</a></p>' +
+            '<p class="jh-coffee-act"><a class="ft-btn" href="' + eu + '" target="_blank" rel="noopener">請我喝咖啡</a></p>');
+          const mm = document.getElementById("jhDonateModal"); mm.classList.add("jh-coffee-modal");
+          setTimeout(() => { const c = mm.querySelector(".jh-modal-close"); if (c) c.focus(); }, 0);
+        }
+        else modal("jhDonateModal", "請我喝咖啡", "<p>謝謝你的支持！連結還在準備中，之後會放在這裡。</p>");
       }
     });
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {

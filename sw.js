@@ -1,7 +1,7 @@
 /* 黃仁勳 全訪談 · Service Worker（最小版）
    - assets/ 與圖示：先用快取，背景更新
    - HTML 頁面：網路優先，斷網時回退快取 */
-const VERSION = 'jh-v3';
+const VERSION = 'jh-v4';
 const ASSETS = VERSION + '-assets', PAGES = VERSION + '-pages';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {

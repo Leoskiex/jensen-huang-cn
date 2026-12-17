@@ -9,7 +9,7 @@ window.JH_CONFIG={
   "POSTER_KICKER": "黃仁勳原話",
   "ATTRIBUTION": "—— 黃仁勳",
   "QR_HINT": "長按識別二維碼，看原影片這一刻",
-  /* 打賞連結（Leo 提供後填入）。留空時「打賞支持」顯示為尚未開放。 */
+  /* 請我喝咖啡連結（Buy Me a Coffee）。留空時「請我喝咖啡」按鈕不顯示。 */
   "DONATE_URL": "https://buymeacoffee.com/hamitarouu",
   /* 作者 GitHub（取自 Mac 上 gh 登入帳號）。留空則不顯示。 */
   "GITHUB_URL": "https://github.com/Leoskiex/jensen-huang-cn",

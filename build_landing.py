@@ -133,7 +133,7 @@ def cfg_add(key, val, comment):
     global cfg
     if re.search(r'"%s"\s*:' % key, cfg): return
     cfg = cfg.replace('\n};', ',\n  /* %s */\n  "%s": %s\n};' % (comment, key, json.dumps(val, ensure_ascii=False)), 1)
-cfg_add('DONATE_URL', '', '打賞連結（Leo 提供後填入）。留空時「打賞支持」顯示為尚未開放。')
+cfg_add('DONATE_URL', '', '請我喝咖啡連結（Buy Me a Coffee）。留空時「請我喝咖啡」按鈕不顯示。')
 cfg_add('GITHUB_URL', 'https://github.com/Leoskiex', '作者 GitHub（取自 Mac 上 gh 登入帳號）。留空則不顯示。')
 cfg_add('X_URL', 'https://x.com/Leoskie_L', '作者 X。')
 cfg_add('SOURCE_REPO_URL', '', '本站開源程式碼 repo。留空時頁尾顯示「即將公開」。')
@@ -283,7 +283,7 @@ wr('manifest.webmanifest', json.dumps(man, ensure_ascii=False, indent=2) + '\n')
 sw = """/* 黃仁勳 全訪談 · Service Worker（最小版）
    - assets/ 與圖示：先用快取，背景更新
    - HTML 頁面：網路優先，斷網時回退快取 */
-const VERSION = 'jh-v3';
+const VERSION = 'jh-v4';
 const ASSETS = VERSION + '-assets', PAGES = VERSION + '-pages';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
@@ -326,3 +326,10 @@ exec(open(os.path.join(H, "build_download.py"), encoding="utf-8").read())
 
 # 2026-12-17：GitHub Pages 自訂網域（子網域根目錄）
 wr('CNAME', 'jensen.leoskiex.com\n')
+
+# 2026-12-17：請我喝咖啡 QR（內容＝config.js DONATE_URL），輸出 assets/coffee-qr.svg
+import subprocess as _sp, shutil as _sh
+if _sh.which('node'):
+    _sp.run(['node', os.path.join(H, 'build_coffee_qr.js')], check=True)
+else:
+    print('node not found: keep existing assets/coffee-qr.svg')
