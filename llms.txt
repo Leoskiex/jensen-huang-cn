@@ -1,6 +1,6 @@
 # 黃仁勳 全訪談
 
-> 黃仁勳 2003 年至今的公開影片中文導讀站（非官方，與 NVIDIA 及黃仁勳無隸屬關係）：290 支公開影片＋27 場財報會逐字稿，279 篇 AI 改寫的中文精讀，附帶講者逐字稿與已核對原話。影片與文稿版權歸原權利方所有，本站不託管媒體檔案。
+> 黃仁勳 2003 年至今的公開影片中文導讀站（非官方，與 NVIDIA 及黃仁勳無隸屬關係）：290 支公開影片＋27 場財報會逐字稿，283 篇 AI 改寫的中文精讀，附帶講者逐字稿與已核對原話。影片與文稿版權歸原權利方所有，本站不託管媒體檔案。
 
 ## 主要頁面
 
@@ -38,6 +38,7 @@
 
 ## 中文精讀
 
+- [黃仁勳參議院聽證會全程](https://leoskiex.github.io/jensen-huang-cn/video-r5yzK63EIBc.html#essay)：2026-12-03，Watch: Nvidia CEO Jensen Huang's Full Senate Hearing | WSJ
 - [什麼樣的人格特質，能讓你在 AI 時代成事？](https://leoskiex.github.io/jensen-huang-cn/video-ncoMBc-oj_8.html#essay)：2026-10-23，NVIDIA CEO Jensen Huang: What Quality Will Help You Succeed in the Age of AI?
 - [「不需要新監管」：他在 Dreamforce 反對踩剎車](https://leoskiex.github.io/jensen-huang-cn/video-45e9bed8e5Q.html#essay)：2026-10，“We Don’t Need New Regulations”: Jensen Huang Rejects Calls to Slow AI at Dreamforce | AI1G
 - [Lex Fridman 長訪：在台灣聊 AI、半導體與人生](https://leoskiex.github.io/jensen-huang-cn/video-FGCP2F_7rQk.html#essay)：2026-10，Taiwan w/ Jensen Huang | Lex Fridman
@@ -51,6 +52,7 @@
 - [柏林「投資德國」峰會：與總理梅爾茨共同演說](https://leoskiex.github.io/jensen-huang-cn/video-4e1bkPeMWX8.html#essay)：2026-10，FULL: Friedrich Merz & Jensen Huang Address "Invest in Germany Summit" in Berlin | AI1Z
 - [CNN 專訪：庫珀追問 AI 發展速度是否太快](https://leoskiex.github.io/jensen-huang-cn/video-OikCGINo-K8.html#essay)：2026-10，FULL INTERVIEW: CNN's Anderson Cooper Presses NVIDIA CEO Jensen Huang Over Pace Of AI Development
 - [AI 不是新物種，它是一種軟體](https://leoskiex.github.io/jensen-huang-cn/video-TxyayEjTiZQ.html#essay)：2026-10，AI is not a new species, it's software: Nvidia CEO Jensen Huang
+- [馬斯克與黃仁勳談 AI 安全、超級智慧與美國 AI 未來（全場座談）](https://leoskiex.github.io/jensen-huang-cn/video-KsW3rJLm0lU.html#essay)：2026-10，FULL PANEL: Elon Musk and Nvidia's Huang on AI Safety, Super Intelligence & America’s AI Future|AI1N
 - [與馬斯克、Tom Brown 對談 AI 革命與下一步](https://leoskiex.github.io/jensen-huang-cn/video-388P7IFSpwE.html#essay)：2026-09-29，FULL: Elon Musk, Jensen Huang, Tom Brown Discuss the AI Revolution & What's Next - 09/29/26
 - [G20 圍爐對談：與美國商務部長盧特尼克同台](https://leoskiex.github.io/jensen-huang-cn/video-VrgRI00UPxc.html#essay)：2026-09-02，Commerce Sec. Lutnick and Nvidia CEO Jensen Huang in a fireside chat at G20 meeting — 9/2/2026
 - [他為什麼決定「把OK絆撕掉」：一次談組織與決策](https://leoskiex.github.io/jensen-huang-cn/video-WNmUYyqF2P0.html#essay)：2026-09，Nvidia CEO reveals why he decided to ‘RIP THE BAND-AID OFF’
@@ -72,6 +74,7 @@
 - [日本實體 AI 峰會完整活動](https://leoskiex.github.io/jensen-huang-cn/video-zBGIewmT2aQ.html#essay)：2026-08，Full Event: Nvidia CEO Jensen Huang Joins Japan's Landmark Physical AI Summit | DWS News | AI1F
 - [為什麼企業需要開放的代理系統](https://leoskiex.github.io/jensen-huang-cn/video-Yy3JH6dDugc.html#essay)：2026-07，Jensen Huang: Why companies need open agent systems
 - [美聯社獨家專訪與 Coherent 德州謝爾曼廠動土：黃仁勳談 AI 時代的「新社會規範」與美國再工業化](https://leoskiex.github.io/jensen-huang-cn/video-VU8vRGWMOy4.html#essay)：2026-07，AP EXCLUSIVE: Nvidia CEO Jensen Huang says society needs 'new social norms' in age of AI
+- [打造 NVIDIA 的心態](https://leoskiex.github.io/jensen-huang-cn/video-I4B37S1dyQQ.html#essay)：2026-07，Jensen Huang: The Mindset That Built NVIDIA
 - [COMPUTEX 2026 主題演講後半段直播：RTX Spark 重新發明 PC、Cosmos 3 與 Isaac GR00T 參考人形機器人](https://leoskiex.github.io/jensen-huang-cn/video-2W_bw9pILd0.html#essay)：2026-06，🔴LIVE: Nvidia CEO Huang Delivers Keynote Speech at Computex Show | AC1W
 - [完整訪談：AI 革命、工作流失，以及是什麼在推著他走](https://leoskiex.github.io/jensen-huang-cn/video-XVoyL8rzhWs.html#essay)：2026-06，Nvidia’s Jensen Huang on the AI revolution, job losses and what drives him | Full interview
 - [抵達台灣：AI 算力「就等於營收」](https://leoskiex.github.io/jensen-huang-cn/video-btlcKCMWSKA.html#essay)：2026-06，Nvidia CEO Jensen Huang Arrives in Taiwan, Says AI Compute “Equals Revenues” | AI1G
@@ -141,6 +144,7 @@
 - [COMPUTEX 2026 NVIDIA 主題演講：極限共同設計與 AI 工廠](https://leoskiex.github.io/jensen-huang-cn/video-LvbUFwNtyPI.html#essay)：2026，COMPUTEX 2026 | NVIDIA Keynote | Extreme Co-Design: Building the AI Factory
 - [發表 NVIDIA RTX Spark｜GTC 台北 2026](https://leoskiex.github.io/jensen-huang-cn/video-11Y3B33oCLE.html#essay)：2026，Announcing NVIDIA RTX Spark | GTC Taipei 2026 Keynote by CEO Jensen Huang
 - [卡內基美隆大學 2026 畢業典禮演講](https://leoskiex.github.io/jensen-huang-cn/video-FZh_0uRgrg4.html#essay)：2026，2026 CMU Commencement Keynote Speaker: Jensen Huang
+- [AI Conference 2026 主題演講](https://leoskiex.github.io/jensen-huang-cn/video-Z_5PKPgUQmg.html#essay)：2026，LIVE: Nvidia CEO Jensen Huang Keynote at AI Conference 2026 | AI1E
 - [與馬斯克宣布 xAI 在沙烏地的超大型資料中心](https://leoskiex.github.io/jensen-huang-cn/video-uuummv7TGlQ.html#essay)：2025-12，WATCH: Elon Musk and Nvidia's Jensen Huang Announce Massive xAI Data Center in Saudi Arabia | N18G
 - [美沙投資論壇：川普、馬斯克與黃仁勳同台](https://leoskiex.github.io/jensen-huang-cn/video-8KA2XUXNrac.html#essay)：2025-12，President Trump, Tesla's Elon Musk, & Nvidia's Jensen Huang speak at the US-Saudi Investment Forum
 - [黃仁勳口述歷史](https://leoskiex.github.io/jensen-huang-cn/video-0c8i4T9BSqY.html#essay)：2025-12，Oral History of Jensen Huang

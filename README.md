@@ -26,6 +26,7 @@
 - `assets/`：樣式、前端程式、圖示、設定 `assets/config.js`
 - `feed.xml`、`llms.txt`、`manifest.webmanifest`、`sw.js`：RSS、AI 清單、PWA
 - `download.html`、`internal/data/`：公開的語料下載
+- `internal/missing11/`：2026-12-17 補入的 11 支影片所用的 YouTube 自動字幕與精讀資料
 - `build_*.py`、`restyle_pages.py`：建置腳本。重跑時最後執行 `python3 build_landing.py`（它會依序呼叫 `restyle_pages.py`、`build_analysis.py`、`build_download.py`）
 
 ## 授權
