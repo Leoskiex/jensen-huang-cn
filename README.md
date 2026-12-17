@@ -1,12 +1,12 @@
 # 黃仁勳 全訪談
 
-線上版：<https://leoskiex.github.io/jensen-huang-cn/>
+線上版：<https://jensen.leoskiex.com/>
 
 非官方的繁體中文靜態網站：把黃仁勳 2003 年至今的公開影片與財報電話會議，用中文認真讀一遍。收錄影片頁、中文精讀（AI 改寫）、英文逐字稿、原話搜尋、語錄、預言追蹤、話題趨勢、檔案數據，以及「黃仁勳全訪談分析」。
 
-- RSS 全文訂閱：<https://leoskiex.github.io/jensen-huang-cn/feed.xml>
-- AI／Agent 清單：[llms.txt](https://leoskiex.github.io/jensen-huang-cn/llms.txt)
-- 語料下載：[download.html](https://leoskiex.github.io/jensen-huang-cn/download.html)（`internal/data/` 內的 JSON／CSV：原話、承諾／預測、決策、矛盾候選、人物卡）
+- RSS 全文訂閱：<https://jensen.leoskiex.com/feed.xml>
+- AI／Agent 清單：[llms.txt](https://jensen.leoskiex.com/llms.txt)
+- 語料下載：[download.html](https://jensen.leoskiex.com/download.html)（`internal/data/` 內的 JSON／CSV：原話、承諾／預測、決策、矛盾候選、人物卡）
 
 ## 資料來源
 

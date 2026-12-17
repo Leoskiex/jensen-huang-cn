@@ -283,7 +283,7 @@ wr('manifest.webmanifest', json.dumps(man, ensure_ascii=False, indent=2) + '\n')
 sw = """/* 黃仁勳 全訪談 · Service Worker（最小版）
    - assets/ 與圖示：先用快取，背景更新
    - HTML 頁面：網路優先，斷網時回退快取 */
-const VERSION = 'jh-v2';
+const VERSION = 'jh-v3';
 const ASSETS = VERSION + '-assets', PAGES = VERSION + '-pages';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
@@ -323,3 +323,6 @@ exec(open(os.path.join(H, "build_analysis.py"), encoding="utf-8").read())
 
 # 2026-12-17：公開下載頁（在 build_analysis.py 之後）
 exec(open(os.path.join(H, "build_download.py"), encoding="utf-8").read())
+
+# 2026-12-17：GitHub Pages 自訂網域（子網域根目錄）
+wr('CNAME', 'jensen.leoskiex.com\n')

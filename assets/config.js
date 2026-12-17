@@ -1,8 +1,8 @@
 /* 公開站台網址尚未決定。BASE_URL 留空時，海報 QR 指向該句的 YouTube／原文時間戳連結。
    若之後有固定網址，設成例如 "https://example.com/jensen/"（結尾斜線），QR 改指到本站影片頁。 */
 window.JH_CONFIG={
-  "BASE_URL": "https://leoskiex.github.io/jensen-huang-cn/",
-  "SITE_URL_TEXT": "leoskiex.github.io/jensen-huang-cn",
+  "BASE_URL": "https://jensen.leoskiex.com/",
+  "SITE_URL_TEXT": "jensen.leoskiex.com",
   "SITE_NAME": "黃仁勳 全訪談",
   "COUNTS_LINE": "290 支公開影片 · 27 場財報會 · 中文精讀 · 原話檢索",
   "POSTER_HEADER": "JENSEN HUANG 全訪談",
