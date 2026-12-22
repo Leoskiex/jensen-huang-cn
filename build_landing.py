@@ -36,6 +36,7 @@ for c in cards:
     ty = g(r'<span class="vc-type">(.*?)</span>')
     parts = [re.sub(r'<[^>]+>', '', x).strip() for x in meta.split(' · ')]
     ch = parts[-1] if len(parts) >= 2 and parts[-1] != ty and not re.fullmatch(r'[\d:]+', parts[-1]) else ''
+    ch = html.unescape(ch)  # 2026-12-23：卡片裡的 &amp; 先還原，避免 hero 再 escape 成 &amp;amp;
     vp = rd(f'video-{vid}.html')
     m = re.search(r'<h3 class="essay-sub">(.*?)</h3>', vp, re.S)
     i = vp.find('id="tab-transcript"'); j = vp.find('id="tab-statements"', i)

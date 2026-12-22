@@ -5,7 +5,7 @@
 ## 關於本站
 
 - 網址：https://jensen.leoskiex.com/
-- 範圍：黃仁勳 2003 年至今的公開影片與財報會。290 支公開影片＋27 場財報會，共 283 篇中文精讀。
+- 範圍：黃仁勳 2003 年至今的公開影片與財報會。291 支公開影片＋27 場財報會，共 284 篇中文精讀。
 - 資料來源：影片清單與文稿來自 silicon-valley.tech/jensen 的影片檔案數據；原影片在 YouTube 或原始發布平台。
 - 維護者：Leoskie_L（https://x.com/Leoskie_L）
 - 引用方式：連回各影片頁網址，並以英文原話與時間戳為準。
@@ -16,7 +16,7 @@
 一個把黃仁勳歷年公開訪談、演講、記者會與財報會整理成中文精讀的非官方資料站，附逐字稿、已核對原話、主題、趨勢與原話搜尋。
 
 **收錄多少內容？**  
-290 支公開影片與 27 場財報會；其中 283 篇有中文精讀。另有 7 支影片因沒有字幕或逐字稿，只提供影片（標「尚無文稿」）。
+291 支公開影片與 27 場財報會；其中 284 篇有中文精讀。另有 7 支影片因沒有字幕或逐字稿，只提供影片（標「尚無文稿」）。
 
 **內容可靠嗎？**  
 頁面上標 QUOTE 的英文原話已逐字核對；中譯與中文精讀是 AI 產出，未經人工校對。預言與承諾的兌現狀態全部尚未查證。
@@ -26,13 +26,13 @@
 
 ## 主要頁面
 
-- [首頁](https://jensen.leoskiex.com/)：黃仁勳 全訪談：2003 年至今 290 支公開影片與 27 場財報會逐字稿，283 篇中文精讀，附原話搜尋、主題、趨勢與預言追蹤。非官方站點。
-- [研究總覽／影片目錄](https://jensen.leoskiex.com/overview.html)：黃仁勳全訪談的研究總覽與影片目錄：依年份、頻道、主題瀏覽 290 支公開影片與 27 場財報會，並標出有中文精讀的場次。
+- [首頁](https://jensen.leoskiex.com/)：黃仁勳 全訪談：2003 年至今 291 支公開影片與 27 場財報會逐字稿，284 篇中文精讀，附原話搜尋、主題、趨勢與預言追蹤。非官方站點。
+- [研究總覽／影片目錄](https://jensen.leoskiex.com/overview.html)：黃仁勳全訪談的研究總覽與影片目錄：依年份、頻道、主題瀏覽 291 支公開影片與 27 場財報會，並標出有中文精讀的場次。
 - [搜尋原話](https://jensen.leoskiex.com/search.html)：搜尋黃仁勳的英文原話與 AI 中譯初稿，共 5,078 句已核對原話，可跳到影片時間戳或財報會逐字稿段落。
 - [語錄](https://jensen.leoskiex.com/quotes.html)：黃仁勳原話語錄：5,078 句已核對的英文原話，可依主題、年份篩選，並生成語錄海報；每句附影片、日期與時間戳。
-- [黃仁勳全訪談分析](https://jensen.leoskiex.com/themes.html)：黃仁勳全訪談分析：從 290 支公開影片與 27 場財報會的原話，看他說法的一致性、預言與承諾、公開場合與財報會的口徑差，以及重複出現的核心信念。不下定論。
+- [黃仁勳全訪談分析](https://jensen.leoskiex.com/themes.html)：黃仁勳全訪談分析：從 291 支公開影片與 27 場財報會的原話，看他說法的一致性、預言與承諾、公開場合與財報會的口徑差，以及重複出現的核心信念。不下定論。
 - [話題趨勢](https://jensen.leoskiex.com/trends.html)：黃仁勳話題趨勢：把 5,078 句已核對原話按年份攤開，看 AI 工廠、中國、台積電、失敗、員工等話題何時升溫、何時降溫。
-- [檔案數據](https://jensen.leoskiex.com/stats.html)：用數字看黃仁勳：290 支公開影片＋27 場財報會、5,078 句已核對原話，依年份、頻道、證據等級與常用詞統計。
+- [檔案數據](https://jensen.leoskiex.com/stats.html)：用數字看黃仁勳：291 支公開影片＋27 場財報會、5,078 句已核對原話，依年份、頻道、證據等級與常用詞統計。
 - [預言與承諾追蹤](https://jensen.leoskiex.com/predictions.html)：黃仁勳預言與承諾追蹤：943 筆去重後的承諾、預測與聲稱，附說出時間與可驗證條件；全部尚未逐條查證（Not checked）。
 - [人物卡](https://jensen.leoskiex.com/cards.html)：黃仁勳人物卡：每張依「觀察 → 證據 → 反例 → 推論強度」整理，引用已核對原話，不做心理診斷。
 - [時間軸](https://jensen.leoskiex.com/timeline.html)：黃仁勳時間軸：依年份排列人物卡證據與承諾候選事件，連回各影片的原話。
@@ -66,6 +66,15 @@
 - [創業、倒閉與生存](https://jensen.leoskiex.com/theme-survival.html)：69 句原話 · 42 支影片／財報會。依年份由新到舊，全部是 QUOTE（中譯為 AI 初稿）。
 
 ## 中文精讀（依頁面）
+
+### No Priors 年度對談：用行動重建信任、保留所有權的新商業模式與接班規劃
+
+- 頁面：https://jensen.leoskiex.com/video-RW2ExRs1U3o.html
+- 日期／來源：2026-12-22 · No Priors: AI, Machine Learning, Tech, & Startups
+- 原標題：A Conversation with Jensen Huang: Rebuilding Trust Through Action
+- 原影片：https://www.youtube.com/watch?v=RW2ExRs1U3o
+- 摘要：2026 年 12 月 22 日上架的 No Priors 年度對談，約 39 分鐘，兩位主持人與黃仁勳談 NVIDIA 這一個月的風波與下一步。黃仁勳開場承認自己犯了「deep personal mistakes」，說因為 NVIDIA 的地位，私事沒有停留在私人層面，傷害了公司與員工；被問到是否回來時，他說「I'm 100% back」。他重申 AI 是一場完整的工業革命，美國要在五層蛋糕的每一層領先。本集最具體的新訊息是商業模式：對非常信任的夥伴照樣賣，但「wherever there are questions」，NVIDIA 會在整個供應鏈保留技術所有權，從賣改成租。他也說明董事會推動設立直接向董事會報告的 chief compliance officer、首次雇用情報界資深人員、提高實體安全層級，以及不設 heir apparent、改設 interim chief operating team 的接班安排。這支字幕沒有講者標記，誰說的依上下文判斷。
+- 段落：公開談私事、回歸與美國要贏每一層、國家安全職責與保留所有權的新模式、法遵長、情報人才與全生命週期管控、開源資安與 NVIDIA 開源模型布局、公司架構、接班規劃與分散式管理
 
 ### 黃仁勳參議院聽證會全程
 

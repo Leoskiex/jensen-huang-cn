@@ -1,0 +1,697 @@
+# A Conversation with Jensen Huang: Rebuilding Trust Through Action
+
+- Channel: No Priors: AI, Machine Learning, Tech, & Startups
+- Date: 2026-12-22
+- URL: https://www.youtube.com/watch?v=RW2ExRs1U3o
+- Transcript source: YouTube captions via yt-dlp (subtitle track 'en', listed under Available subtitles); language: en; no speaker labels
+
+---
+
+[00:00:05] Hi, listeners.
+[00:00:06] Welcome back to No Priors.
+[00:00:08] Today, I'm here with Jensen Huang and Gavin Baker for a special episode where
+[00:00:12] we talk about NVIDIA, second chances, the importance of chips, models,
+[00:00:18] and the entire AI stack to national security, and the next chapter of one
+[00:00:22] of America's most important companies.
+[00:00:25] Welcome, Jensen.
+[00:00:26] Jensen, welcome back to No Priors, our annual episode.
+[00:00:30] Thank you for doing this.
+[00:00:30] I'm so happy to be here with you.
+[00:00:32] I'm so happy to see you guys.
+[00:00:33] Thank you.
+[00:00:34] Uh, it's been quite a month for you and NVIDIA.
+[00:00:37] What do you have to say about all of it?
+[00:00:41] Humbled.
+[00:00:42] I, I've made deep mistakes, deep personal mistakes in my life.
+[00:00:48] I was unfaithful to my wife-
+[00:00:54] I'm ashamed to have affairs And, um, I hurt my wife, I hurt my family, I hurt
+[00:01:05] the people I love the most in the world.
+[00:01:08] And because of who NVIDIA is, um, my personal mistakes didn't stay
+[00:01:15] personal, and as a result, it hurt our company, it hurt our employees.
+[00:01:24] Um, so many people that worked so hard to build this company with me.
+[00:01:29] The American public, you know, people who have come to count on me and
+[00:01:34] count on our company and depend on us.
+[00:01:36] Uh, the pain and suffering that I've caused, and, um, uh, I've learned,
+[00:01:44] I've learned an extraordinary lesson and, you know, at this point, I need
+[00:01:48] to channel all of that, all, all of everything I've learned, uh, into becoming
+[00:01:54] the best father I can be, the best husband I can be, and the best leader
+[00:01:58] I can be, and I'm determined to do it.
+[00:02:01] And you're back.
+[00:02:02] I'm 100% back.
+[00:02:05] Uh, you have said that one of the most important things for you in this period
+[00:02:09] is thinking deeply about, you know, what it means to help America win AI and what
+[00:02:15] it means to help society win with AI.
+[00:02:17] Uh, what does that mean to you?
+[00:02:19] It's such an extraordinary thing that we're going through.
+[00:02:22] As we know, all, all three of us, we've been there since the very beginning
+[00:02:27] and watched this industry grow.
+[00:02:29] This is, this is a once in a multi-generation opportunity for
+[00:02:33] our country, and AI is not just a technology, it's a con- complete
+[00:02:39] industrial revolution, and I've described it as a five-layer cake.
+[00:02:43] And our country needs to benefit, has the opportunity to incredibly
+[00:02:49] benefit across the entire stack.
+[00:02:52] We're gonna be able to invest in sustainable energy
+[00:02:54] like no time in history.
+[00:02:56] Um, we're, uh, we're gonna-- we're lead in chips today.
+[00:03:00] I'm determined, NVIDIA's determined to continue to drive our leadership, and
+[00:03:03] we're gonna pull ahead, and we're gonna be the world's leader in this area.
+[00:03:07] Um, but we have to lead in chips.
+[00:03:08] We have to lead in every single layer.
+[00:03:09] And what does that mean?
+[00:03:11] And so I-- the way that-- the way I think about it is, is, um, uh, every
+[00:03:16] single layer, uh, depends on every other layer to succeed, but every single
+[00:03:20] layer has to go win around the world.
+[00:03:22] We want America's AI tech stack, chip stack to be eighty percent of the
+[00:03:27] world, ninety percent of the world.
+[00:03:28] We want the, uh, AI clouds and data centers to represent
+[00:03:32] ninety percent of the world.
+[00:03:33] We want, uh, the AI models, whether it's closed or open,
+[00:03:36] ninety percent of the world.
+[00:03:38] Uh, we want, uh, a hundred percent of our American companies, whether it's
+[00:03:43] established companies from a hundred and fifty years ago, uh, uh, or companies that
+[00:03:48] were built a hundred and fifty days ago.
+[00:03:49] Uh, we want every single one of these companies to benefit from AI.
+[00:03:54] And so I think when we-- if we think holistically- And we think about advancing
+[00:04:00] AI for the entire nation, not just the tech sector, not just thr- two or three
+[00:04:05] companies well-known for AI, um, but think about holistically the entire country.
+[00:04:10] I think this, this is a way for us to bring everybody along.
+[00:04:13] One of the areas that I'm most excited about it was we're
+[00:04:15] also reshaping the economy.
+[00:04:19] The American economy has largely moved towards information workers.
+[00:04:23] We have an opportunity to reshape United States so that we're a country of builders
+[00:04:27] again, building chips, building computers, building data centers, building robots,
+[00:04:31] building, you know, incredible systems, building rockets, building incredible
+[00:04:35] things, building ships, building all of the things that we used to build.
+[00:04:39] Um, and we can be builders again.
+[00:04:41] And I think using, leveraging, standing on the shoulders of the
+[00:04:45] AI revolution, I think we have an opportunity to do all of that.
+[00:04:48] I think one of the things that happens because the narrative becomes so focused
+[00:04:52] on a few companies that are amazing and very influential and innovative,
+[00:04:57] innovative training models, is that people think that's all there is when
+[00:05:00] there really is an economy-wide upgrade.
+[00:05:02] It's really true.
+[00:05:03] For example, uh, who, who would've thought that AI is a manufacturing problem?
+[00:05:09] You're manufacturing intelligence.
+[00:05:11] Of course, the, the-- what is output is mathematics.
+[00:05:14] Um, but in the final analysis, you're producing it, and you're producing
+[00:05:17] it twenty-four/seven because people are using intelligence across every
+[00:05:21] single segment of society, across all these different industries.
+[00:05:25] And so we have the opportunity now to rebuild United States into a manufacturing
+[00:05:30] country again, and I-- that's exciting.
+[00:05:32] And who would've thought it would be the best thing in literally fifty years
+[00:05:35] for blue-collar jobs, for hardworking construction people, ele-electricians?
+[00:05:39] I wouldn't have thought it.
+[00:05:40] Exactly.
+[00:05:41] Millions of jobs created.
+[00:05:43] And, and m-many of these jobs are in small communities, and we have to do
+[00:05:47] a really good job, uh, being part of their communities when we go there.
+[00:05:51] Uh, there's a lot of things that we could do better partnering with
+[00:05:54] them, but I think the incredible thing is we're creating jobs.
+[00:05:57] We're bringing the whole country with us.
+[00:05:59] This is-- AI is, is exactly right, not just a few technology companies.
+[00:06:05] This is industrial revolution across every single sector, and
+[00:06:09] we're gonna bring everybody along.
+[00:06:10] W-what is Nvidia's, um, job in national security?
+[00:06:14] Is it to deliver winning chips?
+[00:06:16] Is it compliance?
+[00:06:17] Is it coming up with new technologies and business models?
+[00:06:20] What do you see as the responsibility of the company?
+[00:06:22] Yeah, that's a g-great question.
+[00:06:24] I, I think it's all of that, actually, and they have to go hand in hand.
+[00:06:27] One of the most important things that we could do to be a great American
+[00:06:32] company, uh, to contribute to the American national security, economy, industry,
+[00:06:40] the most important thing we could do is stay at the frontier To build the
+[00:06:44] world's best technology, to build the technology that the whole world needs.
+[00:06:48] That is our single greatest responsibility and it's our superpowers.
+[00:06:52] I'm s- I'm incredibly proud about that, and, and, um, I'm so proud of the, the
+[00:06:57] company and, and the incredible talent.
+[00:06:59] And you'll keep doing it?
+[00:06:59] Absolutely.
+[00:07:01] We're gonna keep doing it and even pull ahead.
+[00:07:04] And, and, um, I, I-- that, that is the reason why I wanna come back, so
+[00:07:11] I can push that, I can drive that.
+[00:07:13] Um, we have amazing talent in, inside the company, and, and, uh,
+[00:07:19] uh, they, they do amazing things.
+[00:07:21] I've got an incredible management team.
+[00:07:23] Uh, but together we do, we do miracle.
+[00:07:25] And, and, and so I, I wanna d-- that's our most important
+[00:07:28] thing is drive the technology.
+[00:07:31] Um, but it's also important to recognize that, that as part of the chip
+[00:07:35] industry, the, the supply chain of the computer industry is vast and complex.
+[00:07:43] It's a multi-trillion dollar industry.
+[00:07:45] It's one of the largest industries in the world, and it will be absolutely
+[00:07:47] the largest industry in the world.
+[00:07:49] And so the supply chain is complex, it's diverse.
+[00:07:53] And, and so the question then is: How do we, on the one hand, be fully
+[00:08:00] compliant with export controls, but ensure that downstream from us, that
+[00:08:08] we can help to ensure- It's export control compliance so that overall
+[00:08:14] our nation's security is protected.
+[00:08:17] And, and so this is where a business model, um, can make a big difference.
+[00:08:23] You know, because back in the old days, today, we would
+[00:08:26] sell, we would sell our chip.
+[00:08:28] We know our customers.
+[00:08:29] We, we, we, uh, uh, sell to only customers we should and, and, and, uh,
+[00:08:34] we sh- we only sell to customers who comply also with the export controls.
+[00:08:38] But as, as that responsibility gets passed on, um, there's, there's leakages as the
+[00:08:45] technology that we build is valuable.
+[00:08:46] And so we, we can do a better job, um, help as an industry.
+[00:08:51] We-- You know, I think we'll, we're gonna take, we're gonna be the exemplar.
+[00:08:55] Um, I'm gonna drive this forward, but I'm fairly certain that the whole
+[00:08:59] technology industry, chip industry will also have to support this.
+[00:09:03] And so what's gonna happen is, instead of we'll sell chips to the very
+[00:09:08] trusted of American partners and the, the very trusted of global partners.
+[00:09:15] But wherever there's questions, wherever there are questions, we will
+[00:09:20] retain ownership of our technology through the entire supply chain.
+[00:09:24] And so that is the big change in the business model.
+[00:09:27] There's incredible implications associated with all of that.
+[00:09:30] But, um, if I never lose control, if I never pass on the ownership
+[00:09:37] of the technology, I will be able to monitor it for its entire life.
+[00:09:41] And Jensen, this new business model is very-- it's powerful
+[00:09:44] for American national security.
+[00:09:46] It lets, lets you exert a lot more control.
+[00:09:49] But what does it mean for shareholders?
+[00:09:50] Can you talk about that?
+[00:09:51] Rather than selling
+[00:09:52] the product, we're essentially going to be renting the product.
+[00:09:56] And so the benefit, the benefit, of course, from a national security
+[00:09:59] perspective, if we own the asset, so we'll know exactly where the asset is physically
+[00:10:04] and digitally for its entire life.
+[00:10:07] And that's really the foundation.
+[00:10:08] That's the first thing, the first reason why we do it.
+[00:10:11] Of course, for our shareholders, for our customers, for the ecosystem,
+[00:10:14] um, we've lowered the bar for the amount of capital that's necessary
+[00:10:18] to deploy large infrastructure for all of our ecosystem partners.
+[00:10:23] And for our shareholders, we can monetize our computing for a much
+[00:10:27] longer time You know, as you know, NVIDIA's computing is versatile.
+[00:10:31] It could be used for a lot of different types of things, so s-super diversified.
+[00:10:35] Um, it's fungible.
+[00:10:37] It's, you know, you could use all kinds of different models, and the
+[00:10:40] durability of it's so long because we keep upgrading it with software.
+[00:10:44] And so all of that technology is gonna come to bear in the way we think about
+[00:10:49] deploying this, and we'll be able to, to, um, uh, uh, monetize the value over
+[00:10:54] a much longer per-longer period of time.
+[00:10:56] You know, my, my estimates is that for our shareholders,
+[00:10:59] it's gonna turn out fantastic.
+[00:11:00] Um, most importantly, for national security, it's, it's gonna be vital.
+[00:11:04] And you're gonna build a big recurring
+[00:11:06] revenue business.
+[00:11:07] We're gonna build a b- yeah.
+[00:11:08] We're gonna build one of the largest recurring revenues
+[00:11:11] businesses in the world, hopefully.
+[00:11:12] You mentioned, um, you know, the intersection of AI with national security.
+[00:11:18] You've obviously got a central role in that now.
+[00:11:20] What do you have to say about that?
+[00:11:22] NVIDIA went from being a technology company, a
+[00:11:25] fast-growing technology company.
+[00:11:27] We transitioned into a critical infrastructure company, a company that
+[00:11:32] the entire industry depends on, hundreds of thousands of companies depend on,
+[00:11:36] United States depends on, but many other countries outside United States depend on.
+[00:11:40] We are critical infrastructure for the world's intelligence, world's computing.
+[00:11:46] We have to take that with an elevated sense of responsibility.
+[00:11:51] Um, obviously, a lot of people depend on us.
+[00:11:53] And so, uh, whether it's, whether it's in, in creating a company, uh, that is
+[00:11:58] resilient and, and, um, uh, uh, able to support, uh, the responsibilities
+[00:12:04] that we're now part of, uh, and be part of, uh, America's national security.
+[00:12:09] You know, we've always, um, prided ourselves in complying with the law and
+[00:12:13] export controls and being compliant with that, but that's just the beginning.
+[00:12:17] That's the first step of helping our country protect our national security.
+[00:12:21] And, you know, one of the things that I'm really, really proud of is
+[00:12:24] the new ideas that we're doing with respect to how we build our products,
+[00:12:29] how we deliver our products, and how we monitor and control our products
+[00:12:33] all the way through the supply chain.
+[00:12:35] And so there's a lot to talk about there and, um, but we're-- everything from new
+[00:12:40] capabilities with our people, uh, new systems inside our company that build
+[00:12:44] upon, uh, culture to even new business pros- new business models and products.
+[00:12:49] A lot of companies, they have a chief compliance officer.
+[00:12:52] Mm-hmm.
+[00:12:52] Um, you guys need to do more than that and also rebuild more trust than that.
+[00:12:58] Like, what, what do you have to do here?
+[00:13:01] You know, we, we, um, we-- well, first of all, we're gonna
+[00:13:03] rebuild trust through action.
+[00:13:05] Um- The board has, has, uh, instituted and kicked off some
+[00:13:11] really, really wise things.
+[00:13:13] We're gonna have a chief compliance officer.
+[00:13:15] The compliance organization is gonna sit across every single organization,
+[00:13:19] reports directly to the board, also sits on a management team.
+[00:13:22] Um, it's gonna encompass every aspect of compliance, from behavioral
+[00:13:27] compliance to national security and export control compliance
+[00:13:31] and, and every aspect in between.
+[00:13:34] Uh, that's, that's a really important function I'm very, very proud of, and
+[00:13:37] that's been, that's been kicked off.
+[00:13:39] Uh, our company Also needs to partner more closely with the US government
+[00:13:46] in the area of intelligence.
+[00:13:48] And so for the fir-fir-very first time, we have, we have a, a really
+[00:13:52] experienced veteran-veterans from, from the intelligence, intelligence
+[00:13:57] community, and they're very, very good and, uh- As employees … as employees.
+[00:14:01] And we have a small team that's gonna grow, and they're gonna, they're gonna
+[00:14:04] partner with the US government so that, so that we can keep an eye out, um,
+[00:14:08] and we can partner together, uh, to either, either, um, uh, detect and, uh,
+[00:14:13] keep the company out of ha-harm's way.
+[00:14:15] That's job one.
+[00:14:16] Uh, to make sure that, that, um, uh, if there are concerns, uh, that
+[00:14:20] we see about end use that we could, uh, report it to, uh, to the US
+[00:14:25] government and, and let them decide how they wanna handle the situation.
+[00:14:28] But a lot of, a lot of information sharing because the world is large.
+[00:14:32] We can help the US government with information.
+[00:14:36] Oh, that's new.
+[00:14:37] Uh, the, the escalation of security.
+[00:14:40] Uh, we used to put security in deep into organization somewhere.
+[00:14:44] Physical security matters a lot to our company.
+[00:14:46] We now have assets that we will have to keep an eye on for decades, including
+[00:14:51] all the way through its disposition.
+[00:14:53] Um, and so physical security matters a lot.
+[00:14:55] Physical sec-security of, of us, the employees, something that we
+[00:14:59] have to take a lot more seriously.
+[00:15:01] Um, uh, physical and, uh, physical and phys-
+[00:15:04] Sorry.
+[00:15:04] When you say disposition, you mean you can't just, uh, trust, for example, that
+[00:15:09] a, a, a customer, um, has said an Nvidia chip or an Nvidia system is end of life
+[00:15:16] and leave it there if it's that important?
+[00:15:18] Exactly.
+[00:15:18] A thousand companies who are part of our supply chain that delivers the chips.
+[00:15:23] Um, and even suppliers that we don't see because there are suppliers of suppliers
+[00:15:27] of suppliers, um, and that supply chain, after we're done producing our product,
+[00:15:31] which is now valuable, um, it goes through a supply chain that's also really,
+[00:15:35] really long, ultimately to the end user.
+[00:15:37] Um, w-we, we just have to be much more thoughtful about how to
+[00:15:41] control every, every aspect of it.
+[00:15:43] And, and I think the most important aspect of it is when the technology finally
+[00:15:48] works, you don't have to control the chemicals and the packages and things
+[00:15:50] like that, but when the technology finally works, we have to make sure that we
+[00:15:55] control it all the way through the supply chain to the end user through its life.
+[00:16:01] And so that's what our new business model is gonna enable us to do.
+[00:16:05] And so the company needs experts.
+[00:16:06] Uh, we need expertise that we didn't have before in intelligence
+[00:16:09] community, compliance officers.
+[00:16:11] Um, our cybersecurity is gonna get a lot stronger.
+[00:16:14] Our, our physical security is gonna get a lot stronger Um, there's a whole
+[00:16:19] new area that, you know, NVIDIA's N-NVIDIA's gonna be a frontier
+[00:16:22] AI model company, as you know.
+[00:16:24] We're frontier not just in language, we're frontier in physical AI,
+[00:16:28] robotics technology, biology, transportation, and so we're f- we're
+[00:16:33] frontier in so many different areas.
+[00:16:35] One of the areas that, that we're gonna, we're gonna do as well is just make m-
+[00:16:39] also en-enable our board to, to be deeply able to monitor and, and, and ov-oversee
+[00:16:45] our AI safety tech-- our AI safety work, um, compliance organizations across the
+[00:16:50] entire stack inside our company, um, external auditors, and so on and so forth.
+[00:16:55] And so all of that is-- needs to get enhanced as well.
+[00:16:58] And so I think NVIDIA's, NVIDIA's, you know, transformation from that
+[00:17:06] Technology startup in the last several years, uh, just it, it--
+[00:17:11] the transformation is so profound.
+[00:17:13] Um, and, and I'm proud of it on the one hand.
+[00:17:16] Uh, our employees have, have done something extraordinary.
+[00:17:20] Um, but our responsibility and the dependency that the world has on
+[00:17:24] us, um, also is something that we have to take very, very seriously.
+[00:17:28] Can-- I w- I was just gonna double-click on, on cybersecurity and open source,
+[00:17:34] and we touched on some of this earlier, but you referenced cost,
+[00:17:36] and I think it's really important.
+[00:17:38] And some people have said that kind of the AI industry and some
+[00:17:40] of the model companies, it's kind of like they've set the world on
+[00:17:43] fire from a cyber risk perspective.
+[00:17:44] Yeah.
+[00:17:45] And now they're expecting to be paying, paid very high margins to fix it.
+[00:17:49] Hmm.
+[00:17:49] And can you just talk about open source and why it is so
+[00:17:51] important for cybersecurity?
+[00:17:54] Because right now, we cannot afford to pay somebody a ninety
+[00:17:58] percent margin to fix this problem.
+[00:18:00] So talk about open source in the context of keeping America safe from cyber events.
+[00:18:05] Yeah.
+[00:18:05] The, the, um-- Remember, remember, and you know this, uh, AI is the model and
+[00:18:12] its harnesses and all of the access of tools that it uses to solve a problem.
+[00:18:18] It's not just a model.
+[00:18:19] It's a system of other technologies.
+[00:18:22] Um, a open front, open source model near the frontier today in the proper
+[00:18:28] harness that knows how to deal with cybersecurity issues, uh, with the
+[00:18:32] access of the appropriate tools, uh, has many capabilities, a lot
+[00:18:37] of capabilities to make sure that our systems are safe and secure.
+[00:18:42] You could still use the most advanced and most expensive, therefore, uh, models
+[00:18:46] to deal with some parts of the work.
+[00:18:49] But the vast majority, I think the vast maj-- ninety-nine percent of the
+[00:18:52] cybersecurity work that every company needs to do really ought to be done
+[00:18:56] with open models and free models.
+[00:18:57] And, and the reason for that is because you wanna, you wanna
+[00:19:00] han-have an asymmetry of capability.
+[00:19:04] One model, one model attacking us should be defended by
+[00:19:08] swarms of, of, uh, free models.
+[00:19:12] And so we wanna have the ability to have swarms and swarms and swarms of models
+[00:19:16] that pres-presents that asymmetry.
+[00:19:18] And you can't have asymmetry unless one side of it is practically free.
+[00:19:23] And so, so I, I think the, the cybersecurity industry, in
+[00:19:26] order to be safe, we need models that are practically free.
+[00:19:29] Otherwise, you'll never have the asymmetry that comes with it.
+[00:19:32] And so, so I, I think, um, uh, uh, CrowdStrike's doing great work in this
+[00:19:36] area, Palo, Palo Alto Networks, Cisco.
+[00:19:38] We've got great partners that are working across this entire space and a whole bunch
+[00:19:42] of startups- With open source models.
+[00:19:43] With open source models, yeah.
+[00:19:45] With open source models.
+[00:19:45] And, and of course- And their
+[00:19:46] own internal post-training
+[00:19:47] models as well.
+[00:19:47] And-- Oh, that's right.
+[00:19:48] Own internal post-training models.
+[00:19:49] Yeah.
+[00:19:51] And then can we also just double-click?
+[00:19:53] NVIDIA is by, you know, num-- by usage, by number of models, by
+[00:19:59] contributions, the most important American open source company.
+[00:20:02] What are your plans for NVIDIA open source?
+[00:20:05] What are your plans for you referenced it being at the
+[00:20:07] frontier in a number of domains?
+[00:20:10] Are we going to be at the frontier?
+[00:20:11] Are we gonna be right behind the frontier?
+[00:20:12] What are your plans for NVIDIA open source?
+[00:20:15] Yeah, appreciate that.
+[00:20:16] So in-- we have five different areas, uh, as I mentioned.
+[00:20:19] Um, language, uh, uh, physical AI, Cosmos, so Nemotron, Cosmos, um, humanoid
+[00:20:27] robotics, articulation robotics, Groot, uh, navigation robotics, Alpamaio, right?
+[00:20:34] And, uh, uh, and all of our incredible work around biology,
+[00:20:39] part of the BioNeMo, um, family.
+[00:20:42] And so, uh, with the exception of language, we are the frontier.
+[00:20:48] We define the frontier on every, every other sector.
+[00:20:51] We are going to be now, uh, pushing ourselves to be at the frontier.
+[00:20:54] And the way we're solving that, the way we're doing that, is
+[00:20:57] through a coalition of partners.
+[00:20:59] And I don't, I don't know if it's today, but Mistral might be dropping
+[00:21:02] Mistral 5, and it is right there.
+[00:21:06] It is really extraordinary, and it's built on a foundation of Nemotron-4.
+[00:21:10] And so Nemotron-4 is going to put, put us very close to the frontier and, and
+[00:21:14] we do that through partnership with Perplexity and Mistral and Cognition, and
+[00:21:19] we've got great partners working with us.
+[00:21:22] We build the fundamental core, they fine-tune it, and they reinforcement
+[00:21:26] learn it into extraordinary levels because they have their own expertise
+[00:21:30] in dif-- var-various domains.
+[00:21:32] And so the-through this coalition is how we're gonna do it.
+[00:21:35] I don't, I don't think it's gonna be a, uh… It doesn't need to be
+[00:21:38] a frontier general purpose model.
+[00:21:41] I think you're gonna still-- I'm, I'm fully expecting, you know, OpenAI and
+[00:21:44] Anthropic to be incredibly good in this area, uh, Gemini to be incredibly good.
+[00:21:49] Grok, I'm fully expecting Elon to be there, and, um, I'm fully, I'm
+[00:21:53] fully expecting Muse to be there.
+[00:21:55] And, and so they, they'll have general purpose capabilities.
+[00:21:58] Our goal is to be close, but through that post-training to be super.
+[00:22:05] I believe that, that there's artificial general intelligence
+[00:22:10] But we're gonna see, we're gonna see super specialized intelligence.
+[00:22:15] Mm-hmm.
+[00:22:15] And in these specialized ways, n- the general, general
+[00:22:19] purpose model can't compete.
+[00:22:20] We just gotta get, get it closer.
+[00:22:22] And by doing this, you know, there's a lot of concern that ultimately
+[00:22:25] some of these frontier model companies may subsume the economy.
+[00:22:28] But by… You can afford to do a near frontier training run and then
+[00:22:33] let companies, whether it's Walmart, whether it's ExxonMobil- Of course
+[00:22:36] Ford, they can post-train their own specialized intelligence,
+[00:22:40] and then every American company can be an intelligence company.
+[00:22:42] That's correct.
+[00:22:43] And, and so, uh, but we have to j- we have to stay close.
+[00:22:47] Gotta stay close.
+[00:22:47] Nemotron's gotta stay close to it.
+[00:22:48] And you're committed to that?
+[00:22:49] We're stay… Yeah.
+[00:22:50] And we, we have the, the s- we have the intellectual capability, we have
+[00:22:54] the, the resources, we have the scale, and we also have a genuine interest
+[00:23:00] in ensuring diversity of computing.
+[00:23:03] And so, so in every single way, whether it's technology or strategy or
+[00:23:07] economics or business model, um, we're in- our, our incentives are completely
+[00:23:12] transparent, completely aligned.
+[00:23:14] And, and I, I think the, you know, i- in, in the area of cybersecurity, if, if not,
+[00:23:19] um, our partnership with CrowdStrike is, is one example, and there are many others,
+[00:23:22] where Nemotron plays a, a deep role in how they advance their cybersecurity.
+[00:23:26] And so you're gonna see a lot of this.
+[00:23:28] You've been talking about what would be a huge evolution of
+[00:23:32] the economy, um, the company.
+[00:23:35] Uh, what about your- yourself?
+[00:23:37] When you came back, you told me and, and, and others, "I need to be a,
+[00:23:43] a different and better leader now," um, from the first very successful
+[00:23:47] 25 or 30 years of, of leadership.
+[00:23:49] Like, how, how do you feel like you need to step up differently as CEO?
+[00:23:53] Mm-hmm.
+[00:23:55] Much has been said about your many reports and- Yeah … you know-
+[00:23:58] Yeah
+[00:23:59] … fingers everywhere in every part of Nvidia.
+[00:24:01] Yeah.
+[00:24:02] Nvidia's very unique architecture.
+[00:24:04] You know, if you, if you, uh-
+[00:24:09] On the one hand, um, people, people see-- the market sees the, the products
+[00:24:14] and the technology that we create and, and, uh, and, and I'm super proud of it.
+[00:24:21] But I'll tell you, the most-- the-- my greatest source of pride is the
+[00:24:26] machine that builds all the machines.
+[00:24:28] And the machine that builds all the machines is the company,
+[00:24:31] which consists of its people, the architecture of this machinery.
+[00:24:35] As you know, every computer has a different architecture.
+[00:24:39] NVIDIA's, NVIDIA's GPU's architecture is what makes it unique.
+[00:24:43] And so the, the c-- NVIDIA company's architecture I've
+[00:24:47] always felt was our secret sauce.
+[00:24:49] And then lastly, it's culture, the operating system that binds it.
+[00:24:53] What make-- what's appropriate, what's encouraged, what's inappropriate, okay?
+[00:24:57] And so the fundamental ar-- system of a company are these three pillars.
+[00:25:03] I can-- And so, so the, the thing that I realized as I was working on building
+[00:25:08] Nvidia and, and all of us working together here, the management team and I working
+[00:25:12] together, realized that what we're trying to build is a computing system
+[00:25:16] that the world's never seen before.
+[00:25:19] This is a, this is a computer, a computer that you have to be world-class at,
+[00:25:23] you know, technology called GPUs, CPUs, networking, switches, systems, system
+[00:25:30] software, algorithms, tons of mathematics, and all of it working together as one.
+[00:25:37] And nobody's more important than the other.
+[00:25:39] The networking team isn't more important than the CPU team.
+[00:25:41] The CPU team is not more important than the GPU team.
+[00:25:43] The GPU team is not more important than the software team.
+[00:25:45] And so we needed-- and we call it extreme co-design.
+[00:25:49] We wanted experts sitting at the table solving problems all at the same time.
+[00:25:54] That this-- the, the team that's working on certies and the team that's working
+[00:25:58] on, on our next generation SM or the team that's working on the algorithms
+[00:26:03] to disaggregate inference, and the team that's working on the spine, which is
+[00:26:08] electrical, mechanical, they're all equally important because as it turns
+[00:26:12] out, they're all equally important.
+[00:26:14] And so how do you create a company where a narrow-- where you don't just
+[00:26:20] have a narrow set of expertise at the top, that you're a chip company-
+[00:26:24] Mm-hmm
+[00:26:25] … or you're a system company, or you're a software company, but you're all that?
+[00:26:28] Well, the way to solve that problem is to elevate everybody and bring it to the top.
+[00:26:33] And because of the architecture of our company, notice the
+[00:26:37] product looks different.
+[00:26:38] The capabilities of the company is different.
+[00:26:41] What we're able to do and how quickly we can do it, and at what scale is different.
+[00:26:45] We treat-- we-- I treat-- you know, we treat supply chain at the same
+[00:26:49] level as marketing, at the same level as software engineering, at the
+[00:26:52] same level because it all matters.
+[00:26:55] You know, marketing is not just about promotions, marketing
+[00:26:57] is about the ecosystem, right?
+[00:26:59] And so as you know, I care so deeply about the ecosystem and the developers
+[00:27:04] that we're connected with because Nvidia can't be created by just creating Nvidia.
+[00:27:09] Nvidia is created by creating all the ecosystem, and all the developers,
+[00:27:12] and all the software, and all the industries that, that surround us.
+[00:27:16] And so marketing is vitally important to me.
+[00:27:18] And if you look at all of these different resources across the company,
+[00:27:22] it's all because there's a holistic vision of wh-wh-what we wanna do.
+[00:27:26] Um, but what's the weakness?
+[00:27:29] And so I think, I think the, uh, during, during, during the, the, this
+[00:27:35] last thirty days, the question of suc-succession planning, um, uh, was
+[00:27:40] talked about and, and importantly so.
+[00:27:43] Um, I've always felt that succession planning was about creating the conditions
+[00:27:48] by which the mission of the board, the miss-- my mission, my management team's
+[00:27:54] mission, extended management team's mission, is to create the conditions
+[00:27:59] for the board of directors when the time comes to determine who is the best
+[00:28:05] CEO in the company, for the company.
+[00:28:07] Now, that CEO could ideally come from inside the company, but we have to create
+[00:28:12] the conditions by which the board also can consider CEOs outside the company,
+[00:28:17] because ultimately, when the time comes, nobody today can determine years from
+[00:28:24] now Or even several years from now, um, what would be the best CEO for the
+[00:28:30] company for the next ten, twenty years?
+[00:28:32] And so, so I think the mission should be to create the conditions by which they
+[00:28:37] have a large pool of really deep experts that have sat at the same table working
+[00:28:44] on solving, being part of problems, um, and challenges and strategies all along.
+[00:28:51] And from that, from that large and deep pool of experts and, and, and their own
+[00:28:56] vision about what is needed when the time comes, and hopefully, you know, when I,
+[00:29:01] when I finally go, um, I could tell the board a year in advance, and we can all
+[00:29:07] work together to create the condition-- you know, from, from the conditions, uh,
+[00:29:11] to create the, the-- to find the next CEO.
+[00:29:13] And so that's the vision.
+[00:29:14] But what's missing is we-- because we didn't want to have an heir apparent.
+[00:29:20] The problem with heir apparents is that the moment you select one, you demotivate.
+[00:29:26] You, you, you, you didn't select one.
+[00:29:28] You didn't elevate one.
+[00:29:29] You actually de-elevated, um, fifty-nine others.
+[00:29:34] And put a target on the one guy's- And,
+[00:29:35] and
+[00:29:35] you- One man or woman's back.
+[00:29:37] That's right.
+[00:29:38] Oftentimes they don't stay.
+[00:29:40] Um, the dynamics no, no-- all of a sudden, the, the management
+[00:29:44] team is no longer equal.
+[00:29:46] Um, some functionalities become more important than others.
+[00:29:49] And so we, we felt that, that heir appearance is not the right
+[00:29:53] way to do succession planning.
+[00:29:54] But what is missing, though, is that in the event I'm hit by a bus, and, and
+[00:29:58] recently it felt like I was, and, and, and, um, uh, there wasn't a interim,
+[00:30:05] uh, organization that was put in place.
+[00:30:07] And so recently I, I, I, um, uh, worked with the board, and we, and we, uh,
+[00:30:11] created, uh, a new idea called the interim, um, chief operating team.
+[00:30:16] And basically, it's the team that would, without missing a step, keep
+[00:30:22] the company, uh, executing on the quarters, executing on the business,
+[00:30:27] executing on everything that it's executing on without missing a heartbeat.
+[00:30:32] And, and so it's gonna be a, an operating team, and it's the operating team
+[00:30:36] that, that of course, the, the chief operating team for closing quarters and
+[00:30:40] delivering on results for the company are essentially the supply chain, the
+[00:30:44] sales force, the supply chain, and the supply chain both in chips and systems.
+[00:30:48] And then of course, the CFO.
+[00:30:49] And so that is now your, your interim Operating team.
+[00:30:55] And that operating team, uh, just has to be designated in advance.
+[00:31:00] And so, um, I think that, that, uh, I'm, I'm still working with the board
+[00:31:04] on, on, uh, making sure we have a world-class succession planning system.
+[00:31:08] But I think it, it…
+[00:31:10] I, I think I talked about the themes.
+[00:31:11] To create the conditions by which the company can provide to the board a, a
+[00:31:16] really large pool of extraordinary people.
+[00:31:19] Um, and, and then the, the, um, uh, interim team, and then, and then a
+[00:31:23] whole bunch of other ideas to, you know, to e-elevate, to, uh, uh, present
+[00:31:28] opportunities for the leaders to develop and, and you know, all of that.
+[00:31:31] And I think part… Sorry.
+[00:31:32] I think part of that would be you have the interim operating committee,
+[00:31:36] you have the conditions, but then everyone understands what the process
+[00:31:40] will be to select the next CEO.
+[00:31:42] That's right.
+[00:31:42] And so, um, I, I, I recently wrote, wrote up the, uh, succession planning
+[00:31:47] at NVIDIA, and I shared it with the management team and the board.
+[00:31:50] And, and, and we'll, we'll keep refining it.
+[00:31:52] Um, you know, the, uh, succession planning and creating the environment for
+[00:31:57] a culture and, and, and the conditions for the board to select the right CEO
+[00:32:01] for, for the future, that's gonna be an iterative, iterative process, just have
+[00:32:05] to be a living, living, breathing process.
+[00:32:08] And, um, uh, and, and during the last, during… You know, although
+[00:32:11] we've always had this vision and this philosophy, um, it real- it was
+[00:32:15] pressure tested recently, and, and we have to do a better job improving it
+[00:32:20] And can I ask you a question that's actually not about succession planning,
+[00:32:23] but how you make extreme co-design between 60 different people or all of
+[00:32:29] these very important functions work?
+[00:32:31] Because a, a, a conventional wisdom argument would be y- you, like, if you
+[00:32:36] look at it as a system- Mm-hmm … it's a, it's a bandwidth, a communication problem.
+[00:32:40] Yeah.
+[00:32:40] And it'll slow down decision-making.
+[00:32:42] Yeah.
+[00:32:42] You haven't had that problem.
+[00:32:43] What's the
+[00:32:43] secret?
+[00:32:44] Exactly.
+[00:32:44] Yeah.
+[00:32:45] So, so, uh, uh, there's a belief that somehow I make all the decisions,
+[00:32:50] um, at the management team level.
+[00:32:52] It's exactly the opposite.
+[00:32:54] It's a distributed computing- You make no decisions.
+[00:32:55] No, I make some decisions.
+[00:32:57] Uh, um, it's a distributed computing system.
+[00:32:59] Mm.
+[00:33:00] And it's loosely coupled distributed computing system, uh, meaning that,
+[00:33:05] that the executives, each one of the E-staff members that manages either
+[00:33:10] a… They're either organized in functionality, um, some corporate
+[00:33:13] function or some vertical market.
+[00:33:16] Okay?
+[00:33:16] If you look at the 60 people, they do one of those three things.
+[00:33:19] Somebody who is really deep in silicon photonics, somebody who's really deep
+[00:33:23] in building networking and switches, somebody who's really deep in building
+[00:33:27] CPUs, you know, so on and so forth, um, really deep in VLSI, really deep
+[00:33:31] in algorithms, you know, something.
+[00:33:33] And that's also a kind of functional organization.
+[00:33:36] Somebody who is really deep in some vertical market, okay?
+[00:33:39] Manufacturing, robotics, self-driving cars, so on and so forth, um, video games.
+[00:33:44] Um, and then corporate functions, supply chain, finance, legal,
+[00:33:47] you know, so on and so forth.
+[00:33:49] And so between these three kinda categories, that represents that 60.
+[00:33:53] Well, the most important thing is by the time that you sit on the management
+[00:33:58] team, I actually think that you're close to being CEO for almost any company,
+[00:34:02] and in fact, there are other CEOs from outside who used to be on that.
+[00:34:08] Okay?
+[00:34:08] And so that's a CEO-cultivating organization.
+[00:34:12] They make most of the decisions by themselves, most of the decisions.
+[00:34:16] It's highly autonomous, and so they're empowered.
+[00:34:19] Um, they're empowered because they all know their strategy We empower
+[00:34:23] them because they all know what to do, they all know what the vision is,
+[00:34:26] they all know what the strategy is.
+[00:34:27] Because we're solving large complicated problems together, they all know
+[00:34:31] how we got there, what the problem was, who's gonna, who's gonna do
+[00:34:34] what, and, and for what reason we chose-- you know, made this decision.
+[00:34:38] We empower people by transparency.
+[00:34:40] Does that make sense?
+[00:34:41] You empower people by knowledge.
+[00:34:43] We-- Now, you could disempower people, and many organizations will say, "Okay,
+[00:34:49] two or three of us get together, we'll make a decision, and we'll go tell
+[00:34:51] everybody later." That disempowers people.
+[00:34:54] By putting everybody in the same room, we empower people.
+[00:34:57] Now, of course, there's trust that comes along with that.
+[00:35:00] Um, when we're done with making a decision, we don't have to break it
+[00:35:04] down into a whole bunch of little parts.
+[00:35:05] By the time that we're done with a decision and a general direction, each
+[00:35:09] one of the executives, they know exactly what their organization needs to do.
+[00:35:13] And so that's one.
+[00:35:14] The second thing is because, because everybody's on the same level, nobody
+[00:35:19] needs permission to work with each other.
+[00:35:20] And so the supply chain and, you know, the chip team and the VL--
+[00:35:24] and, and the system team, they're working together all by themselves.
+[00:35:26] They're not asking somebody's boss- No
+[00:35:28] to communicate with somebody
+[00:35:28] else's boss.
+[00:35:29] Exactly, because they know what needs to get done.
+[00:35:31] And so these are autonomous systems.
+[00:35:32] They're distributed computers.
+[00:35:34] Now, they-- The parts that, that we, that I orchestrate, the parts
+[00:35:40] that I orchestrate are problems that are too tough for any two
+[00:35:43] or three organizations to solve.
+[00:35:45] And so I tee up the problem.
+[00:35:48] I might even tee up an opinion about, about its general direction, and
+[00:35:51] then we tear it up, we tear it down.
+[00:35:52] We, um, all figure out exactly what to do together and, and that conversation's
+[00:35:57] in- you know, inspiring, it's fun, which is the reason why the management
+[00:36:00] team's been together for so long.
+[00:36:01] And so micromanagement is precisely the opposite of what we do.
+[00:36:06] Empowerment is what we do.
+[00:36:08] Alignment and empowerment.
+[00:36:09] You believe even with the questions of the last, uh, handful of weeks that
+[00:36:13] NVIDIA can win, continue to pull ahead?
+[00:36:16] Oh, absolutely.
+[00:36:18] You know, it-- You know what's really quite incredible is that,
+[00:36:21] that, um, the pace of innovation at NVIDIA is actually accelerating.
+[00:36:26] And, and you could just kinda tell from the technology that we're creating,
+[00:36:29] every single generation that's coming out is just more miraculous
+[00:36:33] than every single generation before.
+[00:36:35] And, uh, that's not gonna stop anytime soon.
+[00:36:38] We've talked about making it right with America.
+[00:36:40] We've talked about make it right for you and your family personally.
+[00:36:43] We've talked about making it right national security-wise,
+[00:36:46] for the shareholders.
+[00:36:48] Can you talk about the employees?
+[00:36:50] Gosh
+[00:36:53] You know, the, um, the out-outpouring of love and support and, um, um, so
+[00:37:03] many personal letters, um, expressing, expressing their, their support.
+[00:37:10] And they want-- They, they aspire for the company to be great.
+[00:37:15] Th- what I hope to share with them is that, in fact, the company
+[00:37:20] w-was even greater than we thought.
+[00:37:23] And, and our, our position in the world, our position in, in geopolitics, our
+[00:37:29] position in politics, our ge-- position in the United States, uh, society here,
+[00:37:34] our-- with the American people, the company that, that, that we worked so
+[00:37:40] hard to build, that they've worked so hard to build, and it's, it's extraordinary.
+[00:37:45] And, and I'm, I'm so grateful that they welcomed me back, uh-
+[00:37:53] And, and gave me the, gave me the chance, um
+[00:38:00] To go do our life's work, uh, to take the company to realize that
+[00:38:05] vision that we now have beyond that technology company, becoming that
+[00:38:12] critical infrastructure company.
+[00:38:15] Um, part of it I'm, I'm excited about expressing back to them what I learned,
+[00:38:22] and what it looked like-- what NVIDIA looked like on the outside looking in.
+[00:38:27] What the extraordinary, extraordinary company that they built, and what a
+[00:38:32] privilege it is for me to be back, and, and, um, uh, I wanna work harder than
+[00:38:37] ever, and I'm gonna be better than ever.
+[00:38:40] And, um, I'm so proud of them.
+[00:38:43] I'm so grateful for their support.
+[00:38:46] And I, I gotta tell you, I can't wait to see what NVIDIA
+[00:38:49] looks like a year from now.
+[00:38:50] Thank you, Jensen.
+[00:38:51] Welcome back.
+[00:38:52] Thank you.
+[00:38:53] Welcome back, Jensen.
+[00:38:54] Happy to have you back.
+[00:38:55] Thank you.
+[00:38:58] Find us on Twitter at nopriorspod.
+[00:39:01] Subscribe to our YouTube channel if you wanna see our faces.
+[00:39:04] Follow the show on Apple Podcasts, Spotify, or wherever you listen.
+[00:39:07] That way you get a new episode every week.
+[00:39:09] And sign up for emails or find
+[00:39:10] transcripts for every episode at no-priors.com
