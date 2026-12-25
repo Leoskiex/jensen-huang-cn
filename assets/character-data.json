@@ -1,14 +1,16 @@
 {
  "generated": "2026-12-25",
- "version": "character-v2",
+ "version": "character-v3",
  "title_gag": "皮衣大祭司",
  "alignment_gag": "守序中立",
  "rules": [
   "每個特質的分數只由證據計算，公式寫在各特質內。我們的主觀印象不進入分數。",
   "同一事件（historical_event_id 或同一件事）只計一次。",
-  "支持與反對事件合計少於 5 個，或缺少可對照的證據時，標「證據不足」，不給分。",
+  "v2 時，支持與反對事件合計少於 5 個，或缺少可對照的證據，會標「證據不足」。v3 已用外部資料補齊原本證據不足的五項。",
   "誠實只分成「查證為真」「說錯但看不出故意」「有明顯誤導嫌疑」。惡意無法證明，本頁不對動機下定論。",
-  "原話一字不改，取自語料庫或註明的逐字稿；中譯為 AI 初稿，未校對。"
+  "原話一字不改，取自語料庫或註明的逐字稿；中譯為 AI 初稿，未校對。",
+  "遠見、風險胃納、智力、公正、治理／自律五項，在 v3 以網路上可查證的外部資料補分。每條證據標示「影片原話」或「外部報導」，外部報導附出處連結，並和影片原話用同一套公式計分。",
+  "補分後，若可計分事件至少 5 個但只有支持、沒有反對，分數為 100，並在該項註明。"
  ],
  "analysis_frame": "每一條證據都按：觀察 → 證據 → 模式 → 反證 → 詮釋（假設）→ 替代解釋 → 信心度 的順序整理；頁面上的「為什麼這樣判」是詮釋，屬假設。",
  "traits": [
@@ -3157,7 +3159,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-YNshj2oOr3E-015",
@@ -3177,7 +3180,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-cEg8cOx7UZk-29",
@@ -3197,7 +3201,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-ec-2019-08-16-06",
@@ -3217,7 +3222,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-8FOdAc_i_tM-10",
@@ -3237,7 +3243,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-9Wy5tgJR-TU-10",
@@ -3257,7 +3264,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Hrbq66XqtCo-16",
@@ -3277,7 +3285,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-_waPvOwL9Z8-40",
@@ -3297,7 +3306,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Tom07EPbzrE-01",
@@ -3317,7 +3327,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-dUFis1dte14-39",
@@ -3342,7 +3353,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     }
    ],
    "insufficient": false,
@@ -3354,10 +3366,10 @@
    "en": "Vision",
    "definition": "他提前押注的技術方向，後來是否成為真實的大市場。只看方向，不看時程（時程歸執行力）。",
    "formula": "分數 = 100 × 支持 ÷（支持 + 反對）。支持＝他事前押注的方向，後來由營收或產業採用證實；反對＝他事前押注的方向，後來沒有成為預期的市場。方向結果以外部資料查證，同一方向只算一次。",
-   "score": null,
-   "support": 3,
+   "score": 83,
+   "support": 5,
    "oppose": 1,
-   "neutral": 2,
+   "neutral": 3,
    "items": [
     {
      "sid": "JH-cEg8cOx7UZk-02",
@@ -3382,7 +3394,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-WTOjavnBhss-08",
@@ -3407,7 +3420,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Z2XlNfCtxwI-77",
@@ -3432,7 +3446,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Z2XlNfCtxwI-78",
@@ -3457,7 +3472,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-LvlyW1Rx3zE-03",
@@ -3482,7 +3498,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-QL4aZ3VbJ90-50",
@@ -3502,7 +3519,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-PWcNlRI00jo-11",
@@ -3522,11 +3540,115 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
+    },
+    {
+     "kind": "video",
+     "eid": "遠見-X1",
+     "event": "EV-zero-billion-market-robotics",
+     "verdict": "neutral",
+     "why": "他說明自己的做法：挑還沒有客戶的市場，也就是「zero billion dollar market」，並以機器人為例。機器人市場到現在仍在發展，結果未定，列為中性，不計分。",
+     "sid": null,
+     "quote": "and so we chose a market with no customers a zero billion dollar market and it was robotics",
+     "zh": "所以我們選擇了一個沒有客戶的市場，一個零十億美元的市場，那就是機器人。",
+     "date": "2024-06",
+     "venue": "NVIDIA CEO Jensen Huang's Caltech 2024 Commencement Speech",
+     "link": "https://www.youtube.com/watch?v=53iujxhGRsE&t=1447s",
+     "link_label": "YouTube 24:07",
+     "before": "where there are no customers there are also no competitors and nobody cares about you",
+     "after": "we built the world's first robotics computer processing an algorithm nobody understood at the time called Deep learning this is over 10 years ago now",
+     "fact": "NVIDIA 官方部落格把這個說法寫成「zero-billion-dollar markets」。",
+     "src": [
+      [
+       "NVIDIA Blog：Caltech 2024 畢業致詞",
+       "https://blogs.nvidia.com/blog/jensen-huang-caltech-commencement-address/"
+      ]
+     ],
+     "alt": "",
+     "site": "video-53iujxhGRsE.html",
+     "speaker_note": "原話取自 YouTube 字幕原文。"
+    },
+    {
+     "kind": "video",
+     "eid": "遠見-X2",
+     "event": "EV-zero-billion-market-robotics",
+     "verdict": "neutral",
+     "why": "他解釋「zero billion dollar market」的意思：市場還不存在，但他們相信會出現。與上一條同一件事，只算一次。",
+     "sid": null,
+     "quote": "that's exactly right yeah it's our way of saying there's no market yet but we believe there will be one",
+     "zh": "沒錯，這是我們的說法，意思是市場還不存在，但我們相信會有。",
+     "date": "2023",
+     "venue": "NVIDIA CEO Jensen Huang 2023",
+     "link": "https://www.youtube.com/watch?v=y6NfxiemvHg&t=2800s",
+     "link_label": "YouTube 46:40",
+     "before": "we prefer to position ourselves in a way that serves a need that usually hasn't emerged I've heard uh you are others in video I think Ed the phrase zero billion Doll Market",
+     "after": "usually when you're positioned there everybody everybody's trying to figure out why are you here",
+     "fact": "",
+     "src": [],
+     "alt": "",
+     "site": "video-y6NfxiemvHg.html",
+     "speaker_note": "原話取自 YouTube 字幕原文。前一句是主持人提到這個說法。"
+    },
+    {
+     "kind": "external",
+     "eid": "遠見-X3",
+     "event": "EV-pascal-2016-bandwidth",
+     "verdict": "support",
+     "why": "2014 年他預告幾年內記憶體頻寬會大幅提升。整理過的預言清單把這條列為 KEPT：Pascal 架構的 Tesla P100 在 2016 年發表，搭載 HBM2。屬產品方向的事前判斷。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2014-03-25",
+     "venue": "外部報導",
+     "link": "https://www.youtube.com/watch?v=wFSxj_Msc70",
+     "link_label": "本庫整理的預言清單（來源影片）",
+     "before": "",
+     "after": "",
+     "fact": "預言清單記錄：2014-03-25 他說「The green dotted lines gives you a sense of where we're headed. In just a couple of years, we're going to take bandwidth to a whole new level.」結果：NVIDIA 於 2016-04-05 發表 Pascal 架構 Tesla P100，搭載 16GB HBM2（720 GB/s）與 NVLink。",
+     "src": [
+      [
+       "本庫整理的預言清單（來源影片）",
+       "https://www.youtube.com/watch?v=wFSxj_Msc70"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "video",
+     "eid": "遠見-X4",
+     "event": "EV-automotive-billion-fy2024",
+     "verdict": "support",
+     "why": "2022 年他預告汽車業務會成為下一個十億美元業務。汽車業務 FY2024 營收 10.9 億美元，方向成立。",
+     "sid": "JH-ec-2022-08-24-18",
+     "quote": "Our Automotive revenue is inflecting, and we expect it to be our next billion-dollar business.",
+     "zh": "我們的汽車營收正在轉折，我們預期它會成為下一個十億美元業務。",
+     "date": "2022-08-24",
+     "venue": "NVIDIA 法說會 2022-08-24",
+     "link": "https://www.fool.com/earnings/call-transcripts/2022/08/24/nvidia-nvda-q2-2023-earnings-call-transcript/",
+     "link_label": "法說會逐字稿",
+     "before": "the Internet is called metaverse.   We created Omniverse to connect the digital and physical world and be an open platform for creating and operating metaverse applications. The immediate applications for Omniverse span product design, manufacturing and operations. Omniverse is off to a great start.",
+     "after": "Autonomous driving is one of the biggest challenges AI can solve, and computing opportunity for us spans the data center to the car. Autonomous driving will transform the auto industry into a tech industry. Automotive is one of the first to transform",
+     "fact": "汽車業務 FY2024（截至 2024 年 1 月）營收 10.9 億美元，年增 21%。",
+     "src": [
+      [
+       "NVIDIA FY2023 Q2 法說會逐字稿",
+       "https://www.fool.com/earnings/call-transcripts/2022/08/24/nvidia-nvda-q2-2023-earnings-call-transcript/"
+      ]
+     ],
+     "alt": "",
+     "site": "video-ec-2022-08-24.html?tab=statements#s-JH-ec-2022-08-24-18",
+     "speaker_note": ""
     }
    ],
-   "insufficient": true,
-   "insufficient_reason": "可計分的支持與反對事件合計少於 5 個。"
+   "insufficient": false,
+   "external_count": 1,
+   "video_count": 10,
+   "method_note": "本項補入「zero billion dollar market」原話（影片原話）與兩條已查證的方向判斷。zero-billion 相關兩條屬機器人方向，結果未定，列為中性。",
+   "external_filled": true,
+   "insufficient_reason": ""
   },
   {
    "id": "execution",
@@ -3574,7 +3696,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2024-11-20.html?tab=statements#s-JH-ec-2024-11-20-04",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-35",
@@ -3611,7 +3734,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2024-08-28.html?tab=statements#s-JH-ec-2024-08-28-02",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-36",
@@ -3648,7 +3772,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2024-08-28.html?tab=statements#s-JH-ec-2024-08-28-10",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-41",
@@ -3685,7 +3810,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2024-05-29.html?tab=statements#s-JH-ec-2024-05-29-04",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-51",
@@ -3710,7 +3836,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2022-11-16.html?tab=statements#s-JH-ec-2022-11-16-02",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-52",
@@ -3735,7 +3862,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2022-11-16.html?tab=statements#s-JH-ec-2022-11-16-08",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-54",
@@ -3760,7 +3888,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2022-08-24.html?tab=statements#s-JH-ec-2022-08-24-10",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-11",
@@ -3790,7 +3919,8 @@
      "site": "video-aAup6V7kZ68.html?tab=statements#s-JH-aAup6V7kZ68-33",
      "verdict": "support",
      "also": [],
-     "speaker_note": "原話取自 YouTube 字幕原文（字幕把 disaggregated 辨識成 this aggregated）。"
+     "speaker_note": "原話取自 YouTube 字幕原文（字幕把 disaggregated 辨識成 this aggregated）。",
+     "kind": "video"
     },
     {
      "eid": "E-33",
@@ -3819,7 +3949,8 @@
      "link_label": "YouTube 1:09:22",
      "site": "video-aAup6V7kZ68.html?tab=statements#s-JH-aAup6V7kZ68-33",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-20",
@@ -3844,7 +3975,8 @@
      "link_label": "YouTube 2:48",
      "site": "video-fs3DhRznM6U.html?tab=statements#s-JH-fs3DhRznM6U-05",
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-47",
@@ -3869,7 +4001,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-81",
@@ -3898,7 +4031,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-86",
@@ -3927,7 +4061,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-80",
@@ -3952,7 +4087,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "support",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-0",
@@ -3977,7 +4113,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "oppose",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-1",
@@ -4002,7 +4139,8 @@
      "link_label": "原始來源",
      "site": null,
      "verdict": "oppose",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-12",
@@ -4027,7 +4165,8 @@
      "link_label": "YouTube 1:49:32",
      "site": "video-K4qQtPpSn-k.html",
      "verdict": "oppose",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-40",
@@ -4052,7 +4191,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2024-05-29.html?tab=statements#s-JH-ec-2024-05-29-03",
      "verdict": "oppose",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "eid": "E-58",
@@ -4077,7 +4217,8 @@
      "link_label": "法說會逐字稿",
      "site": "video-ec-2022-02-17.html?tab=statements#s-JH-ec-2022-02-17-05",
      "verdict": "oppose",
-     "also": []
+     "also": [],
+     "kind": "video"
     }
    ],
    "insufficient": false,
@@ -4117,7 +4258,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Y334D183ofE-74",
@@ -4137,7 +4279,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-83IkC9SAAGM-06",
@@ -4157,7 +4300,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-53iujxhGRsE-21",
@@ -4177,7 +4321,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-3hptKYix4X8-49",
@@ -4197,7 +4342,8 @@
      "fact": "",
      "src": [],
      "alt": "也可以解讀為及時修正錯誤，而不是意志不足；因此本條的反對判定信心中等。",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-TOXp-Yk_Gsk-09",
@@ -4217,7 +4363,8 @@
      "fact": "",
      "src": [],
      "alt": "策略撤退也可能是紀律，不一定代表意志力低。",
-     "also": []
+     "also": [],
+     "kind": "video"
     }
    ],
    "insufficient": false,
@@ -4228,8 +4375,8 @@
    "name": "風險胃納",
    "en": "Risk appetite",
    "definition": "他是否把公司資源押在高風險、可能重創公司的決定上。",
-   "formula": "本項只收得到「押上公司」的支持證據，找不到可對照的「迴避風險」事件作為反對證據，無法形成比例，因此標「證據不足」，不給分。下列證據仍可點開查看。",
-   "score": null,
+   "formula": "分數 = 100 × 支持事件數 ÷（支持 + 反對事件數）。支持＝他把公司資源押在高風險、可能重創公司的決定上，並在代價出現後仍持續投入；反對＝他在代價出現後撤回或迴避該風險。同一事件只算一次。",
+   "score": 100,
    "support": 5,
    "oppose": 0,
    "neutral": 0,
@@ -4252,7 +4399,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Y334D183ofE-60",
@@ -4272,7 +4420,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-3hptKYix4X8-58",
@@ -4292,7 +4441,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-jw_o0xr8MWU-17",
@@ -4312,7 +4462,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-cEg8cOx7UZk-02",
@@ -4332,11 +4483,84 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
+    },
+    {
+     "kind": "video",
+     "eid": "風險胃納-X1",
+     "event": "EV-cuda-early-margin-crunch",
+     "verdict": "support",
+     "why": "他說 CUDA 是公司最大的投資之一，當時負擔不起，而且吃掉公司大部分利潤。與既有 CUDA 早期毛利事件同一件事，只算一次。",
+     "sid": "JH-isOIFzR0qpI-06",
+     "quote": "One of the biggest investments that we made and we couldn't afford it at the time and it consumed the vast majority of our company's profits was to take CUDA on the backs of GeForce to every single computer.",
+     "zh": "我們最大的投資之一——當時其實負擔不起，吃掉了公司大部分利潤——是讓 CUDA 搭著 GeForce 進入每台電腦",
+     "date": "2026",
+     "venue": "WATCH: Nvidia CEO Jensen Huang Keynote Remarks at AI Conference 2026 | AI1E",
+     "link": "https://www.youtube.com/watch?v=isOIFzR0qpI&t=507s",
+     "link_label": "YouTube 8:27",
+     "before": "o CUDA. 25 years ago we invented the programmable shader, a perfectly unobvious invention to make an accelerator programmable, the world's first programmable accelerator, the pixel shader. 25 years ago that led us to explore further and further. 20 years later, 5 years later, the invention of CUDA.",
+     "after": "We dedicated ourselves to create this platform because we felt so much we felt so strongly about its potential. But ultimately the company's dedication to it despite the hardships in the beginning, b",
+     "fact": "",
+     "src": [],
+     "alt": "",
+     "site": "video-isOIFzR0qpI.html?tab=statements#s-JH-isOIFzR0qpI-06",
+     "speaker_note": ""
+    },
+    {
+     "kind": "video",
+     "eid": "風險胃納-X2",
+     "event": "EV-cuda-early-margin-crunch",
+     "verdict": "support",
+     "why": "他說股東對 CUDA 有懷疑，希望公司專注提高獲利，但公司堅持下去。同一 CUDA 事件，只算一次。",
+     "sid": "JH-TOXp-Yk_Gsk-06",
+     "quote": "our shareholders were skeptical of Cuda and preferred we focused on improving profitability but we persevered",
+     "zh": "股東懷疑 CUDA，希望我們專注提升獲利，但我們堅持下來",
+     "date": "2023-05-27",
+     "venue": "Jensen Huang's National Taiwan University Commencement Speech (2023)",
+     "link": "https://www.youtube.com/watch?v=TOXp-Yk_Gsk&t=911s",
+     "link_label": "YouTube 15:13",
+     "before": "em we used GeForce our gaming GPU which already had a large Market of Gamers to build the installed base but the added cost of Cuda was very high envidia profits took a huge hit for many years our market cap hovered just below just above one billion dollar we suffered many years of poor performance",
+     "after": "we believe the time for accelerated Computing would come we created a conference called GTC and promoted Cuda tirelessly worldwide then the applications came seismic processing CT reconstruction mole",
+     "fact": "",
+     "src": [],
+     "alt": "",
+     "site": "video-TOXp-Yk_Gsk.html?tab=statements#s-JH-TOXp-Yk_Gsk-06",
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "風險胃納-X3",
+     "event": "EV-cuda-early-margin-crunch",
+     "verdict": "support",
+     "why": "外部報導引述他在 Lex Fridman Podcast 的說法：CUDA 推出時預期回報是零，成本增加 50%，當時公司毛利率 35%，市值一度跌到約 15 億美元，公司仍繼續投入。同一 CUDA 事件，只算一次。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-03",
+     "venue": "外部報導",
+     "link": "https://fudzilla.com/cuda-could-a-torched-nvidias-margins/",
+     "link_label": "Fudzilla 2026-04-01（引 Lex Fridman Podcast）",
+     "before": "",
+     "after": "",
+     "fact": "Fudzilla 報導：CUDA 推出時「zero」回報預期；他說「It cost the company enormous amounts of our profits, and we couldn't afford it at the time. But we did it anyway because we wanted to be a computing company. We increased our cost by 50% while we were a 35% gross-margin company. Our market cap went down to like one and a half billion dollars.」",
+     "src": [
+      [
+       "Fudzilla 2026-04-01（引 Lex Fridman Podcast）",
+       "https://fudzilla.com/cuda-could-a-torched-nvidias-margins/"
+      ]
+     ],
+     "alt": "這些是他事後的回顧，成本與市值數字沒有在本頁另外對財報核對。",
+     "site": null,
+     "speaker_note": ""
     }
    ],
-   "insufficient": true,
-   "insufficient_reason": "本項缺乏可獨立衡量的證據。"
+   "insufficient": false,
+   "external_count": 1,
+   "video_count": 7,
+   "method_note": "本項原有 5 條支持證據、沒有反對證據。補入的 CUDA 證據與既有 CUDA 事件是同一件事，只算一次；仍沒有找到可對照的反對證據，因此分數等於支持事件占全部可計分事件的比例，也就是 100。 目前沒有反對事件，分數 = 100。",
+   "external_filled": true,
+   "insufficient_reason": ""
   },
   {
    "id": "charisma",
@@ -4367,7 +4591,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-N2Zekittusw-14",
@@ -4387,7 +4612,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-HjurAWAr_nY-47",
@@ -4407,7 +4633,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-9Wy5tgJR-TU-05",
@@ -4427,7 +4654,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-9hzVdV63scU-04",
@@ -4447,7 +4675,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-C5a-ByPsoyg-001",
@@ -4467,7 +4696,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-aAQzOTwJUNQ-009",
@@ -4487,7 +4717,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-VOdVO7qMzZs-001",
@@ -4507,7 +4738,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Z2VBKerS63A-008",
@@ -4527,7 +4759,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-uuummv7TGlQ-05",
@@ -4547,7 +4780,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-dUFis1dte14-12",
@@ -4567,7 +4801,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-CxysykYyRG8-02",
@@ -4587,7 +4822,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-hheGmCRez_8-09",
@@ -4607,7 +4843,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-RT2oQs0XUtY-81",
@@ -4627,7 +4864,8 @@
      "fact": "",
      "src": [],
      "alt": "字幕可能漏標笑聲；此判定信心中等。",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-0ETDLBleymw-126",
@@ -4647,7 +4885,8 @@
      "fact": "",
      "src": [],
      "alt": "字幕可能漏標笑聲。",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-wSp6AiNIrsY-55",
@@ -4667,7 +4906,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     }
    ],
    "insufficient": false,
@@ -4679,9 +4919,9 @@
    "en": "Fairness",
    "definition": "他是否把功勞歸給團隊與夥伴，以及如何對待員工。",
    "formula": "分數 = 100 × 支持 ÷（支持 + 反對）。支持＝公開把成果或功勞歸給團隊、員工或夥伴；反對＝他自己描述的做法顯示沒有徵詢或照顧相關的人。同一事件只算一次。",
-   "score": null,
-   "support": 7,
-   "oppose": 0,
+   "score": 87,
+   "support": 13,
+   "oppose": 2,
    "neutral": 1,
    "items": [
     {
@@ -4702,7 +4942,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-jY28N0kv7Pk-17",
@@ -4722,7 +4963,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-DpQQi2scsHo-06",
@@ -4742,7 +4984,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-ec-2023-11-22-07",
@@ -4762,7 +5005,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-wSp6AiNIrsY-31",
@@ -4782,7 +5026,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-HjurAWAr_nY-108",
@@ -4802,7 +5047,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-ec-2020-05-22-02",
@@ -4822,7 +5068,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-Y334D183ofE-46",
@@ -4842,20 +5089,241 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X1",
+     "event": "EV-hostage-avinatan-or",
+     "verdict": "support",
+     "why": "NVIDIA 以色列人資主管說，被綁架的員工 Avinatan Or 在被關押期間一直是公司員工，照領薪水與股票。Or 的女友說這些支持有黃仁勳的全力支持，他直接和家屬保持聯絡。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2023-10 至 2025-10",
+     "venue": "外部報導",
+     "link": "https://www.israelhayom.com/2025/12/02/nvidia-executive-hostage-families-avinatan-or/",
+     "link_label": "Israel Hayom 2025-12-02",
+     "before": "",
+     "after": "",
+     "fact": "Israel Hayom 引述 Gideon Rosenberg：「He received his salary and his stocks. He is still our employee, and we continue to help him and the family with everything they need」，並說「Jensen met with the family and continued to correspond regularly with them.」World Israel News 引述 Noa Argamani：這些努力「carried out with the full backing of NVIDIA CEO Jensen Huang」，他與家屬直接聯絡並多次問候。",
+     "src": [
+      [
+       "Israel Hayom 2025-12-02",
+       "https://www.israelhayom.com/2025/12/02/nvidia-executive-hostage-families-avinatan-or/"
+      ],
+      [
+       "World Israel News 2025-12-13",
+       "https://worldisraelnews.com/noa-argamani-praises-nvidias-support-of-boyfriend-avinatan-or-during-hamas-captivity/"
+      ]
+     ],
+     "alt": "這是公司層級的決定，由以色列人資主管執行；報導沒有提到他因此變得富有。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X2",
+     "event": "EV-israel-war-support-2023",
+     "verdict": "support",
+     "why": "2023 年 10 月戰爭爆發後，他寫信給以色列員工，感謝收留被迫撤離家庭的員工，並承諾提供所需支援。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2023-10",
+     "venue": "外部報導",
+     "link": "https://www.theregister.com/2023/10/14/nvidia_mellanox_israel_letter/",
+     "link_label": "The Register 2023-10-14",
+     "before": "",
+     "after": "",
+     "fact": "The Register：In his letter, Huang thanked employees who had opened their homes to families who had lost their own or had been forced to evacuate, and pledged to provide whatever support they may need.",
+     "src": [
+      [
+       "The Register 2023-10-14",
+       "https://www.theregister.com/2023/10/14/nvidia_mellanox_israel_letter/"
+      ]
+     ],
+     "alt": "報導沒有提到公司安排撤離以色列員工；可查到的是收留、捐贈與募款。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X3",
+     "event": "EV-employee-cancer-zedlewski",
+     "verdict": "support",
+     "why": "NVIDIA 副總裁 John Zedlewski 公開說，他罹癌再度住院時告訴黃仁勳，黃仁勳隨即聯絡史丹佛的人脈，讓他進入一項臨床試驗。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-11",
+     "venue": "外部報導",
+     "link": "https://m.economictimes.com/world/us/a-man-in-a-leather-jacket-who-treated-employees-like-human-beings-nvidia-vp-recalls-how-jensen-huang-went-out-of-his-way-to-help-him-fight-nasty-cancer-winning-hearts-online/articleshow/135849665.cms",
+     "link_label": "The Economic Times 2026-11-16",
+     "before": "",
+     "after": "",
+     "fact": "The Economic Times 引述 Zedlewski：「He immediately reached out to contacts at Stanford, who were able to cut through red tape, and get me into a clinical trial for which I've turned out to be a perfect fit」。",
+     "src": [
+      [
+       "The Economic Times 2026-11-16",
+       "https://m.economictimes.com/world/us/a-man-in-a-leather-jacket-who-treated-employees-like-human-beings-nvidia-vp-recalls-how-jensen-huang-went-out-of-his-way-to-help-him-fight-nasty-cancer-winning-hearts-online/articleshow/135849665.cms"
+      ]
+     ],
+     "alt": "這是當事人的個人陳述；報導沒有說黃仁勳直接出錢支付醫療費。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X4",
+     "event": "EV-employee-sister-cancer",
+     "verdict": "support",
+     "why": "NVIDIA 員工 Vartika Singh 公開說，她妹妹在加州因腦癌病情惡化、家屬面對高額醫療費用時，黃仁勳抽空協助並探望她妹妹。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-11",
+     "venue": "外部報導",
+     "link": "https://www.freepressjournal.in/tech/my-sister-had-brain-cancer-nvidia-employee-vartika-singh-recalls-how-jensen-huang-helped-her-family-through-impossible-circumstances",
+     "link_label": "Free Press Journal 2026-11-18",
+     "before": "",
+     "after": "",
+     "fact": "Free Press Journal：Singh said Huang made time for the family despite everything on his plate. He helped them through what seemed an impossible situation, she wrote, and he met her sister.",
+     "src": [
+      [
+       "Free Press Journal 2026-11-18",
+       "https://www.freepressjournal.in/tech/my-sister-had-brain-cancer-nvidia-employee-vartika-singh-recalls-how-jensen-huang-helped-her-family-through-impossible-circumstances"
+      ]
+     ],
+     "alt": "這是當事人的個人陳述；報導沒有說他支付醫療費用。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X5",
+     "event": "EV-covid-no-layoffs-2020",
+     "verdict": "support",
+     "why": "2020 年疫情期間，他寫信告訴員工不會裁員，並提前加薪。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2020-04",
+     "venue": "外部報導",
+     "link": "https://www.crn.com/news/components-peripherals/nvidia-ceo-vows-expedited-raises-no-layoffs-in-covid-19-missive",
+     "link_label": "CRN 2020-04-15",
+     "before": "",
+     "after": "",
+     "fact": "CRN 引述他給員工的信：「Immediately I received questions about whether we are also planning a layoff. NO — precisely the opposite. We are accelerating your raise to put some extra money in your hands.」",
+     "src": [
+      [
+       "CRN 2020-04-15",
+       "https://www.crn.com/news/components-peripherals/nvidia-ceo-vows-expedited-raises-no-layoffs-in-covid-19-missive"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X6",
+     "event": "EV-no-mass-layoffs-since-2008",
+     "verdict": "support",
+     "why": "報導指出 NVIDIA 自 2008 年金融危機後大致沒有大規模裁員。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2008 至今",
+     "venue": "外部報導",
+     "link": "https://www.peoplematters.in/news/leadership/no-mass-layoffs-since-2008-millions-in-stock-rewards-why-nvidia-employees-want-jensen-huang-back-53389",
+     "link_label": "People Matters 2026-11-16（引 Seoul Economic Daily）",
+     "before": "",
+     "after": "",
+     "fact": "People Matters 引述 Seoul Economic Daily：Nvidia has largely avoided large-scale layoffs since the 2008 global financial crisis；公司最後一次較大規模的人力縮減是在 2008 年。",
+     "src": [
+      [
+       "People Matters 2026-11-16（引 Seoul Economic Daily）",
+       "https://www.peoplematters.in/news/leadership/no-mass-layoffs-since-2008-millions-in-stock-rewards-why-nvidia-employees-want-jensen-huang-back-53389"
+      ]
+     ],
+     "alt": "「大致沒有」不等於從未裁員；這是公司層級的紀錄。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X7",
+     "event": "EV-layoffs-2008",
+     "verdict": "oppose",
+     "why": "2008 年 NVIDIA 向 SEC 申報裁減約 360 個職位，約占全球員工 6.5%。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2008-09-18",
+     "venue": "外部報導",
+     "link": "https://www.sec.gov/Archives/edgar/data/1045810/000119312508198086/d8k.htm",
+     "link_label": "SEC Form 8-K 2008-09-18",
+     "before": "",
+     "after": "",
+     "fact": "SEC 8-K（2008-09-18）：NVIDIA Corporation announced a workforce reduction … NVIDIA expects to eliminate approximately 360 positions worldwide, or about 6.5 percent of our global workforce.",
+     "src": [
+      [
+       "SEC Form 8-K 2008-09-18",
+       "https://www.sec.gov/Archives/edgar/data/1045810/000119312508198086/d8k.htm"
+      ]
+     ],
+     "alt": "金融危機期間的裁員是公司決策，申報文件沒有說明他個人的角色。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "公正-X8",
+     "event": "EV-workplace-conduct-reports-2026",
+     "verdict": "oppose",
+     "why": "2026 年 11 月，New York Times 訪問十多名現任與前任員工，報導他多年來在公開場合斥責員工；New York Post 也引述內部人士描述他的發脾氣。他的發言人否認這些指控。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-11",
+     "venue": "外部報導",
+     "link": "https://www.eurogamer.net/jensen-huang-nvidia-investigation-harassment",
+     "link_label": "Eurogamer 2026-11-20（轉述 New York Times 調查）",
+     "before": "",
+     "after": "",
+     "fact": "Eurogamer 轉述 New York Times：「more than a dozen」 current and former Nvidia employees 匿名描述他公開斥責員工。他的發言人 John Fisher 回應這些說法是「fabrications」。New York Post 引述內部人士描述他在會議上斥責高階主管。",
+     "src": [
+      [
+       "Eurogamer 2026-11-20（轉述 New York Times 調查）",
+       "https://www.eurogamer.net/jensen-huang-nvidia-investigation-harassment"
+      ],
+      [
+       "New York Post 2026-11-14",
+       "https://nypost.com/2026/11/14/business/how-ex-nvidia-ceo-jensen-huang-threw-tantrums-in-the-office-dressed-down-tech-execs-i-hope-you-die/"
+      ]
+     ],
+     "alt": "指控來自匿名員工，他的發言人否認；本頁只記錄報導內容，不判定真偽。",
+     "site": null,
+     "speaker_note": ""
     }
    ],
-   "insufficient": true,
-   "insufficient_reason": "只找到支持證據，沒有可對照的反對證據，無法形成比例。"
+   "insufficient": false,
+   "external_count": 8,
+   "video_count": 8,
+   "method_note": "本項補入外部報導：被綁架員工的薪資與股票、以色列員工支援、員工罹癌協助、不裁員，以及反方的 2008 年裁員與 2026 年職場行為報導。",
+   "external_filled": true,
+   "insufficient_reason": ""
   },
   {
    "id": "intellect",
    "name": "智力",
    "en": "Intellect",
-   "definition": "智力需要獨立、可比較的衡量（例如技術判斷的正確率），不能只憑印象。",
-   "formula": "語料中沒有可以獨立衡量智力的證據；可用的材料只有他的自我描述或他人稱讚，無法形成支持／反對的查證比例。標「證據不足」，不給分。",
-   "score": null,
-   "support": 0,
+   "definition": "可公開查證的學業紀錄：跳級、在校成績、入學年齡、學位與榮譽。這些是學業紀錄，不是智力測驗。",
+   "formula": "分數 = 100 × 支持事件數 ÷（支持 + 反對事件數）。支持＝外部資料或他本人陳述記載的學業進度或成績（跳級、班上第一名、提早入學、榮譽畢業、碩士學位）；反對＝相反的學業紀錄。自我描述的玩笑或自評列為中性。同一事件只算一次。",
+   "score": 100,
+   "support": 5,
    "oppose": 0,
    "neutral": 2,
    "items": [
@@ -4877,7 +5345,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-9Wy5tgJR-TU-25",
@@ -4897,21 +5366,160 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
+    },
+    {
+     "kind": "video",
+     "eid": "智力-X1",
+     "event": "EV-skipped-grades",
+     "verdict": "support",
+     "why": "他自己說在學校跳了兩級。維基百科記載他在泰國跳一級、在 Oneida 再跳一級，16 歲高中畢業。跳級是學校對學習進度的紀錄。",
+     "sid": "JH-Y334D183ofE-23",
+     "quote": "I skipped two grades in school",
+     "zh": "我在學校跳了兩級",
+     "date": "2026-04",
+     "venue": "Jensen Huang: The Man Behind NVIDIA (April 2026)",
+     "link": "https://www.youtube.com/watch?v=Y334D183ofE&t=1115s",
+     "link_label": "YouTube 18:37",
+     "before": "at the school had the the class had 200 must have 250 kids. It was a big big class. And there were three girls, you know? And so so I I I know the story what, you know, is is a super pretty girl and um I was probably the youngest kid in class then as well. And I went to went to school rather early.",
+     "after": ", so I was I was kind of I was just a tiny kid. And and um uh uh we were in lab together and and uh we you know, I found I found a way to uh arrange myself into the same you know, lab as her, same gro",
+     "fact": "維基百科：Having skipped a grade in Thailand and another at Oneida, he graduated at age 16 with a near-perfect grade-point average.",
+     "src": [
+      [
+       "維基百科：Jensen Huang",
+       "https://en.wikipedia.org/wiki/Jensen_Huang"
+      ]
+     ],
+     "alt": "跳級反映學業進度，不等於智力測驗分數。",
+     "site": "video-Y334D183ofE.html?tab=statements#s-JH-Y334D183ofE-23",
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "智力-X2",
+     "event": "EV-hs-top-student",
+     "verdict": "support",
+     "why": "維基百科記載他是班上第一名，高中畢業時成績接近滿分。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "1970 年代",
+     "venue": "外部報導",
+     "link": "https://en.wikipedia.org/wiki/Jensen_Huang",
+     "link_label": "維基百科：Jensen Huang",
+     "before": "",
+     "after": "",
+     "fact": "維基百科：At school, he played chess, soccer and table tennis, joined the swimming team, and became the top student in his class. … graduated at age 16 with a near-perfect grade-point average.",
+     "src": [
+      [
+       "維基百科：Jensen Huang",
+       "https://en.wikipedia.org/wiki/Jensen_Huang"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "智力-X3",
+     "event": "EV-osu-age-16",
+     "verdict": "support",
+     "why": "Fortune 報導他在演說中說自己 16 歲進奧勒岡州立大學，是班上年紀最小的學生。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "1980",
+     "venue": "外部報導",
+     "link": "https://fortune.com/2024/11/30/jensen-huang-nvidia-ceo-pick-up-line-freshman-college-wife-lori/",
+     "link_label": "Fortune 2024-11-30",
+     "before": "",
+     "after": "",
+     "fact": "Fortune：他說自己 16 歲開始念奧勒岡州立大學，17 歲遇到後來的妻子；並說「I was the youngest kid in school, in the class.」Fortune 記載他就讀時間為 1980 至 1984 年。",
+     "src": [
+      [
+       "Fortune 2024-11-30",
+       "https://fortune.com/2024/11/30/jensen-huang-nvidia-ceo-pick-up-line-freshman-college-wife-lori/"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "智力-X4",
+     "event": "EV-osu-highest-honors",
+     "verdict": "support",
+     "why": "維基百科記載他 1984 年以最高榮譽（highest honors）取得奧勒岡州立大學電機工程學士。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "1984",
+     "venue": "外部報導",
+     "link": "https://en.wikipedia.org/wiki/Jensen_Huang",
+     "link_label": "維基百科：Jensen Huang",
+     "before": "",
+     "after": "",
+     "fact": "維基百科：graduating in 1984 with a bachelor's degree and highest honors. 奧勒岡州立大學工學院記載學位為 B.S. Electrical Engineering, 1984。",
+     "src": [
+      [
+       "維基百科：Jensen Huang",
+       "https://en.wikipedia.org/wiki/Jensen_Huang"
+      ],
+      [
+       "奧勒岡州立大學工學院：Engineering Hall of Fame 2013",
+       "https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "智力-X5",
+     "event": "EV-stanford-ms",
+     "verdict": "support",
+     "why": "奧勒岡州立大學工學院記載他在 AMD 全職工作期間，於 1992 年取得史丹佛大學電機工程碩士。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "1992",
+     "venue": "外部報導",
+     "link": "https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall",
+     "link_label": "奧勒岡州立大學工學院：Engineering Hall of Fame 2013",
+     "before": "",
+     "after": "",
+     "fact": "奧勒岡州立大學工學院：After receiving a bachelor's of science from OSU in 1984, he earned a master's degree in electrical engineering from Stanford in 1992, which he completed while working full time.",
+     "src": [
+      [
+       "奧勒岡州立大學工學院：Engineering Hall of Fame 2013",
+       "https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
     }
    ],
-   "insufficient": true,
-   "insufficient_reason": "本項缺乏可獨立衡量的證據。"
+   "insufficient": false,
+   "external_count": 4,
+   "video_count": 3,
+   "method_note": "本項靠外部資料補分：跳級、高中成績、16 歲進大學、最高榮譽畢業、史丹佛碩士。這些是學業紀錄，不是智力測驗。兩條自我描述仍列為中性。 目前沒有反對事件，分數 = 100。",
+   "external_filled": true,
+   "insufficient_reason": ""
   },
   {
    "id": "governance",
    "name": "治理／自律",
    "en": "Governance",
-   "definition": "公司揭露與治理機制是否健全，以及他如何回應治理問題。",
-   "formula": "分數 = 100 × 支持 ÷（支持 + 反對）。支持＝建立或強化監督機制的具體事件；反對＝監管機關認定的揭露或內控缺失。同一事件只算一次。",
-   "score": null,
-   "support": 2,
-   "oppose": 2,
+   "definition": "公司揭露與治理機制是否健全，以及他在工作和訓練上的自律。",
+   "formula": "分數 = 100 × 支持事件數 ÷（支持 + 反對事件數）。支持＝建立或強化監督機制的具體事件，或有紀錄的長期自律行為（持續工作、長期訓練）；反對＝監管機關認定的揭露或內控缺失，或有出處的治理批評。同一事件只算一次。",
+   "score": 56,
+   "support": 5,
+   "oppose": 4,
    "neutral": 1,
    "items": [
     {
@@ -4932,7 +5540,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": null,
@@ -4952,7 +5561,8 @@
      "fact": "",
      "src": [],
      "alt": "這是在信任危機之後才補上的措施，也可以視為先前治理不足的跡象。",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": null,
@@ -4972,7 +5582,8 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": "JH-ec-2018-05-16-10",
@@ -4997,7 +5608,8 @@
       ]
      ],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
     },
     {
      "sid": null,
@@ -5017,11 +5629,175 @@
      "fact": "",
      "src": [],
      "alt": "",
-     "also": []
+     "also": [],
+     "kind": "video"
+    },
+    {
+     "kind": "video",
+     "eid": "治理／自律-X1",
+     "event": "EV-work-seven-days",
+     "verdict": "support",
+     "why": "他說自己一週工作七天，醒著的每個時刻都在想問題。這是自律面向的自我陳述，有外部報導轉述。",
+     "sid": "JH-3hptKYix4X8-72",
+     "quote": "That's why I work seven days a week. Every moment I'm I'm awake.",
+     "zh": "所以我一週工作七天，醒著的每一刻",
+     "date": "2025-12",
+     "venue": "Joe Rogan Experience #2422 - Jensen Huang",
+     "link": "https://www.youtube.com/watch?v=3hptKYix4X8&t=6702s",
+     "link_label": "YouTube 1:51:42",
+     "before": ", you're like, \"God, we can't [ __ ] this up.\" >> No. Exactly. Every morning. Every morning. No. Every moment. Yeah. That's crazy. >> Before I go to bed. >> Well, listen. If I was a major investor in your company, that's what I'd want running it. I'd want a guy who's >> Yeah. >> That's what I work.",
+     "after": ">> You work every moment. >> Every moment I'm awake. >> Wow. >> I'm thinking about solving a problem. I'm thinking about >> How long can you keep this up? >> I don't know. But so [laughter] could be",
+     "fact": "Entrepreneur 報導他在 Joe Rogan Experience 說自己一週工作七天。",
+     "src": [
+      [
+       "Entrepreneur 2025-12-05",
+       "https://www.entrepreneur.com/business-news/nvidia-ceo-jensen-huang-works-7-days-a-week-in-state-of/500526"
+      ]
+     ],
+     "alt": "這是自我陳述，沒有第三方的工時紀錄。",
+     "site": "video-3hptKYix4X8.html?tab=statements#s-JH-3hptKYix4X8-72",
+     "speaker_note": ""
+    },
+    {
+     "kind": "video",
+     "eid": "治理／自律-X2",
+     "event": "EV-table-tennis-practice",
+     "verdict": "support",
+     "why": "他說自己 13、14 歲開始認真打桌球，大約三年每天都練，並參加美國公開賽。",
+     "sid": null,
+     "quote": "I played table tennis just about every single day, seven days a week for about three or four years. uh got quite good. Went to the US Open, went to the US closed tournaments",
+     "zh": "我幾乎每天都打桌球，一週七天，持續了大約三、四年。打得相當好。參加了美國公開賽、美國閉門賽。",
+     "date": "2025-12",
+     "venue": "Oral History of Jensen Huang",
+     "link": "https://www.youtube.com/watch?v=0c8i4T9BSqY&t=225s",
+     "link_label": "YouTube 3:45",
+     "before": "when I was when I was 14, I think it was 13 or 14, I started paying table tennis quite quite seriously. And and um I it was in Oregon at the time and so",
+     "after": "and um I that was a that was a very big part of my life.",
+     "fact": "",
+     "src": [],
+     "alt": "",
+     "site": null,
+     "speaker_note": "原話取自 YouTube 字幕原文。"
+    },
+    {
+     "kind": "external",
+     "eid": "治理／自律-X3",
+     "event": "EV-table-tennis-practice",
+     "verdict": "support",
+     "why": "CNBC 引述 Seattle Post-Intelligencer 2005 年的報導：他 15 歲時在美國桌球公開賽青少年雙打拿第三名。奧勒岡州立大學稱他是全國排名的青少年桌球好手。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "約 1978",
+     "venue": "外部報導",
+     "link": "https://www.cnbc.com/make-it/2024/12/17/nvidia-ceo-scrubbed-floors-to-pay-for-table-tennis-tournaments-in-high-school.html",
+     "link_label": "CNBC 2024-12-17",
+     "before": "",
+     "after": "",
+     "fact": "CNBC：Huang even competed in national tournaments and finished third in junior doubles at the U.S. Open Table Tennis Championships at age 15, the Seattle Post-Intelligencer reported in 2005. 奧勒岡州立大學工學院：he became a nationally ranked junior table tennis champion。",
+     "src": [
+      [
+       "CNBC 2024-12-17",
+       "https://www.cnbc.com/make-it/2024/12/17/nvidia-ceo-scrubbed-floors-to-pay-for-table-tennis-tournaments-in-high-school.html"
+      ],
+      [
+       "奧勒岡州立大學工學院：Engineering Hall of Fame 2013",
+       "https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall"
+      ]
+     ],
+     "alt": "查到的最好成績是青少年雙打第三名，沒有查到冠軍紀錄。",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "治理／自律-X4",
+     "event": "EV-dennys-work",
+     "verdict": "support",
+     "why": "維基百科記載他的第一份工作是在 Denny's 洗碗，做到 1983 年，後來升為服務生。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "至 1983",
+     "venue": "外部報導",
+     "link": "https://en.wikipedia.org/wiki/Jensen_Huang",
+     "link_label": "維基百科：Jensen Huang",
+     "before": "",
+     "after": "",
+     "fact": "維基百科：Huang received his first job as a dishwasher at a local Denny's restaurant; he remained there until 1983 and eventually advanced to become a waiter.",
+     "src": [
+      [
+       "維基百科：Jensen Huang",
+       "https://en.wikipedia.org/wiki/Jensen_Huang"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "治理／自律-X5",
+     "event": "EV-material-weakness-2026",
+     "verdict": "oppose",
+     "why": "2026 年 12 月 NVIDIA 向 SEC 申報延遲提交季報，並揭露內部控制有重大缺失，原因包括高階管理層沒有依公司行為準則與利益衝突政策申報關係。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-12-04",
+     "venue": "外部報導",
+     "link": "https://edgarstack.com/research/nvda-nt-10q-12b-25-2026",
+     "link_label": "EdgarStack：NVIDIA Form 12b-25（2026-12-04）摘要",
+     "before": "",
+     "after": "",
+     "fact": "EdgarStack 摘要 NVIDIA 2026-12-04 提交的 Form 12b-25：Nvidia identified material weaknesses in internal control linked to senior management not reporting relationships under its Code of Conduct and Conflict of Interest Policy. Stock Titan：調查也包含 Huang 與 NVIDIA 員工關係相關的公司政策違反事項。",
+     "src": [
+      [
+       "EdgarStack：NVIDIA Form 12b-25（2026-12-04）摘要",
+       "https://edgarstack.com/research/nvda-nt-10q-12b-25-2026"
+      ],
+      [
+       "Stock Titan 2026-12-04",
+       "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+      ]
+     ],
+     "alt": "",
+     "site": null,
+     "speaker_note": ""
+    },
+    {
+     "kind": "external",
+     "eid": "治理／自律-X6",
+     "event": "EV-governance-criticism-2026",
+     "verdict": "oppose",
+     "why": "CNBC 2026 年 12 月評論認為 NVIDIA 的公司治理沒有隨公司規模一起成熟。",
+     "sid": null,
+     "quote": "",
+     "zh": "",
+     "date": "2026-12-09",
+     "venue": "外部報導",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+     "link_label": "CNBC 2026-12-09",
+     "before": "",
+     "after": "",
+     "fact": "CNBC：from a governance perspective, Nvidia never grew up, and it's now suffering the consequences. NVIDIA 延遲提交季報，是 2006 年以來第一次。",
+     "src": [
+      [
+       "CNBC 2026-12-09",
+       "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html"
+      ]
+     ],
+     "alt": "這是媒體評論，不是監管機關的認定。",
+     "site": null,
+     "speaker_note": ""
     }
    ],
-   "insufficient": true,
-   "insufficient_reason": "可計分的支持與反對事件合計少於 5 個。"
+   "insufficient": false,
+   "external_count": 4,
+   "video_count": 7,
+   "method_note": "本項同時看公司治理與自律。自律面向補入一週工作七天、青少年時期每天練桌球、Denny's 打工；治理面向補入 2026 年內部控制重大缺失與治理批評。",
+   "external_filled": true,
+   "insufficient_reason": ""
   }
  ]
 }

@@ -105,9 +105,12 @@ html, body.ch-body { background: #14171a !important; color: #e6e9ec !important; 
   .ch-panel { left: 50%; right: auto; transform: translateX(-50%); width: min(860px, 94vw); top: 4vh; bottom: 4vh; border-radius: 16px; border: 1px solid var(--line); }
   .ch-hero h1 { font-size: 38px; }
 }
+.tag.k-ext { color: #6fb3ff; border-color: #3d6f9e; }
+.tag.k-vid { color: #b4bcc4; border-color: #4a535c; }
+.ch-ext { margin: 6px 0; padding: 8px 12px; border-left: 3px solid #6fb3ff; background: #1b2430; color: #e6e9ec; font-size: 14.5px; }
 </style>
 </head>
-<body class="ip-body ch-body" data-pt="character" data-page-cite="角色卡 · 黃仁勳 全訪談"><div class="banner"><div class="wrap">角色卡 v2：分數只由證據公式計算；原話一字不改；中譯為 AI 初稿，未校對。</div></div>
+<body class="ip-body ch-body" data-pt="character" data-page-cite="角色卡 · 黃仁勳 全訪談"><div class="banner"><div class="wrap">角色卡 v3：分數只由證據公式計算；原話一字不改；中譯為 AI 初稿，未校對。</div></div>
 <header class="lh-mast ip-mast"><div class="wrap"><div class="lh-top"><span class="lh-date"></span><div class="lh-actions"><nav class="lh-nav" aria-label="主要"><a href="index.html">首頁</a><a href="overview.html">目錄</a><a href="search.html">搜尋</a><a href="quotes.html">語錄</a><a href="themes.html">全訪談分析</a><a href="trends.html">趨勢</a><a href="stats.html">數據</a><a href="predictions.html">預言</a><a href="character.html" aria-current="page">角色卡</a></nav><div class="mast-actions"><div class="reader-ctrl" role="group" aria-label="閱讀設定"><button type="button" data-theme="light" title="淺色">淺</button><button type="button" data-theme="sepia" title="紙色">紙</button><button type="button" data-theme="dark" title="深色">深</button><span class="reader-sep"></span><button type="button" data-font="serif" title="襯線字">宋</button><button type="button" data-font="sans" title="無襯線">黑</button><span class="reader-sep"></span><button type="button" data-size="-1" title="縮小">A-</button><button type="button" data-size="+1" title="放大">A+</button></div></div></div></div><p class="ip-mark"><a href="index.html">黃仁勳 <span>全訪談</span></a></p></div></header>
 
 <main class="ch-wrap">
@@ -166,6 +169,7 @@ function countsHtml(t){
   let s='<span class="tag t-support">支持事件 '+t.support+'</span><span class="tag t-oppose">反對事件 '+t.oppose+'</span>';
   if(t.neutral) s+='<span class="tag t-neutral">中性／不計分 '+t.neutral+'</span>';
   s+='<span>證據 '+t.items.length+' 條</span>';
+  if(t.external_filled) s+='<span class="tag k-ext">外部資料補分 · 外部報導 '+t.external_count+' 條</span>';
   return s;
 }
 function renderOverview(){
@@ -207,21 +211,29 @@ function ctxHtml(it){
   return '<details class="ch-ctx"><summary>前後上下文</summary><p>…'+esc(it.before)+' <mark>'+esc(it.quote)+'</mark> '+esc(it.after)+'…</p></details>';
 }
 function evHtml(t,it){
-  let h='<article class="ch-ev" id="'+esc(it.eid)+'"><div class="ch-ev-h">'+tagFor(t,it)+'<span>'+esc(it.date||"")+'</span><span>· 事件 '+esc(it.event)+'</span></div>';
-  h+='<blockquote lang="en">“'+esc(it.quote)+'”</blockquote>';
-  if(it.zh) h+='<p class="ch-zh">'+esc(it.zh)+' <small>（中譯，AI 初稿）</small></p>';
-  h+=ctxHtml(it);
+  let h='<article class="ch-ev" id="'+esc(it.eid)+'"><div class="ch-ev-h">'+tagFor(t,it)+'<span class="tag '+(it.kind==="external"?"k-ext":"k-vid")+'">'+(it.kind==="external"?"外部報導":"影片原話")+'</span><span>'+esc(it.date||"")+'</span><span>· 事件 '+esc(it.event)+'</span></div>';
+  const ext=it.kind==="external";
+  if(it.quote){
+    h+='<blockquote lang="en">“'+esc(it.quote)+'”</blockquote>';
+    if(it.zh) h+='<p class="ch-zh">'+esc(it.zh)+' <small>（中譯，AI 初稿）</small></p>';
+  } else if(ext){
+    h+='<p class="ch-ext">'+esc(it.fact)+'</p>';
+  }
+  if(!ext) h+=ctxHtml(it);
+  if(!(it.kind==="external" && !it.quote)){
   h+='<div class="ch-meta">場合：'+esc(it.venue||"—");
   if(it.link) h+=' · <a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.link_label||"原始影片／逐字稿")+' ↗</a>';
   if(it.site) h+=' · <a href="'+esc(it.site)+'">本站逐字稿</a>';
   h+='</div>';
+  }
   if(it.speaker_note) h+='<p class="ch-alt">'+esc(it.speaker_note)+'</p>';
   h+='<p class="ch-why"><b>為什麼這樣判：</b>'+esc(it.why)+'</p>';
-  if(it.fact){
+  if(it.fact && !(it.kind==="external" && !it.quote)){
     h+='<div class="ch-fact"><b>外部事實：</b>'+esc(it.fact);
     if(it.src && it.src.length) h+='<span class="srcs">出處：'+it.src.map(s=>'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a>').join(" · ")+'</span>';
     h+='</div>';
   }
+  if(it.kind==="external" && !it.quote && it.src && it.src.length) h+='<div class="ch-meta">出處：'+it.src.map(s=>'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a>').join(" · ")+'</div>';
   if(it.alt) h+='<p class="ch-alt">替代解釋：'+esc(it.alt)+'</p>';
   if(it.event_stats) h+='<p class="ch-alt">此事件共 '+it.event_stats.quotes+' 條失敗語錄（法說會 '+it.event_stats.earnings+' 條）；純內部歸因 '+it.event_stats.pure_internal+' 條，純外部歸因 '+it.event_stats.pure_external+' 條。</p>';
   if(it.also && it.also.length) h+='<details class="ch-also"><summary>同一事件的其他原話（'+it.also.length+'，不重複計分）</summary><ul>'+it.also.map(a=>'<li>'+esc(a.date||"")+' “'+esc(a.quote)+'”'+(a.status?' <small>['+esc(a.status)+']</small>':'')+'</li>').join("")+'</ul></details>';
