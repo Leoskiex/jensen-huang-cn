@@ -3386,7 +3386,7 @@
      "event": "EV-cuda-ai-bet",
      "verdict": "support",
      "why": "他說約十五年前看到深度學習的變化並押上整個公司。",
-     "fact": "NVIDIA 資料中心營收 FY2024 達 1,150 億美元，年增 142%；FY2026 第三季單季 512 億美元。",
+     "fact": "NVIDIA 資料中心營收 FY2025 達 1,152 億美元，年增 142%（FY2024 為 475 億美元、年增 217%）；FY2026 第三季單季 512 億美元。",
      "src": [
       [
        "NVIDIA 法說會逐字稿（FY2024 Q3）",
@@ -4250,7 +4250,7 @@
      "event": "EV-cuda-early-margin-crunch",
      "verdict": "support",
      "why": "股東懷疑 CUDA、希望提高獲利，他說公司仍堅持下去。",
-     "fact": "CUDA 後來成為 NVIDIA AI 業務的基礎；資料中心營收 FY2024 年增 142%。",
+     "fact": "CUDA 後來成為 NVIDIA AI 業務的基礎；資料中心營收 FY2025 年增 142%（FY2024 年增 217%）。",
      "src": [
       [
        "NVIDIA 法說會逐字稿（FY2024 Q3）",
